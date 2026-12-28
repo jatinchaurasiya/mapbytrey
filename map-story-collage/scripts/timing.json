@@ -1,0 +1,781 @@
+{
+ "words": [
+  {
+   "w": "in",
+   "raw": "In",
+   "t": 0.04,
+   "f": 1,
+   "span": 0
+  },
+  {
+   "w": "1867",
+   "raw": "1867,",
+   "t": 0.216,
+   "f": 6,
+   "span": 0
+  },
+  {
+   "w": "america",
+   "raw": "America",
+   "t": 1.64,
+   "f": 49,
+   "span": 1
+  },
+  {
+   "w": "bought",
+   "raw": "bought",
+   "t": 2.455,
+   "f": 74,
+   "span": 1
+  },
+  {
+   "w": "alaska",
+   "raw": "Alaska.",
+   "t": 2.659,
+   "f": 80,
+   "span": 1
+  },
+  {
+   "w": "the",
+   "raw": "The",
+   "t": 3.77,
+   "f": 113,
+   "span": 2
+  },
+  {
+   "w": "seller",
+   "raw": "seller",
+   "t": 3.977,
+   "f": 119,
+   "span": 2
+  },
+  {
+   "w": "was",
+   "raw": "was",
+   "t": 4.39,
+   "f": 132,
+   "span": 2
+  },
+  {
+   "w": "russia",
+   "raw": "Russia,",
+   "t": 4.597,
+   "f": 138,
+   "span": 2
+  },
+  {
+   "w": "half",
+   "raw": "half",
+   "t": 5.25,
+   "f": 158,
+   "span": 3
+  },
+  {
+   "w": "a",
+   "raw": "a",
+   "t": 5.47,
+   "f": 164,
+   "span": 3
+  },
+  {
+   "w": "world",
+   "raw": "world",
+   "t": 5.69,
+   "f": 171,
+   "span": 3
+  },
+  {
+   "w": "away",
+   "raw": "away.",
+   "t": 5.91,
+   "f": 177,
+   "span": 3
+  },
+  {
+   "w": "russia",
+   "raw": "Russia",
+   "t": 6.87,
+   "f": 206,
+   "span": 4
+  },
+  {
+   "w": "was",
+   "raw": "was",
+   "t": 7.282,
+   "f": 218,
+   "span": 4
+  },
+  {
+   "w": "broke",
+   "raw": "broke",
+   "t": 7.488,
+   "f": 225,
+   "span": 4
+  },
+  {
+   "w": "after",
+   "raw": "after",
+   "t": 7.695,
+   "f": 231,
+   "span": 4
+  },
+  {
+   "w": "losing",
+   "raw": "losing",
+   "t": 8.107,
+   "f": 243,
+   "span": 4
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 8.519,
+   "f": 256,
+   "span": 4
+  },
+  {
+   "w": "crimean",
+   "raw": "Crimean",
+   "t": 8.725,
+   "f": 262,
+   "span": 4
+  },
+  {
+   "w": "war",
+   "raw": "War.",
+   "t": 9.344,
+   "f": 280,
+   "span": 4
+  },
+  {
+   "w": "and",
+   "raw": "And",
+   "t": 9.87,
+   "f": 296,
+   "span": 5
+  },
+  {
+   "w": "it",
+   "raw": "it",
+   "t": 10.037,
+   "f": 301,
+   "span": 5
+  },
+  {
+   "w": "feared",
+   "raw": "feared",
+   "t": 10.203,
+   "f": 306,
+   "span": 5
+  },
+  {
+   "w": "britain",
+   "raw": "Britain",
+   "t": 10.537,
+   "f": 316,
+   "span": 5
+  },
+  {
+   "w": "would",
+   "raw": "would",
+   "t": 10.87,
+   "f": 326,
+   "span": 5
+  },
+  {
+   "w": "just",
+   "raw": "just",
+   "t": 11.037,
+   "f": 331,
+   "span": 5
+  },
+  {
+   "w": "take",
+   "raw": "take",
+   "t": 11.203,
+   "f": 336,
+   "span": 5
+  },
+  {
+   "w": "alaska",
+   "raw": "Alaska",
+   "t": 11.37,
+   "f": 341,
+   "span": 5
+  },
+  {
+   "w": "anyway",
+   "raw": "anyway.",
+   "t": 11.87,
+   "f": 356,
+   "span": 5
+  },
+  {
+   "w": "so",
+   "raw": "So",
+   "t": 12.84,
+   "f": 385,
+   "span": 6
+  },
+  {
+   "w": "in",
+   "raw": "in",
+   "t": 13.06,
+   "f": 392,
+   "span": 6
+  },
+  {
+   "w": "washington",
+   "raw": "Washington,",
+   "t": 13.28,
+   "f": 398,
+   "span": 6
+  },
+  {
+   "w": "at",
+   "raw": "at",
+   "t": 13.94,
+   "f": 418,
+   "span": 6
+  },
+  {
+   "w": "four",
+   "raw": "four",
+   "t": 14.16,
+   "f": 425,
+   "span": 6
+  },
+  {
+   "w": "in",
+   "raw": "in",
+   "t": 14.38,
+   "f": 431,
+   "span": 6
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 14.6,
+   "f": 438,
+   "span": 6
+  },
+  {
+   "w": "morning",
+   "raw": "morning,",
+   "t": 14.82,
+   "f": 445,
+   "span": 6
+  },
+  {
+   "w": "they",
+   "raw": "they",
+   "t": 15.53,
+   "f": 466,
+   "span": 7
+  },
+  {
+   "w": "signed",
+   "raw": "signed.",
+   "t": 15.86,
+   "f": 476,
+   "span": 7
+  },
+  {
+   "w": "the",
+   "raw": "The",
+   "t": 16.68,
+   "f": 500,
+   "span": 8
+  },
+  {
+   "w": "price",
+   "raw": "price:",
+   "t": 16.965,
+   "f": 509,
+   "span": 8
+  },
+  {
+   "w": "seven",
+   "raw": "seven",
+   "t": 17.47,
+   "f": 524,
+   "span": 9
+  },
+  {
+   "w": "point",
+   "raw": "point",
+   "t": 17.985,
+   "f": 540,
+   "span": 9
+  },
+  {
+   "w": "two",
+   "raw": "two",
+   "t": 18.242,
+   "f": 547,
+   "span": 9
+  },
+  {
+   "w": "million",
+   "raw": "million",
+   "t": 18.5,
+   "f": 555,
+   "span": 9
+  },
+  {
+   "w": "dollars",
+   "raw": "dollars.",
+   "t": 19.015,
+   "f": 570,
+   "span": 9
+  },
+  {
+   "w": "about",
+   "raw": "About",
+   "t": 19.86,
+   "f": 596,
+   "span": 10
+  },
+  {
+   "w": "two",
+   "raw": "two",
+   "t": 20.249,
+   "f": 607,
+   "span": 10
+  },
+  {
+   "w": "cents",
+   "raw": "cents",
+   "t": 20.443,
+   "f": 613,
+   "span": 10
+  },
+  {
+   "w": "an",
+   "raw": "an",
+   "t": 20.637,
+   "f": 619,
+   "span": 10
+  },
+  {
+   "w": "acre",
+   "raw": "acre.",
+   "t": 20.831,
+   "f": 625,
+   "span": 10
+  },
+  {
+   "w": "newspapers",
+   "raw": "Newspapers",
+   "t": 21.75,
+   "f": 652,
+   "span": 11
+  },
+  {
+   "w": "mocked",
+   "raw": "mocked",
+   "t": 22.506,
+   "f": 675,
+   "span": 11
+  },
+  {
+   "w": "it",
+   "raw": "it",
+   "t": 22.758,
+   "f": 683,
+   "span": 11
+  },
+  {
+   "w": "as",
+   "raw": "as",
+   "t": 23.01,
+   "f": 690,
+   "span": 11
+  },
+  {
+   "w": "sewards",
+   "raw": "Seward's",
+   "t": 23.262,
+   "f": 698,
+   "span": 11
+  },
+  {
+   "w": "folly",
+   "raw": "Folly.",
+   "t": 23.766,
+   "f": 713,
+   "span": 11
+  },
+  {
+   "w": "in",
+   "raw": "In",
+   "t": 24.81,
+   "f": 744,
+   "span": 12
+  },
+  {
+   "w": "sitka",
+   "raw": "Sitka,",
+   "t": 25.033,
+   "f": 751,
+   "span": 12
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 25.7,
+   "f": 771,
+   "span": 13
+  },
+  {
+   "w": "russian",
+   "raw": "Russian",
+   "t": 25.965,
+   "f": 779,
+   "span": 13
+  },
+  {
+   "w": "flag",
+   "raw": "flag",
+   "t": 26.495,
+   "f": 795,
+   "span": 13
+  },
+  {
+   "w": "came",
+   "raw": "came",
+   "t": 26.76,
+   "f": 803,
+   "span": 13
+  },
+  {
+   "w": "down",
+   "raw": "down.",
+   "t": 27.025,
+   "f": 811,
+   "span": 13
+  },
+  {
+   "w": "then",
+   "raw": "Then",
+   "t": 27.89,
+   "f": 837,
+   "span": 14
+  },
+  {
+   "w": "came",
+   "raw": "came",
+   "t": 28.36,
+   "f": 851,
+   "span": 14
+  },
+  {
+   "w": "gold",
+   "raw": "gold.",
+   "t": 28.83,
+   "f": 865,
+   "span": 14
+  },
+  {
+   "w": "juneau",
+   "raw": "Juneau,",
+   "t": 29.62,
+   "f": 889,
+   "span": 15
+  },
+  {
+   "w": "1880",
+   "raw": "1880.",
+   "t": 30.134,
+   "f": 904,
+   "span": 15
+  },
+  {
+   "w": "nome",
+   "raw": "Nome,",
+   "t": 31.36,
+   "f": 941,
+   "span": 16
+  },
+  {
+   "w": "1899",
+   "raw": "1899.",
+   "t": 31.567,
+   "f": 947,
+   "span": 16
+  },
+  {
+   "w": "then",
+   "raw": "Then",
+   "t": 33.44,
+   "f": 1003,
+   "span": 17
+  },
+  {
+   "w": "oil",
+   "raw": "oil.",
+   "t": 33.95,
+   "f": 1019,
+   "span": 18
+  },
+  {
+   "w": "prudhoe",
+   "raw": "Prudhoe",
+   "t": 34.71,
+   "f": 1041,
+   "span": 19
+  },
+  {
+   "w": "bay",
+   "raw": "Bay,",
+   "t": 35.1,
+   "f": 1053,
+   "span": 19
+  },
+  {
+   "w": "1968",
+   "raw": "1968.",
+   "t": 35.295,
+   "f": 1059,
+   "span": 19
+  },
+  {
+   "w": "the",
+   "raw": "The",
+   "t": 37.1,
+   "f": 1113,
+   "span": 20
+  },
+  {
+   "w": "folly",
+   "raw": "folly",
+   "t": 37.308,
+   "f": 1119,
+   "span": 20
+  },
+  {
+   "w": "became",
+   "raw": "became",
+   "t": 37.725,
+   "f": 1132,
+   "span": 20
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 38.142,
+   "f": 1144,
+   "span": 20
+  },
+  {
+   "w": "deal",
+   "raw": "deal",
+   "t": 38.35,
+   "f": 1150,
+   "span": 20
+  },
+  {
+   "w": "of",
+   "raw": "of",
+   "t": 38.558,
+   "f": 1157,
+   "span": 20
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 38.767,
+   "f": 1163,
+   "span": 20
+  },
+  {
+   "w": "century",
+   "raw": "century.",
+   "t": 38.975,
+   "f": 1169,
+   "span": 20
+  },
+  {
+   "w": "and",
+   "raw": "And",
+   "t": 40.01,
+   "f": 1200,
+   "span": 21
+  },
+  {
+   "w": "russia",
+   "raw": "Russia?",
+   "t": 40.187,
+   "f": 1206,
+   "span": 21
+  },
+  {
+   "w": "it",
+   "raw": "It",
+   "t": 40.93,
+   "f": 1228,
+   "span": 22
+  },
+  {
+   "w": "sold",
+   "raw": "sold",
+   "t": 41.175,
+   "f": 1235,
+   "span": 22
+  },
+  {
+   "w": "for",
+   "raw": "for",
+   "t": 41.42,
+   "f": 1243,
+   "span": 22
+  },
+  {
+   "w": "pocket",
+   "raw": "pocket",
+   "t": 41.665,
+   "f": 1250,
+   "span": 22
+  },
+  {
+   "w": "change",
+   "raw": "change.",
+   "t": 42.155,
+   "f": 1265,
+   "span": 22
+  }
+ ],
+ "beats": [
+  0,
+  2,
+  4,
+  5,
+  6,
+  8,
+  10,
+  11,
+  12,
+  14,
+  17,
+  20,
+  21
+ ],
+ "spans": [
+  [
+   0.04,
+   1.45,
+   "In 1867,"
+  ],
+  [
+   1.64,
+   3.27,
+   "America bought Alaska."
+  ],
+  [
+   3.77,
+   5.01,
+   "The seller was Russia,"
+  ],
+  [
+   5.25,
+   6.35,
+   "half a world away."
+  ],
+  [
+   6.87,
+   9.55,
+   "Russia was broke after losing the Crimean War."
+  ],
+  [
+   9.87,
+   12.37,
+   "And it feared Britain would just take Alaska anyway."
+  ],
+  [
+   12.84,
+   15.26,
+   "So in Washington, at four in the morning,"
+  ],
+  [
+   15.53,
+   16.19,
+   "they signed."
+  ],
+  [
+   16.68,
+   17.25,
+   "The price:"
+  ],
+  [
+   17.47,
+   19.53,
+   "seven point two million dollars."
+  ],
+  [
+   19.86,
+   21.22,
+   "About two cents an acre."
+  ],
+  [
+   21.75,
+   24.27,
+   "Newspapers mocked it as Seward's Folly."
+  ],
+  [
+   24.81,
+   25.48,
+   "In Sitka,"
+  ],
+  [
+   25.7,
+   27.29,
+   "the Russian flag came down."
+  ],
+  [
+   27.89,
+   29.3,
+   "Then came gold."
+  ],
+  [
+   29.62,
+   30.99,
+   "Juneau, 1880."
+  ],
+  [
+   31.36,
+   33.02,
+   "Nome, 1899."
+  ],
+  [
+   33.44,
+   33.8,
+   "Then"
+  ],
+  [
+   33.95,
+   34.38,
+   "oil."
+  ],
+  [
+   34.71,
+   36.66,
+   "Prudhoe Bay, 1968."
+  ],
+  [
+   37.1,
+   39.6,
+   "The folly became the deal of the century."
+  ],
+  [
+   40.01,
+   40.54,
+   "And Russia?"
+  ],
+  [
+   40.93,
+   42.4,
+   "It sold for pocket change."
+  ]
+ ],
+ "duration": 42.45
+}

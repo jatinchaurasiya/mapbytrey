@@ -1,0 +1,6 @@
+.env
+__pycache__/
+*.pyc
+map-story-collage/scripts/atlas_cache/
+map-story-collage/scripts/out/
+map-story-collage/scripts/sheet.png

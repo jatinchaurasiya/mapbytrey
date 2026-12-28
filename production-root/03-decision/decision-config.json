@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "checked": "2026-12-26",
+  "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+  "env_key": "OPENROUTER_API_KEY",
+  "models": [],
+  "model_notes": "Decision model removed 2026-12-26 per channel instruction ('it has no use'). Judging is local-rubric only via decide.py — no API calls, no key needed for judging. History: perplexity/pplx-decider-v1.3:free returned HTTP 400 live; free fallbacks were rate-limited (HTTP 429).",
+  "tts": {
+    "model": "heygen/heygen-voice-1-turbo:free",
+    "fallbacks": [],
+    "endpoint": "https://openrouter.ai/api/v1/audio/speech",
+    "voice": "bram",
+    "hook_tag": "[excited]",
+    "response_format": "pcm",
+    "sample_rate": 44100,
+    "note": "LIVE-TESTED 2026-12-26 with the project key: the heygen id EXISTS on the audio provider (not in the public /models list) but rejects mp3 — 'Supported: pcm'. tts.py therefore requests pcm, wraps it as WAV (sample rate auto-detected from the response Content-Type header — live probe showed rate=44100; config sample_rate is only the fallback), converts to mp3 via ffmpeg. Voice selection (psychology-based, catalog-verified 2026-12-26): the free Turbo provider accepts exactly 10 default voices — nadine, tabitha, bram, gareth, noelle, meredith, sabrina, lucian, weston, vincent (GET /api/v1/audio/speech/models/heygen/heygen-voice-1-turbo:free). No per-voice energy descriptors are published, so 'bram' (the OpenRouter docs' example voice) is the default and energy is shaped by delivery: hook_tag [excited] opens the first chunk (attention spike in the first 3s, HeyGen audio-tag syntax for public voices), the rest stays clean for intelligibility/trust. speed/instructions are NOT advertised for this variant — not sent. A/B test any enum name by editing tts.voice (one line) and listening; keep the winner constant for channel voice identity. openai/gpt-audio-mini was tried and removed: 'does not exist' on the speech endpoint (it is a chat-audio model). Google Lyria free models are MUSIC, not speech — not used."
+  },
+  "rubric": {
+    "curiosity_gap": 3,
+    "true_number_stake": 2,
+    "absurdity_contradiction": 2,
+    "movement_promise": 2,
+    "payoff_shareability": 1,
+    "max_total": 10,
+    "viral_threshold": 8,
+    "bands": {
+      "gte_8": "VIRAL-READY — script it",
+      "6_to_7": "STRONG — sharpen the hook, then script",
+      "lt_6": "FIX HOOK FIRST — rework title/first line"
+    }
+  },
+  "patterns": [
+    "A absurd contradiction: has Y but no Z / land nobody wants / no one can conquer",
+    "B pure question first line (Map Men top pattern): Why...? Who owns...?",
+    "C number deal: outcome + price in one breath (doubled size for 3 cents an acre)",
+    "D ellipsis withholding: subject + verb, object hidden (Colombia Said No...)",
+    "E every-map-is-wrong: missing/odd place the map will reveal",
+    "F unnatural straight border drawn by empires",
+    "G weird war / strange-object conflict, joke beat is core",
+    "H compression promise: every day / in 60 seconds / for pocket change"
+  ],
+  "hard_rules": [
+    "Visuals never change; this judge scores story/hook only.",
+    "Every date, number and place must be real; hedge anything disputed.",
+    "Title hides the ending; the true number pays off mid-video.",
+    "One short sentence per beat; no not-X-but-Y, no forced triads, no one-line morals."
+  ]
+}

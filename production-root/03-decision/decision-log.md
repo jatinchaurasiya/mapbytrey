@@ -1,0 +1,7 @@
+# Decision log
+
+Appended automatically by `decide.py` — one line per judged idea.
+Score ≥8/10 = viral-ready. Judging is local-rubric only (decision model removed).
+- 2026-12-26T07:52:53+00:00 · "Why Did France Sell Half a Continent for Pocket Change?" · type=deal · number=15 million dollars (about 3 cents an acre) · mode=local-rubric · score=8/10 · VIRAL-READY — script it
+- 2026-12-26T07:52:53+00:00 · "Bolivia Has a Navy... But No Sea" · type=aftermath · number=— · mode=local-rubric · score=6/10 · STRONG — sharpen the hook, then script
+- 2026-12-26T08:05:50+00:00 · "Why Did France Sell Half a Continent for Pocket Change?" · type=deal · number=15 million dollars (about 3 cents an acre) · mode=local-rubric (model call failed) · score=8/10 · VIRAL-READY — script it
