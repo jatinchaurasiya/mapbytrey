@@ -220,7 +220,7 @@ def build():
     els += [
         E("piece", cue(4, "defend", -2), name="crown_m", ll=LON, dx=150, dy=-120, ang=-8, until=e5),
         E("fig", cue(4, "defend", 0), ll=LON, dx=150, dy=80, text="BRITAIN", size=24, until=e5),
-        E("ink", cue(4, "away", -4), path=grab, arrow=True, w=6, dur=14, until=e5),
+        E("ink", cue(4, "away", -4), path=grab, arrow=True, w=5, dur=12, dashed=True, until=e5),
         E("note", cue(4, "defend", 4), ll=(-72, 45), text="can't defend it!", size=64, ang=-4, until=e5),
     ]
     # ---- beat 5: in Paris, they signed away all of it
