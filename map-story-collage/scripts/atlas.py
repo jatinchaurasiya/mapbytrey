@@ -1,4 +1,4 @@
-"""A big engraved map of the northern world, centred on the Pacific: Russia on the left, Alaska in the middle, the US on the right.
+"""A big engraved map of the northern world, centred on the Pacific: Europe on the left, the US on the right (1803 Louisiana Purchase story).
 Coastlines come from Natural Earth 1:50m (public domain), so they are approximations at this scale."""
 import os
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -24,8 +24,8 @@ def M(lon, lat):
     return ((wrap(lon) - LON0) * COS * K, (LAT1 - lat) * K)
 
 
-CITIES = {"stpete": (30.32, 59.94), "sevastopol": (33.52, 44.6), "washington": (-77.04, 38.9), "sitka": (-135.34, 57.05),
-          "juneau": (-134.42, 58.30), "nome": (-165.41, 64.50), "prudhoe": (-148.34, 70.26), "victoria": (-123.37, 48.43)}
+CITIES = {"paris": (2.35, 48.85), "london": (-0.13, 51.5), "washington": (-77.04, 38.9),
+          "neworleans": (-90.07, 29.95), "stlouis": (-90.20, 38.63)}
 
 
 def _rings(holes=False):
@@ -46,31 +46,56 @@ def _rings(holes=False):
     return out
 
 
-def _alaska():
+def _ix(axis, val):
+    def f(a, b):
+        d = b[axis] - a[axis]; t = (val - a[axis]) / d if d != 0 else 0.0
+        return [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t]
+    return f
+
+
+def _clip(ring, inside, intersect):
+    if not ring:
+        return ring
+    out = []
+    for i in range(len(ring)):
+        cur, prev = ring[i], ring[i - 1]
+        ci, pi = inside(cur), inside(prev)
+        if ci:
+            if not pi:
+                out.append(intersect(prev, cur))
+            out.append(cur)
+        elif pi:
+            out.append(intersect(prev, cur))
+    return out
+
+
+def _louisiana():
+    """Louisiana Territory (1803), approximated: modern US land west of the Mississippi (lon <= -90.5), lat 28.5..49."""
     c = json.load(open(os.path.join(HERE, "geo/ne_50m_admin_0_countries.geojson")))
     us = [f for f in c["features"] if f["properties"]["ADMIN"] == "United States of America"][0]["geometry"]["coordinates"]
     out = []
     for poly in us:
-        ring = np.array(poly[0], np.float64)
-        mlon, mlat = ring[:, 0].mean(), ring[:, 1].mean()
-        if mlat > 50 and (mlon < -129.6 or mlon > 0):
-            ring[:, 0] = np.where(ring[:, 0] < 0, ring[:, 0] + 360, ring[:, 0])
-            out.append(np.stack([(ring[:, 0] - LON0) * COS * K, (LAT1 - ring[:, 1]) * K], 1))
+        ring = [[float(x), float(y)] for x, y in poly[0]]
+        ring = _clip(ring, lambda p: p[0] <= -90.5, _ix(0, -90.5))
+        ring = _clip(ring, lambda p: p[1] <= 49.0, _ix(1, 49.0))
+        ring = _clip(ring, lambda p: p[1] >= 28.5, _ix(1, 28.5))
+        if len(ring) < 4:
+            continue
+        pts = []
+        for lon, lat in ring:
+            lo = lon + 360 if lon < 0 else lon
+            pts.append(((lo - LON0) * COS * K, (LAT1 - lat) * K))
+        arr = np.array(pts)
+        if arr[:, 0].ptp() < 20 or arr[:, 1].ptp() < 20:
+            continue
+        out.append(arr)
     return out
 
 
 def _borders():
-    """Only boundaries that already existed in 1867: Alaska/British line (1825), US/British (1818-46), US/Mexico (1848-54)."""
-    b = json.load(open(os.path.join(HERE, "geo/ne_50m_admin_0_boundary_lines_land.geojson")))
-    out = []
-    for ft in b["features"]:
-        g = ft["geometry"]; lines = [g["coordinates"]] if g["type"] == "LineString" else g["coordinates"]
-        for ln in lines:
-            a = np.array(ln, np.float64)
-            if a[:, 0].max() < -60 and a[:, 1].min() > 24 and a[:, 0].min() > -170:
-                a[:, 0] += 360
-                out.append(np.stack([(a[:, 0] - LON0) * COS * K, (LAT1 - a[:, 1]) * K], 1))
-    return out
+    """No period borders drawn for 1803: the featured-region cross-hatch marks the
+    purchase boundary (the Mississippi); later US/Mexico (1848) lines would be anachronistic."""
+    return []
 
 
 def build(cache=None):
@@ -87,7 +112,7 @@ def build(cache=None):
     for r in hl: d.polygon([tuple(p) for p in r], fill=0)
     land = np.asarray(land) > 127
     al = Image.new("L", (w, h), 0); d = ImageDraw.Draw(al)
-    for r in _alaska(): d.polygon([tuple(p) for p in r], fill=255)
+    for r in _louisiana(): d.polygon([tuple(p) for p in r], fill=255)
     col = (np.asarray(al) > 127) & land
     inkm = np.zeros((h, w), np.float32)
     dist = cv2.distanceTransform((~land).astype(np.uint8), cv2.DIST_L2, 5)
@@ -145,11 +170,12 @@ def build(cache=None):
             d.text((x, y), c, font=f, fill=235); x += f.getlength(c) + sp
     label("PACIFIC  OCEAN", -165, 38, "italic", 130, 24)
     label("ARCTIC  OCEAN", -165, 80.5, "italic", 90, 18)
-    label("BERING SEA", 179, 57.5, "italic", 54, 10)
     label("RUSSIAN  EMPIRE", 95, 63, "serif", 130, 30)
+    label("FRANCE", 2, 44, "serif", 64, 16)
+    label("BRITAIN", -2, 55, "serif", 54, 12)
     label("BRITISH  NORTH  AMERICA", -109, 57.6, "serif", 70, 16)
-    label("UNITED  STATES", -101, 41.6, "serif", 90, 22)
-    label("ALASKA", -153, 63.6, "serif", 58, 14)
+    label("UNITED  STATES", -79, 34, "serif", 64, 16)
+    label("LOUISIANA", -99, 40, "serif", 84, 20)
     label("CHINA", 105, 36, "serif", 64, 16)
     a = np.asarray(im, np.float32) / 255
     gray = (255 - a * 230).astype(np.uint8)
