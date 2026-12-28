@@ -51,7 +51,7 @@ jobs:
           cache: pip
 
       - name: Install render dependencies
-        run: pip install numpy opencv-python-headless Pillow
+        run: pip install -r requirements.txt
 
       - name: Check ffmpeg
         run: ffmpeg -version | head -1
