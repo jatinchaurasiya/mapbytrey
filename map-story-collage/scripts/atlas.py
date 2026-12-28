@@ -86,7 +86,7 @@ def _louisiana():
             lo = lon + 360 if lon < 0 else lon
             pts.append(((lo - LON0) * COS * K, (LAT1 - lat) * K))
         arr = np.array(pts)
-        if arr[:, 0].ptp() < 20 or arr[:, 1].ptp() < 20:
+        if np.ptp(arr[:, 0]) < 20 or np.ptp(arr[:, 1]) < 20:
             continue
         out.append(arr)
     return out
