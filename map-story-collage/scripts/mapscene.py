@@ -34,14 +34,14 @@ def C(lon, lat, z):
 
 
 WIDE = C(180, 42, 0.17); WIDE2 = C(180, 42, 0.185)
-PARIS = C(2.35, 48.85, 1.35); FRANCE = C(8, 48, 0.6); ATL = C(-40, 42, 0.35); ATL2 = C(-20, 44, 0.32)
-EY = C(0, 42, 0.5); MIDW = C(-50, 41, 0.42); WASH = C(-77, 39, 1.3); MIDNO = C(-84, 35, 0.62)
+PARIS = C(2.35, 48.85, 1.35); FRANCE = C(8, 48, 0.6); EUR = C(30, 45, 0.35)
+EY = C(0, 42, 0.5); WASH = C(-77, 39, 1.3); MIDNO = C(-84, 35, 0.62)
 NOZ = C(-90, 31, 1.15); STZ = C(-90.2, 38.6, 0.95); NOZ2 = C(-90, 31, 0.95)
 LA0 = C(-98, 38, 0.62); LA1 = C(-98, 39, 0.72)
 
 KEYS = [(0, LA0), (STARTS[1] + 4, LA1), (STARTS[1] + 40, WIDE), (STARTS[2], WIDE), (STARTS[2] + 20, FRANCE),
-        (STARTS[3], FRANCE), (STARTS[3] + 20, ATL), (STARTS[4], ATL), (cue(4, "defend", 8), ATL2),
-        (STARTS[5], PARIS), (STARTS[6], EY), (STARTS[7], ATL), (STARTS[7] + 16, MIDW),
+        (STARTS[3], FRANCE), (STARTS[3] + 20, EUR), (STARTS[4], EUR), (cue(4, "defend", 8), WIDE),
+        (STARTS[5], PARIS), (STARTS[6], EY), (STARTS[7], EY), (cue(7, "acre", 20), WIDE),
         (STARTS[8], WASH), (cue(8, "constitution", 10), MIDNO), (STARTS[9], NOZ),
         (STARTS[10], STZ), (STARTS[11], NOZ2), (STARTS[11] + 20, WIDE), (STARTS[12], WIDE), (DUR, WIDE2)]
 
@@ -201,8 +201,8 @@ def build():
     els += card(2, [("Half a world", s3 + 6), ("away.", cue(2, "away", -4))], e3)
     els += [
         E("ink", cue(2, "france", 6), circle=PAR, r=(44, 34), seed=3, w=5, dur=10, until=STARTS[6]),
-        E("fig", cue(2, "france", 10), ll=PAR, dx=40, dy=48, text="PARIS", size=22, until=STARTS[4]),
-        E("piece", cue(2, "france", 2), name="tsar_m", ll=PAR, dx=170, dy=170, ang=-3, until=STARTS[6]),
+        E("fig", cue(2, "france", 10), ll=PAR, dx=40, dy=95, text="PARIS", size=22, until=STARTS[4]),
+        E("piece", cue(2, "france", 2), name="tsar_m", ll=PAR, dx=260, dy=230, ang=-3, until=STARTS[6]),
         E("ink", cue(2, "half", -4), path=arc, dashed=True, w=5, dur=cue(2, "away", 4) - cue(2, "half", -4), arrow=True, until=STARTS[3]),
         E("fig", cue(2, "world", 0), ll=(-60, 53.5), dy=-40, text="7,700 KM AWAY", size=26, until=e3 + 10),
         E("note", cue(2, "away", 6), ll=(-95, 44), dx=-40, dy=30, text="far, far away.", size=56, ang=3, until=e3),
@@ -211,15 +211,14 @@ def build():
     e4 = STARTS[4]; s4 = STARTS[3]
     els += card(3, [("Napoleon", s4 + 6), ("needed cash.", cue(3, "cash", -4))], e4)
     els += [
-        E("piece", cue(3, "cash", -2), name="bag_m", ll=PAR, dx=380, dy=40, ang=6, until=STARTS[6]),
         E("note", cue(3, "wars", 0), ll=PAR, dx=430, dy=-60, text="fund the wars!", size=64, ang=-6, until=e4),
     ]
     # ---- beat 4: Louisiana was too far away to defend (Britain next door across the Atlantic)
     e5 = STARTS[5]; s5 = STARTS[4]
-    grab = [(LON[0] + 0.5, LON[1] - 1), (-22, 47), (-55, 44), (-86, 37)]
+    grab = [(LON[0] + 0.5, LON[1] - 1), (-18, 56), (-52, 54), (-84, 44)]
     els += card(4, [("Too far", s5 + 6), ("to defend.", cue(4, "defend", -4))], e5)
     els += [
-        E("piece", cue(4, "defend", -2), name="crown_m", ll=LON, dx=150, dy=-20, ang=-8, until=e5),
+        E("piece", cue(4, "defend", -2), name="crown_m", ll=LON, dx=150, dy=-120, ang=-8, until=e5),
         E("fig", cue(4, "defend", 0), ll=LON, dx=150, dy=80, text="BRITAIN", size=24, until=e5),
         E("ink", cue(4, "away", -4), path=grab, arrow=True, w=6, dur=14, until=e5),
         E("note", cue(4, "defend", 4), ll=(-72, 45), text="can't defend it!", size=64, ang=-4, until=e5),
@@ -254,7 +253,7 @@ def build():
     els += card(8, [("The critics:", s9 + 6)], e9, note=("is that legal?!", cue(8, "constitution", 2)))
     els += [
         E("ink", cue(8, "critics", 4), circle=WAS, r=(52, 40), seed=11, w=5, dur=10, until=e9),
-        E("fig", cue(8, "critics", 8), ll=WAS, dy=70, text="WASHINGTON", size=24, until=STARTS[10]),
+        E("fig", cue(8, "critics", 8), ll=WAS, dy=70, text="WASHINGTON", size=24, until=STARTS[9]),
         E("clip", cue(8, "critics", -2), x=1530, y=330, w=420, seed=71, ang=3, scale=1.45,
           head="Is That Even Legal?", dek="Critics question the great purchase",
           body="President Jefferson sent envoys to buy New Orleans from France. They came home with the whole Louisiana "
@@ -279,7 +278,7 @@ def build():
     els += card(10, [("Westward,", s11 + 6), ("from St. Louis.", cue(10, "louis", -4))], e11)
     els += [
         E("ink", cue(10, "louis", -2), cross=STL, r=20, w=7, dur=6, until=STARTS[12]),
-        E("fig", cue(10, "louis", 2), ll=STL, dx=190, dy=0, text="ST. LOUIS 1804", size=26, until=STARTS[12]),
+        E("fig", cue(10, "louis", 2), ll=STL, dx=90, dy=-60, text="ST. LOUIS 1804", size=26, until=STARTS[12]),
         E("note", cue(10, "west", 2), ll=STL, dx=60, dy=70, text="westward ho!", size=64, ang=-4, until=e11),
     ]
     # ---- beat 11: Louisiana became a state in 1812
@@ -287,7 +286,7 @@ def build():
     els += card(11, [("Statehood:", s12 + 6), ("1812.", cue(11, "1812", -4))], e12)
     els += [
         E("ink", cue(11, "1812", -2), cross=NO, r=20, w=7, dur=6, until=STARTS[12]),
-        E("fig", cue(11, "1812", 2), ll=NO, dx=190, dy=0, text="LOUISIANA 1812", size=26, until=STARTS[12]),
+        E("fig", cue(11, "1812", 2), ll=NO, dx=90, dy=-60, text="LOUISIANA 1812", size=26, until=STARTS[12]),
         E("note", cue(11, "state", 4), ll=NO, dx=60, dy=70, text="a state!", size=64, ang=-4, until=e11),
     ]
     # ---- beat 12: France got cash. America got a continent.
