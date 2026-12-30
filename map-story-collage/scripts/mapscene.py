@@ -54,7 +54,7 @@ WA_WIDE = C(121.5, -27.5, 0.78, 2.5)
 CAMPION_Z = C(118.4, -31.0, 1.38, -4.0)
 CAMPION_PUNCH = C(118.4, -31.0, 1.62, 4.5)
 PERTH_CAMP = C(117.1, -31.4, 1.18, 0.0)
-CROSS_AUS = C(134.0, -32.2, 0.62, 0.0)
+CROSS_AUS = C(134.0, -31.0, 0.56, 0.0)
 CANB_Z = C(149.1, -35.0, 1.30, 3.0)
 
 
@@ -67,7 +67,7 @@ def _build_camera():
         (S[10] + 15, CAMPION_Z),
         (S[18], PERTH_CAMP),
         (S[22], CROSS_AUS),
-        (S[22] + 35, CANB_Z),
+        (S[23], CROSS_AUS),
         (S[28], CAMPION_Z),
         (S[31], CAMPION_PUNCH),
         (S[49], CANB_Z),

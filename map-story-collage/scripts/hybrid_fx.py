@@ -575,14 +575,16 @@ def draw_interactive_caption(cv, f, chunks, y_base=968):
     cur_x = x - ox
     base_y = y_base - 38 - oy
     for i, w in enumerate(words):
+        txt = w["raw"].upper()
         if f < w["f"]:
+            # Upcoming word in burst shown softly so ribbon never looks half-empty!
+            d.text((cur_x, base_y), txt, font=fn, fill=(140, 136, 128))
             cur_x += widths[i] + gap
             continue
         age = f - w["f"]
         k = ease_out(min(1.0, age / 4.0))
         is_speaking = (f >= w["f"] and (i == len(words) - 1 or f < words[i + 1]["f"]))
-        txt = w["raw"].upper()
-        dy = int((1.0 - k) * 14)
+        dy = int((1.0 - k) * 12)
         if is_speaking:
             # Punchy mustard highlighter box behind the active word!
             d.rectangle([cur_x - 10, base_y + dy - 4, cur_x + widths[i] + 10, base_y + dy + 64], fill=(237, 189, 46))
