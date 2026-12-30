@@ -24,7 +24,7 @@ Built for mobile scroll-stoppers where viewers decide in **1.5 seconds** whether
 3. **0:10–0:22 — The Absurd Turn (Open Loop):** Something goes hilariously or shockingly wrong. Add a real archival photo or primary receipt.
 4. **0:22–0:32 — The Big True Number Reveal:** 0.25s dead-air music drop → full-screen ransom/display number slams in (`12 BIRDS`, `10¢ TAX`, `9,860 ROUNDS`).
 5. **0:32–0:42 — Reversal / Plot Twist:** Subvert expectations with the under-told fact nobody mentions.
-6. **0:42–0:48 — Seamless Loop / Comment Trigger:** End on a punchy final line that either loops cleanly back into Sentence 1 OR drops a 1-line debate trigger. Zero "like and subscribe" filler.
+6. **0:42–0:54 — High-Note Close + Subscribe CTA:** End on a punchy 1-line debate trigger paired with a crisp, fast **subscribe CTA** at the very end (e.g., *"Subscribe for more weird map history — and tell me who really won."*). Never beg for likes/subscribes at the start; always place the subscribe ask right at the end after delivering the payoff.
 
 ## 3. Human Writing Rules (Jagged Trance Rhythm)
 - Write like a fast, witty friend telling a story at a party.

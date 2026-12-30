@@ -19,5 +19,6 @@ Always follow these rules for every video and thumbnail produced in this reposit
 ## 4. Human Storytelling & Retention Standards
 - Write in strict order: **1. Packaging → 2. Novelty Outline (2nd-best twist first, #1 twist second) → 3. 70%@30s Intro → 4. Body → 5. High-Note Outro**.
 - Zero housekeeping, zero "In today's video...", zero robotic uniform sentence length — enforce **Jagged Trance Rhythm** (mix 1–4 word punch jabs with natural conversational lines), **Audience of One ("you")**, **re-hooks every 20–30s**, and **visual resets every 1.5–3.0s**.
+- **Mandatory End Subscribe CTA:** Never ask to subscribe in the first 30 seconds, and **ALWAYS include a natural, punchy "subscribe" CTA at the end of every video** (both long-form and short-form) right after the payoff/debate closer.
 - Keep the locked **MapByTrey** 4-color vintage parchment/ink/beige/yellow identity (`#EFEBE3`, `#1D1C20`, `#F1EDE4`, `#EDBD2E`), real public-domain archival event photos styled as halftone collage prints, **interactive map outlines/radar pings/route arrows/spotlight dimming**, and **production 5-viseme phoneme lip-sync + natural eye-blink animated host cutaways**.
 - Support both `16:9` (`1920×1080` long-form) and `9:16` (`1080×1920` Shorts/Reels) via `render.yml` (`aspect` input / `MAPBYTREY_ASPECT` env var) with strict mobile safe zones on `9:16`.

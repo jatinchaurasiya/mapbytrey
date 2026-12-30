@@ -55,7 +55,7 @@ Target **70%+ retention at the 30-second mark**.
 4. **Simplification by Force:** Whenever you drop a historical number or treaty name, translate it immediately into plain human terms so the viewer feels smart.
 5. **Re-Hook Every 20–30 Seconds ("And/But Flip"):** Attention decays the second a point lands. Bridge every chapter with contrast (`"You'd think that was the rock-bottom moment... except the very next morning, someone bolted a machine gun to a pickup truck."`).
 6. **Anti-AI Banned Clichés:** Zero *"not X, but Y"*, zero forced lists of three, zero *"Furthermore / Interestingly / It's important to note"*, zero preachy moral endings.
-7. **Outro High Note ("Free Chocolate with the Check"):** Close the macro loop cleanly, deliver a quick unexpected mic-drop recap, and ask ONE crisp, genuinely debatable human question to spark comments.
+7. **Outro High Note + Natural Subscribe CTA ("Free Chocolate with the Check"):** Close the macro loop cleanly, deliver a quick unexpected mic-drop recap, drop ONE crisp, genuinely debatable human question to spark comments, and ALWAYS end with a short, natural **subscribe CTA** (e.g., *"Subscribe to MapByTrey for more weird maps and real history — and drop your take below."*). Never ask to subscribe in the first 30 seconds; always earn it and ask cleanly at the end.
 
 ---
 
