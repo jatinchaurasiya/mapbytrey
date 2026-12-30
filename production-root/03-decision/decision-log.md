@@ -5,3 +5,4 @@ Score ≥8/10 = viral-ready. Judging is local-rubric only (decision model remove
 - 2026-12-26T07:52:53+00:00 · "Why Did France Sell Half a Continent for Pocket Change?" · type=deal · number=15 million dollars (about 3 cents an acre) · mode=local-rubric · score=8/10 · VIRAL-READY — script it
 - 2026-12-26T07:52:53+00:00 · "Bolivia Has a Navy... But No Sea" · type=aftermath · number=— · mode=local-rubric · score=6/10 · STRONG — sharpen the hook, then script
 - 2026-12-26T08:05:50+00:00 · "Why Did France Sell Half a Continent for Pocket Change?" · type=deal · number=15 million dollars (about 3 cents an acre) · mode=local-rubric (model call failed) · score=8/10 · VIRAL-READY — script it
+- 2026-12-30T06:03:12+00:00 · "Bolivia Has a Navy... But No Sea. Who Really Killed Their Beach?" · type=aftermath · number=400 km coast lost, 5,000 sailors, 12-3 ICJ verdict · mode=local-rubric · score=9/10 · VIRAL-READY — script it

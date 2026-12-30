@@ -457,3 +457,170 @@ def clock():
     p.line([(130, 130), (130, 50)], 7, 0.1)                                               # minute hand on 12
     p.ell(130, 130, 10, 10, 0.1)
     g, m = p.done(); return g, m, {}
+
+
+# =============================================================== Bolivia Navy story props
+def patrol_boat():
+    """High-altitude lake/river naval patrol boat (halftone code-drawn cut-out)."""
+    w, h = 480, 260; p = Pic(w, h)
+    # hull
+    p.poly([(30, 170), (455, 165), (415, 228), (62, 228)], lin(30, 165, 62, 228, 0.56, 0.24))
+    p.poly([(30, 170), (455, 165), (448, 184), (36, 188)], 0.80)
+    # waterline stripe
+    p.line([(56, 212), (420, 212)], 6, 0.14)
+    # superstructure / wheelhouse
+    p.poly([(145, 108), (275, 108), (292, 168), (132, 168)], lin(132, 108, 292, 168, 0.86, 0.56))
+    p.poly([(136, 98), (282, 98), (280, 112), (140, 112)], 0.28)
+    for wx in (160, 198, 236):
+        p.poly([(wx, 120), (wx + 28, 120), (wx + 28, 144), (wx, 144)], 0.16)
+    # mast + radar
+    p.line([(206, 98), (206, 28)], 7, 0.22, into_mask=True)
+    p.line([(178, 52), (234, 52)], 5, 0.22, into_mask=True)
+    p.poly([(206, 30), (258, 38), (206, 52)], 0.72)
+    # tiny bow cannon
+    p.poly([(325, 142), (370, 142), (375, 168), (320, 168)], 0.30)
+    p.line([(368, 148), (432, 134)], 8, 0.18, into_mask=True)
+    # rail dots
+    for rx in range(60, 130, 18):
+        p.line([(rx, 152), (rx, 170)], 3, 0.26)
+    p.line([(55, 152), (130, 152)], 3, 0.26)
+    # portholes
+    for px in (110, 150, 295, 340, 380):
+        p.ell(px, 198, 7, 7, 0.16)
+    g, m = p.done(); return g, m, {"bow": (440, 168), "mast": (206, 28)}
+
+
+def admiral_cap():
+    """Naval officer visor cap (generic cut-out)."""
+    w, h = 380, 250; p = Pic(w, h)
+    # white crown
+    p.poly([(32, 118), (96, 48), (284, 48), (348, 118), (296, 154), (84, 154)], lin(0, 48, 0, 154, 0.96, 0.72))
+    p.line([(34, 118), (190, 96), (346, 118)], 3, 0.56)
+    # dark band
+    p.poly([(80, 142), (300, 142), (302, 188), (78, 188)], lin(0, 142, 0, 188, 0.24, 0.12))
+    # gold emblem badge (grayscale bright)
+    p.ell(190, 114, 24, 28, 0.88); p.ell(190, 114, 14, 18, 0.30)
+    # visor brim
+    p.poly([(78, 184), (302, 184), (318, 224), (190, 240), (62, 224)], lin(0, 184, 0, 240, 0.14, 0.30))
+    p.line([(96, 206), (190, 222), (284, 206)], 4, 0.72)
+    g, m = p.done(); return g, m, {}
+
+
+def nitrate_sack():
+    """Burlap saltpeter/fertilizer export sack."""
+    w, h = 290, 320; p = Pic(w, h)
+    body = p.poly([(58, 300), (36, 210), (54, 112), (104, 72), (186, 72), (236, 112), (254, 210), (232, 300)], lin(36, 72, 254, 300, 0.84, 0.44))
+    p.poly([(100, 76), (88, 30), (132, 54), (146, 22), (170, 52), (206, 28), (190, 76)], lin(0, 22, 0, 76, 0.78, 0.46))
+    p.line([(98, 76), (192, 76)], 10, 0.20)
+    p.grain_strokes(body, 140, 22, 0.48, 1.2, seed=21, ang=1.5)
+    p.shape(lambda d, s: d.text((88 * s, 162 * s), "NO3", fill=255, font=__import__("lib").font("anton", 58 * s)), 0.16, into_mask=False)
+    p.line([(72, 272), (218, 272)], 4, 0.30)
+    g, m = p.done(); return g, m, {}
+
+
+def locomotive():
+    """Vintage 1913 steam locomotive (Arica–La Paz railway)."""
+    w, h = 440, 250; p = Pic(w, h)
+    # boiler
+    p.poly([(70, 96), (340, 96), (340, 178), (70, 178)], lin(0, 96, 0, 178, 0.48, 0.20))
+    # cab
+    p.poly([(36, 44), (156, 44), (156, 182), (36, 182)], lin(36, 44, 156, 182, 0.62, 0.28))
+    p.poly([(24, 38), (168, 38), (168, 52), (24, 52)], 0.18)
+    p.poly([(62, 68), (128, 68), (128, 114), (62, 114)], 0.90)
+    # smokestack & dome
+    p.poly([(284, 34), (322, 34), (314, 98), (292, 98)], 0.24)
+    p.ell(222, 86, 26, 22, 0.56)
+    # puff smoke
+    for sx, sy, r in [(274, 24, 18), (236, 18, 22), (192, 20, 20)]:
+        p.ell(sx, sy, r, r * 0.72, 0.88)
+    # cowcatcher
+    p.poly([(340, 152), (416, 212), (340, 212)], 0.34)
+    # frame + wheels
+    p.poly([(28, 176), (370, 176), (370, 198), (28, 198)], 0.14)
+    for wx, wr in [(82, 36), (172, 36), (256, 36), (328, 24)]:
+        p.ell(wx, 206, wr, wr, 0.18)
+        p.ell(wx, 206, wr * 0.62, wr * 0.62, 0.62)
+        p.ell(wx, 206, 8, 8, 0.14)
+    p.line([(82, 206), (256, 206)], 8, 0.84)
+    g, m = p.done(); return g, m, {}
+
+
+def gavel():
+    """Judge's gavel and sound block (ICJ ruling)."""
+    w, h = 420, 310; p = Pic(w, h)
+    # sound block
+    p.poly([(196, 248), (392, 248), (402, 290), (186, 290)], lin(186, 248, 402, 290, 0.42, 0.18))
+    p.poly([(204, 234), (384, 234), (392, 250), (196, 250)], 0.66)
+    # handle angled down-left
+    p.line([(24, 256), (242, 92)], 26, lin(24, 256, 242, 92, 0.56, 0.32), into_mask=True)
+    # head angled perpendicular
+    p.poly([(180, 44), (240, 20), (318, 128), (258, 152)], lin(180, 20, 318, 152, 0.62, 0.22))
+    p.poly([(164, 50), (196, 36), (274, 144), (242, 158)], 0.20)
+    p.poly([(230, 18), (252, 10), (330, 118), (308, 126)], 0.20)
+    g, m = p.done(); return g, m, {"head": (250, 90)}
+
+
+def mineral_duo():
+    """Copper bar + lithium battery pack for Atacama resources."""
+    w, h = 400, 260; p = Pic(w, h)
+    # copper ingot (left)
+    p.poly([(22, 152), (178, 152), (156, 98), (48, 98)], lin(22, 98, 178, 152, 0.86, 0.50))
+    p.poly([(22, 152), (178, 152), (192, 218), (12, 218)], lin(12, 152, 192, 218, 0.54, 0.24))
+    p.shape(lambda d, s: d.text((70 * s, 166 * s), "Cu", fill=255, font=__import__("lib").font("serifb", 48 * s)), 0.88, into_mask=False)
+    # battery pack (right)
+    p.poly([(232, 62), (376, 62), (376, 224), (232, 224)], lin(232, 62, 376, 224, 0.72, 0.34))
+    p.poly([(264, 34), (300, 34), (300, 64), (264, 64)], 0.20)
+    p.poly([(310, 34), (346, 34), (346, 64), (310, 64)], 0.20)
+    p.shape(lambda d, s: d.text((274 * s, 110 * s), "Li", fill=255, font=__import__("lib").font("anton", 76 * s)), 0.94, into_mask=False)
+    p.line([(248, 198), (360, 198)], 8, 0.14)
+    g, m = p.done(); return g, m, {}
+
+
+def rust_arch():
+    """Weathered BoliviaMar memorial archway on empty sand."""
+    w, h = 420, 290; p = Pic(w, h)
+    # sand base
+    p.poly([(14, 240), (140, 228), (280, 232), (406, 242), (406, 276), (14, 276)], lin(0, 228, 0, 276, 0.80, 0.52))
+    # arch pillars & curved top
+    p.poly([(86, 238), (118, 238), (126, 78), (94, 78)], lin(86, 78, 126, 238, 0.52, 0.24))
+    p.poly([(302, 238), (334, 238), (326, 78), (294, 78)], lin(294, 78, 334, 238, 0.52, 0.24))
+    p.poly([(74, 52), (346, 52), (338, 92), (82, 92)], lin(0, 52, 0, 92, 0.42, 0.18))
+    p.grain_strokes(p.m, 65, 22, 0.22, 1.5, seed=33, ang=1.3)
+    p.line([(16, 260), (404, 260)], 4, 0.36)
+    g, m = p.done(); return g, m, {}
+
+
+def dictator_bust(seed=1, glasses=True):
+    """Generic cartoon-halftone military leader bust (never a likeness)."""
+    w, h = 290, 340; p = Pic(w, h)
+    # shoulders / uniform
+    p.poly([(22, 338), (44, 226), (108, 198), (182, 198), (246, 226), (268, 338)], lin(22, 198, 268, 338, 0.48, 0.18))
+    # epaulettes
+    p.poly([(46, 214), (108, 196), (114, 222), (42, 240)], 0.80)
+    p.poly([(182, 196), (244, 214), (248, 240), (176, 222)], 0.80)
+    # medals
+    for mx in (78, 96, 114):
+        p.ell(mx, 258, 7, 10, 0.86)
+    # sash
+    p.line([(100, 200), (222, 332)], 22, 0.72)
+    # neck + head
+    p.poly([(124, 174), (166, 174), (170, 210), (120, 210)], 0.60)
+    p.ell(145, 132, 48, 56, lin(98, 76, 192, 188, 0.84, 0.56))
+    # peaked cap
+    p.poly([(80, 96), (106, 44), (184, 44), (210, 96), (186, 108), (104, 108)], 0.32)
+    p.poly([(96, 98), (194, 98), (198, 114), (92, 114)], 0.14)
+    p.ell(145, 76, 10, 10, 0.82)
+    # eyes / glasses
+    if glasses:
+        p.poly([(106, 122), (140, 122), (138, 140), (108, 140)], 0.10)
+        p.poly([(150, 122), (184, 122), (182, 140), (152, 140)], 0.10)
+        p.line([(104, 124), (186, 124)], 4, 0.10)
+    else:
+        p.ell(126, 128, 7, 6, 0.12); p.ell(164, 128, 7, 6, 0.12)
+        p.line([(114, 116), (138, 119)], 5, 0.16); p.line([(152, 119), (176, 116)], 5, 0.16)
+    # stern mouth / mustache
+    if seed % 2 == 0:
+        p.poly([(124, 152), (166, 152), (162, 164), (128, 164)], 0.22)
+    else:
+        p.line([(126, 160), (164, 160)], 5, 0.20)
+    g, m = p.done(); return g, m, {"face": (145, 132)}

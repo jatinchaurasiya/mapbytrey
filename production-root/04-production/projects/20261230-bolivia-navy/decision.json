@@ -1,0 +1,30 @@
+{
+  "input": {
+    "title": "Bolivia Has a Navy... But No Sea. Who Really Killed Their Beach?",
+    "first_line": "Why does a country with zero ocean keep a five-thousand-sailor navy?",
+    "type": "aftermath",
+    "number": "400 km coast lost, 5,000 sailors, 12-3 ICJ verdict",
+    "places": "Bolivia,Antofagasta,Lake Titicaca,Arica,Ilo,The Hague"
+  },
+  "local_rubric": {
+    "parts": {
+      "curiosity_gap": 3,
+      "true_number_stake": 2,
+      "absurdity_contradiction": 2,
+      "movement_promise": 1,
+      "payoff_shareability": 1
+    },
+    "total": 9,
+    "notes": [
+      "question hook (+2 curiosity gap)",
+      "ellipsis withholding (+1 curiosity gap)",
+      "true reveal number supplied (+2)",
+      "contradiction language ['but no', 'no sea'] (+2)",
+      "movement promised (6 places, journey verb) (+1)",
+      "full-arc script present, 8+ lines (+1 payoff)"
+    ]
+  },
+  "mode": "local-rubric",
+  "total": 9,
+  "verdict": "VIRAL-READY \u2014 script it"
+}

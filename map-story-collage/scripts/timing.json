@@ -1,781 +1,5136 @@
 {
  "words": [
   {
-   "w": "in",
-   "raw": "In",
-   "t": 0.04,
-   "f": 1,
+   "w": "why",
+   "raw": "Why",
+   "t": 0.0,
+   "f": 0,
    "span": 0
   },
   {
-   "w": "1867",
-   "raw": "1867,",
-   "t": 0.216,
-   "f": 6,
+   "w": "does",
+   "raw": "does",
+   "t": 0.183,
+   "f": 5,
    "span": 0
-  },
-  {
-   "w": "america",
-   "raw": "America",
-   "t": 1.64,
-   "f": 49,
-   "span": 1
-  },
-  {
-   "w": "bought",
-   "raw": "bought",
-   "t": 2.455,
-   "f": 74,
-   "span": 1
-  },
-  {
-   "w": "alaska",
-   "raw": "Alaska.",
-   "t": 2.659,
-   "f": 80,
-   "span": 1
-  },
-  {
-   "w": "the",
-   "raw": "The",
-   "t": 3.77,
-   "f": 113,
-   "span": 2
-  },
-  {
-   "w": "seller",
-   "raw": "seller",
-   "t": 3.977,
-   "f": 119,
-   "span": 2
-  },
-  {
-   "w": "was",
-   "raw": "was",
-   "t": 4.39,
-   "f": 132,
-   "span": 2
-  },
-  {
-   "w": "russia",
-   "raw": "Russia,",
-   "t": 4.597,
-   "f": 138,
-   "span": 2
-  },
-  {
-   "w": "half",
-   "raw": "half",
-   "t": 5.25,
-   "f": 158,
-   "span": 3
   },
   {
    "w": "a",
    "raw": "a",
-   "t": 5.47,
-   "f": 164,
-   "span": 3
+   "t": 0.366,
+   "f": 11,
+   "span": 0
   },
   {
-   "w": "world",
-   "raw": "world",
-   "t": 5.69,
-   "f": 171,
-   "span": 3
+   "w": "country",
+   "raw": "country",
+   "t": 0.549,
+   "f": 16,
+   "span": 0
   },
   {
-   "w": "away",
-   "raw": "away.",
-   "t": 5.91,
-   "f": 177,
-   "span": 3
+   "w": "with",
+   "raw": "with",
+   "t": 0.916,
+   "f": 27,
+   "span": 0
   },
   {
-   "w": "russia",
-   "raw": "Russia",
-   "t": 6.87,
-   "f": 206,
-   "span": 4
+   "w": "zero",
+   "raw": "zero",
+   "t": 1.099,
+   "f": 33,
+   "span": 0
   },
   {
-   "w": "was",
-   "raw": "was",
-   "t": 7.282,
-   "f": 218,
-   "span": 4
+   "w": "ocean",
+   "raw": "ocean",
+   "t": 1.465,
+   "f": 44,
+   "span": 0
   },
   {
-   "w": "broke",
-   "raw": "broke",
-   "t": 7.488,
-   "f": 225,
-   "span": 4
+   "w": "keep",
+   "raw": "keep",
+   "t": 1.831,
+   "f": 55,
+   "span": 0
   },
   {
-   "w": "after",
-   "raw": "after",
-   "t": 7.695,
-   "f": 231,
-   "span": 4
+   "w": "a",
+   "raw": "a",
+   "t": 2.015,
+   "f": 60,
+   "span": 0
   },
   {
-   "w": "losing",
-   "raw": "losing",
-   "t": 8.107,
-   "f": 243,
-   "span": 4
+   "w": "fivethousandsailor",
+   "raw": "five-thousand-sailor",
+   "t": 2.198,
+   "f": 66,
+   "span": 0
   },
   {
-   "w": "the",
-   "raw": "the",
-   "t": 8.519,
-   "f": 256,
-   "span": 4
+   "w": "navy",
+   "raw": "navy?",
+   "t": 3.297,
+   "f": 99,
+   "span": 0
   },
   {
-   "w": "crimean",
-   "raw": "Crimean",
-   "t": 8.725,
-   "f": 262,
-   "span": 4
+   "w": "meet",
+   "raw": "Meet",
+   "t": 3.914,
+   "f": 117,
+   "span": 1
   },
   {
-   "w": "war",
-   "raw": "War.",
-   "t": 9.344,
-   "f": 280,
-   "span": 4
-  },
-  {
-   "w": "and",
-   "raw": "And",
-   "t": 9.87,
-   "f": 296,
-   "span": 5
-  },
-  {
-   "w": "it",
-   "raw": "it",
-   "t": 10.037,
-   "f": 301,
-   "span": 5
-  },
-  {
-   "w": "feared",
-   "raw": "feared",
-   "t": 10.203,
-   "f": 306,
-   "span": 5
-  },
-  {
-   "w": "britain",
-   "raw": "Britain",
-   "t": 10.537,
-   "f": 316,
-   "span": 5
-  },
-  {
-   "w": "would",
-   "raw": "would",
-   "t": 10.87,
-   "f": 326,
-   "span": 5
-  },
-  {
-   "w": "just",
-   "raw": "just",
-   "t": 11.037,
-   "f": 331,
-   "span": 5
-  },
-  {
-   "w": "take",
-   "raw": "take",
-   "t": 11.203,
-   "f": 336,
-   "span": 5
-  },
-  {
-   "w": "alaska",
-   "raw": "Alaska",
-   "t": 11.37,
-   "f": 341,
-   "span": 5
-  },
-  {
-   "w": "anyway",
-   "raw": "anyway.",
-   "t": 11.87,
-   "f": 356,
-   "span": 5
-  },
-  {
-   "w": "so",
-   "raw": "So",
-   "t": 12.84,
-   "f": 385,
-   "span": 6
-  },
-  {
-   "w": "in",
-   "raw": "in",
-   "t": 13.06,
-   "f": 392,
-   "span": 6
-  },
-  {
-   "w": "washington",
-   "raw": "Washington,",
-   "t": 13.28,
-   "f": 398,
-   "span": 6
-  },
-  {
-   "w": "at",
-   "raw": "at",
-   "t": 13.94,
-   "f": 418,
-   "span": 6
-  },
-  {
-   "w": "four",
-   "raw": "four",
-   "t": 14.16,
-   "f": 425,
-   "span": 6
-  },
-  {
-   "w": "in",
-   "raw": "in",
-   "t": 14.38,
-   "f": 431,
-   "span": 6
-  },
-  {
-   "w": "the",
-   "raw": "the",
-   "t": 14.6,
-   "f": 438,
-   "span": 6
-  },
-  {
-   "w": "morning",
-   "raw": "morning,",
-   "t": 14.82,
-   "f": 445,
-   "span": 6
-  },
-  {
-   "w": "they",
-   "raw": "they",
-   "t": 15.53,
-   "f": 466,
-   "span": 7
-  },
-  {
-   "w": "signed",
-   "raw": "signed.",
-   "t": 15.86,
-   "f": 476,
-   "span": 7
-  },
-  {
-   "w": "the",
-   "raw": "The",
-   "t": 16.68,
-   "f": 500,
-   "span": 8
-  },
-  {
-   "w": "price",
-   "raw": "price:",
-   "t": 16.965,
-   "f": 509,
-   "span": 8
-  },
-  {
-   "w": "seven",
-   "raw": "seven",
-   "t": 17.47,
-   "f": 524,
-   "span": 9
-  },
-  {
-   "w": "point",
-   "raw": "point",
-   "t": 17.985,
-   "f": 540,
-   "span": 9
-  },
-  {
-   "w": "two",
-   "raw": "two",
-   "t": 18.242,
-   "f": 547,
-   "span": 9
-  },
-  {
-   "w": "million",
-   "raw": "million",
-   "t": 18.5,
-   "f": 555,
-   "span": 9
-  },
-  {
-   "w": "dollars",
-   "raw": "dollars.",
-   "t": 19.015,
-   "f": 570,
-   "span": 9
-  },
-  {
-   "w": "about",
-   "raw": "About",
-   "t": 19.86,
-   "f": 596,
-   "span": 10
-  },
-  {
-   "w": "two",
-   "raw": "two",
-   "t": 20.249,
-   "f": 607,
-   "span": 10
-  },
-  {
-   "w": "cents",
-   "raw": "cents",
-   "t": 20.443,
-   "f": 613,
-   "span": 10
-  },
-  {
-   "w": "an",
-   "raw": "an",
-   "t": 20.637,
-   "f": 619,
-   "span": 10
-  },
-  {
-   "w": "acre",
-   "raw": "acre.",
-   "t": 20.831,
-   "f": 625,
-   "span": 10
-  },
-  {
-   "w": "newspapers",
-   "raw": "Newspapers",
-   "t": 21.75,
-   "f": 652,
-   "span": 11
-  },
-  {
-   "w": "mocked",
-   "raw": "mocked",
-   "t": 22.506,
-   "f": 675,
-   "span": 11
-  },
-  {
-   "w": "it",
-   "raw": "it",
-   "t": 22.758,
-   "f": 683,
-   "span": 11
-  },
-  {
-   "w": "as",
-   "raw": "as",
-   "t": 23.01,
-   "f": 690,
-   "span": 11
-  },
-  {
-   "w": "sewards",
-   "raw": "Seward's",
-   "t": 23.262,
-   "f": 698,
-   "span": 11
-  },
-  {
-   "w": "folly",
-   "raw": "Folly.",
-   "t": 23.766,
-   "f": 713,
-   "span": 11
-  },
-  {
-   "w": "in",
-   "raw": "In",
-   "t": 24.81,
-   "f": 744,
-   "span": 12
-  },
-  {
-   "w": "sitka",
-   "raw": "Sitka,",
-   "t": 25.033,
-   "f": 751,
-   "span": 12
-  },
-  {
-   "w": "the",
-   "raw": "the",
-   "t": 25.7,
-   "f": 771,
-   "span": 13
-  },
-  {
-   "w": "russian",
-   "raw": "Russian",
-   "t": 25.965,
-   "f": 779,
-   "span": 13
-  },
-  {
-   "w": "flag",
-   "raw": "flag",
-   "t": 26.495,
-   "f": 795,
-   "span": 13
-  },
-  {
-   "w": "came",
-   "raw": "came",
-   "t": 26.76,
-   "f": 803,
-   "span": 13
-  },
-  {
-   "w": "down",
-   "raw": "down.",
-   "t": 27.025,
-   "f": 811,
-   "span": 13
-  },
-  {
-   "w": "then",
-   "raw": "Then",
-   "t": 27.89,
-   "f": 837,
-   "span": 14
-  },
-  {
-   "w": "came",
-   "raw": "came",
-   "t": 28.36,
-   "f": 851,
-   "span": 14
-  },
-  {
-   "w": "gold",
-   "raw": "gold.",
-   "t": 28.83,
-   "f": 865,
-   "span": 14
-  },
-  {
-   "w": "juneau",
-   "raw": "Juneau,",
-   "t": 29.62,
-   "f": 889,
-   "span": 15
-  },
-  {
-   "w": "1880",
-   "raw": "1880.",
-   "t": 30.134,
-   "f": 904,
-   "span": 15
-  },
-  {
-   "w": "nome",
-   "raw": "Nome,",
-   "t": 31.36,
-   "f": 941,
-   "span": 16
-  },
-  {
-   "w": "1899",
-   "raw": "1899.",
-   "t": 31.567,
-   "f": 947,
-   "span": 16
-  },
-  {
-   "w": "then",
-   "raw": "Then",
-   "t": 33.44,
-   "f": 1003,
-   "span": 17
-  },
-  {
-   "w": "oil",
-   "raw": "oil.",
-   "t": 33.95,
-   "f": 1019,
-   "span": 18
-  },
-  {
-   "w": "prudhoe",
-   "raw": "Prudhoe",
-   "t": 34.71,
-   "f": 1041,
-   "span": 19
-  },
-  {
-   "w": "bay",
-   "raw": "Bay,",
-   "t": 35.1,
-   "f": 1053,
-   "span": 19
-  },
-  {
-   "w": "1968",
-   "raw": "1968.",
-   "t": 35.295,
-   "f": 1059,
-   "span": 19
-  },
-  {
-   "w": "the",
-   "raw": "The",
-   "t": 37.1,
-   "f": 1113,
-   "span": 20
-  },
-  {
-   "w": "folly",
-   "raw": "folly",
-   "t": 37.308,
-   "f": 1119,
-   "span": 20
-  },
-  {
-   "w": "became",
-   "raw": "became",
-   "t": 37.725,
-   "f": 1132,
-   "span": 20
-  },
-  {
-   "w": "the",
-   "raw": "the",
-   "t": 38.142,
-   "f": 1144,
-   "span": 20
-  },
-  {
-   "w": "deal",
-   "raw": "deal",
-   "t": 38.35,
-   "f": 1150,
-   "span": 20
-  },
-  {
-   "w": "of",
-   "raw": "of",
-   "t": 38.558,
-   "f": 1157,
-   "span": 20
-  },
-  {
-   "w": "the",
-   "raw": "the",
-   "t": 38.767,
-   "f": 1163,
-   "span": 20
-  },
-  {
-   "w": "century",
-   "raw": "century.",
-   "t": 38.975,
-   "f": 1169,
-   "span": 20
-  },
-  {
-   "w": "and",
-   "raw": "And",
-   "t": 40.01,
-   "f": 1200,
-   "span": 21
-  },
-  {
-   "w": "russia",
-   "raw": "Russia?",
-   "t": 40.187,
-   "f": 1206,
-   "span": 21
+   "w": "bolivia",
+   "raw": "Bolivia.",
+   "t": 4.069,
+   "f": 122,
+   "span": 1
   },
   {
    "w": "it",
    "raw": "It",
-   "t": 40.93,
-   "f": 1228,
-   "span": 22
+   "t": 4.794,
+   "f": 144,
+   "span": 2
   },
   {
-   "w": "sold",
-   "raw": "sold",
-   "t": 41.175,
-   "f": 1235,
-   "span": 22
+   "w": "has",
+   "raw": "has",
+   "t": 4.977,
+   "f": 149,
+   "span": 2
+  },
+  {
+   "w": "admirals",
+   "raw": "admirals,",
+   "t": 5.159,
+   "f": 155,
+   "span": 2
+  },
+  {
+   "w": "patrol",
+   "raw": "patrol",
+   "t": 5.707,
+   "f": 171,
+   "span": 2
+  },
+  {
+   "w": "boats",
+   "raw": "boats,",
+   "t": 6.072,
+   "f": 182,
+   "span": 2
+  },
+  {
+   "w": "and",
+   "raw": "and",
+   "t": 6.255,
+   "f": 188,
+   "span": 2
+  },
+  {
+   "w": "a",
+   "raw": "a",
+   "t": 6.437,
+   "f": 193,
+   "span": 2
+  },
+  {
+   "w": "holiday",
+   "raw": "holiday",
+   "t": 6.62,
+   "f": 199,
+   "span": 2
+  },
+  {
+   "w": "called",
+   "raw": "called",
+   "t": 7.168,
+   "f": 215,
+   "span": 2
+  },
+  {
+   "w": "day",
+   "raw": "Day",
+   "t": 7.533,
+   "f": 226,
+   "span": 2
+  },
+  {
+   "w": "of",
+   "raw": "of",
+   "t": 7.715,
+   "f": 231,
+   "span": 2
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 7.898,
+   "f": 237,
+   "span": 2
+  },
+  {
+   "w": "sea",
+   "raw": "Sea.",
+   "t": 8.08,
+   "f": 242,
+   "span": 2
+  },
+  {
+   "w": "it",
+   "raw": "It",
+   "t": 8.502,
+   "f": 255,
+   "span": 3
+  },
+  {
+   "w": "just",
+   "raw": "just",
+   "t": 8.675,
+   "f": 260,
+   "span": 3
+  },
+  {
+   "w": "forgot",
+   "raw": "forgot",
+   "t": 8.848,
+   "f": 265,
+   "span": 3
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 9.195,
+   "f": 276,
+   "span": 3
+  },
+  {
+   "w": "ocean",
+   "raw": "ocean",
+   "t": 9.368,
+   "f": 281,
+   "span": 3
+  },
+  {
+   "w": "part",
+   "raw": "part.",
+   "t": 9.715,
+   "f": 291,
+   "span": 3
+  },
+  {
+   "w": "its",
+   "raw": "Its",
+   "t": 10.126,
+   "f": 304,
+   "span": 4
+  },
+  {
+   "w": "sailors",
+   "raw": "sailors",
+   "t": 10.332,
+   "f": 310,
+   "span": 4
+  },
+  {
+   "w": "train",
+   "raw": "train",
+   "t": 10.743,
+   "f": 322,
+   "span": 4
+  },
+  {
+   "w": "on",
+   "raw": "on",
+   "t": 10.948,
+   "f": 328,
+   "span": 4
+  },
+  {
+   "w": "lake",
+   "raw": "Lake",
+   "t": 11.154,
+   "f": 335,
+   "span": 4
+  },
+  {
+   "w": "titicaca",
+   "raw": "Titicaca,",
+   "t": 11.36,
+   "f": 341,
+   "span": 4
+  },
+  {
+   "w": "twelve",
+   "raw": "twelve",
+   "t": 12.182,
+   "f": 365,
+   "span": 4
+  },
+  {
+   "w": "thousand",
+   "raw": "thousand",
+   "t": 12.387,
+   "f": 372,
+   "span": 4
+  },
+  {
+   "w": "five",
+   "raw": "five",
+   "t": 12.799,
+   "f": 384,
+   "span": 4
+  },
+  {
+   "w": "hundred",
+   "raw": "hundred",
+   "t": 13.004,
+   "f": 390,
+   "span": 4
+  },
+  {
+   "w": "feet",
+   "raw": "feet",
+   "t": 13.415,
+   "f": 402,
+   "span": 4
+  },
+  {
+   "w": "up",
+   "raw": "up",
+   "t": 13.621,
+   "f": 409,
+   "span": 4
+  },
+  {
+   "w": "in",
+   "raw": "in",
+   "t": 13.827,
+   "f": 415,
+   "span": 4
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 14.032,
+   "f": 421,
+   "span": 4
+  },
+  {
+   "w": "andes",
+   "raw": "Andes.",
+   "t": 14.238,
+   "f": 427,
+   "span": 4
+  },
+  {
+   "w": "not",
+   "raw": "Not",
+   "t": 14.89,
+   "f": 447,
+   "span": 5
+  },
+  {
+   "w": "a",
+   "raw": "a",
+   "t": 15.161,
+   "f": 455,
+   "span": 5
+  },
+  {
+   "w": "single",
+   "raw": "single",
+   "t": 15.432,
+   "f": 463,
+   "span": 5
+  },
+  {
+   "w": "shark",
+   "raw": "shark",
+   "t": 15.703,
+   "f": 471,
+   "span": 5
+  },
+  {
+   "w": "in",
+   "raw": "in",
+   "t": 15.974,
+   "f": 479,
+   "span": 5
+  },
+  {
+   "w": "sight",
+   "raw": "sight.",
+   "t": 16.245,
+   "f": 487,
+   "span": 5
+  },
+  {
+   "w": "yet",
+   "raw": "Yet",
+   "t": 16.765,
+   "f": 503,
+   "span": 6
+  },
+  {
+   "w": "politicians",
+   "raw": "politicians",
+   "t": 16.956,
+   "f": 509,
+   "span": 6
+  },
+  {
+   "w": "still",
+   "raw": "still",
+   "t": 17.72,
+   "f": 532,
+   "span": 6
+  },
+  {
+   "w": "swear",
+   "raw": "swear",
+   "t": 17.911,
+   "f": 537,
+   "span": 6
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 18.102,
+   "f": 543,
+   "span": 6
+  },
+  {
+   "w": "pacific",
+   "raw": "Pacific",
+   "t": 18.294,
+   "f": 549,
+   "span": 6
+  },
+  {
+   "w": "is",
+   "raw": "is",
+   "t": 18.867,
+   "f": 566,
+   "span": 6
+  },
+  {
+   "w": "coming",
+   "raw": "coming",
+   "t": 19.058,
+   "f": 572,
+   "span": 6
+  },
+  {
+   "w": "back",
+   "raw": "back.",
+   "t": 19.44,
+   "f": 583,
+   "span": 6
+  },
+  {
+   "w": "here",
+   "raw": "Here",
+   "t": 19.882,
+   "f": 596,
+   "span": 7
+  },
+  {
+   "w": "is",
+   "raw": "is",
+   "t": 20.009,
+   "f": 600,
+   "span": 7
+  },
+  {
+   "w": "how",
+   "raw": "how",
+   "t": 20.136,
+   "f": 604,
+   "span": 7
+  },
+  {
+   "w": "a",
+   "raw": "a",
+   "t": 20.263,
+   "f": 608,
+   "span": 7
+  },
+  {
+   "w": "tencent",
+   "raw": "ten-cent",
+   "t": 20.39,
+   "f": 612,
+   "span": 7
+  },
+  {
+   "w": "tax",
+   "raw": "tax",
+   "t": 20.645,
+   "f": 619,
+   "span": 7
+  },
+  {
+   "w": "started",
+   "raw": "started",
+   "t": 20.772,
+   "f": 623,
+   "span": 7
+  },
+  {
+   "w": "one",
+   "raw": "one",
+   "t": 21.026,
+   "f": 631,
+   "span": 7
+  },
+  {
+   "w": "of",
+   "raw": "of",
+   "t": 21.28,
+   "f": 638,
+   "span": 7
+  },
+  {
+   "w": "south",
+   "raw": "South",
+   "t": 21.407,
+   "f": 642,
+   "span": 7
+  },
+  {
+   "w": "americas",
+   "raw": "America's",
+   "t": 21.534,
+   "f": 646,
+   "span": 7
+  },
+  {
+   "w": "pettiest",
+   "raw": "pettiest",
+   "t": 22.043,
+   "f": 661,
+   "span": 7
+  },
+  {
+   "w": "border",
+   "raw": "border",
+   "t": 22.297,
+   "f": 669,
+   "span": 7
+  },
+  {
+   "w": "fights",
+   "raw": "fights.",
+   "t": 22.551,
+   "f": 677,
+   "span": 7
+  },
+  {
+   "w": "rewind",
+   "raw": "Rewind",
+   "t": 22.802,
+   "f": 684,
+   "span": 8
+  },
+  {
+   "w": "to",
+   "raw": "to",
+   "t": 23.237,
+   "f": 697,
+   "span": 8
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 23.455,
+   "f": 704,
+   "span": 8
+  },
+  {
+   "w": "1870s",
+   "raw": "1870s.",
+   "t": 23.672,
+   "f": 710,
+   "span": 8
+  },
+  {
+   "w": "bolivia",
+   "raw": "Bolivia",
+   "t": 24.147,
+   "f": 724,
+   "span": 9
+  },
+  {
+   "w": "actually",
+   "raw": "actually",
+   "t": 24.796,
+   "f": 744,
+   "span": 9
+  },
+  {
+   "w": "owned",
+   "raw": "owned",
+   "t": 25.445,
+   "f": 763,
+   "span": 9
+  },
+  {
+   "w": "four",
+   "raw": "four",
+   "t": 25.877,
+   "f": 776,
+   "span": 9
+  },
+  {
+   "w": "hundred",
+   "raw": "hundred",
+   "t": 26.093,
+   "f": 783,
+   "span": 9
+  },
+  {
+   "w": "kilometers",
+   "raw": "kilometers",
+   "t": 26.526,
+   "f": 796,
+   "span": 9
+  },
+  {
+   "w": "of",
+   "raw": "of",
+   "t": 27.391,
+   "f": 822,
+   "span": 9
+  },
+  {
+   "w": "pacific",
+   "raw": "Pacific",
+   "t": 27.607,
+   "f": 828,
+   "span": 9
+  },
+  {
+   "w": "coastline",
+   "raw": "coastline",
+   "t": 28.256,
+   "f": 848,
+   "span": 9
+  },
+  {
+   "w": "in",
+   "raw": "in",
+   "t": 28.689,
+   "f": 861,
+   "span": 9
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 28.905,
+   "f": 867,
+   "span": 9
+  },
+  {
+   "w": "atacama",
+   "raw": "Atacama",
+   "t": 29.121,
+   "f": 874,
+   "span": 9
+  },
+  {
+   "w": "desert",
+   "raw": "Desert.",
+   "t": 29.986,
+   "f": 900,
+   "span": 9
+  },
+  {
+   "w": "nobody",
+   "raw": "Nobody",
+   "t": 30.655,
+   "f": 920,
+   "span": 10
+  },
+  {
+   "w": "cared",
+   "raw": "cared",
+   "t": 31.154,
+   "f": 935,
+   "span": 10
+  },
+  {
+   "w": "about",
+   "raw": "about",
+   "t": 31.487,
+   "f": 945,
+   "span": 10
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 31.82,
+   "f": 955,
+   "span": 10
+  },
+  {
+   "w": "sand",
+   "raw": "sand",
+   "t": 31.987,
+   "f": 960,
+   "span": 10
+  },
+  {
+   "w": "until",
+   "raw": "until",
+   "t": 32.153,
+   "f": 965,
+   "span": 10
+  },
+  {
+   "w": "europe",
+   "raw": "Europe",
+   "t": 32.486,
+   "f": 975,
+   "span": 10
+  },
+  {
+   "w": "wanted",
+   "raw": "wanted",
+   "t": 32.819,
+   "f": 985,
+   "span": 10
+  },
+  {
+   "w": "its",
+   "raw": "its",
+   "t": 33.152,
+   "f": 995,
+   "span": 10
+  },
+  {
+   "w": "sodium",
+   "raw": "sodium",
+   "t": 33.318,
+   "f": 1000,
+   "span": 10
+  },
+  {
+   "w": "nitrate",
+   "raw": "nitrate.",
+   "t": 33.651,
+   "f": 1010,
+   "span": 10
+  },
+  {
+   "w": "fertilizer",
+   "raw": "Fertilizer",
+   "t": 34.229,
+   "f": 1027,
+   "span": 11
+  },
+  {
+   "w": "and",
+   "raw": "and",
+   "t": 34.971,
+   "f": 1049,
+   "span": 11
+  },
+  {
+   "w": "gunpowder",
+   "raw": "gunpowder.",
+   "t": 35.157,
+   "f": 1055,
+   "span": 11
+  },
+  {
+   "w": "desert",
+   "raw": "Desert",
+   "t": 35.962,
+   "f": 1079,
+   "span": 12
+  },
+  {
+   "w": "dirt",
+   "raw": "dirt",
+   "t": 36.322,
+   "f": 1090,
+   "span": 12
+  },
+  {
+   "w": "turned",
+   "raw": "turned",
+   "t": 36.502,
+   "f": 1095,
+   "span": 12
+  },
+  {
+   "w": "into",
+   "raw": "into",
+   "t": 36.862,
+   "f": 1106,
+   "span": 12
+  },
+  {
+   "w": "cash",
+   "raw": "cash",
+   "t": 37.221,
+   "f": 1117,
+   "span": 12
+  },
+  {
+   "w": "overnight",
+   "raw": "overnight.",
+   "t": 37.401,
+   "f": 1122,
+   "span": 12
+  },
+  {
+   "w": "british",
+   "raw": "British",
+   "t": 38.185,
+   "f": 1146,
+   "span": 13
+  },
+  {
+   "w": "capital",
+   "raw": "capital",
+   "t": 38.538,
+   "f": 1156,
+   "span": 13
+  },
+  {
+   "w": "poured",
+   "raw": "poured",
+   "t": 39.067,
+   "f": 1172,
+   "span": 13
+  },
+  {
+   "w": "in",
+   "raw": "in",
+   "t": 39.42,
+   "f": 1183,
+   "span": 13
+  },
+  {
+   "w": "while",
+   "raw": "while",
+   "t": 39.596,
+   "f": 1188,
+   "span": 13
+  },
+  {
+   "w": "chilean",
+   "raw": "Chilean",
+   "t": 39.773,
+   "f": 1193,
+   "span": 13
+  },
+  {
+   "w": "companies",
+   "raw": "companies",
+   "t": 40.125,
+   "f": 1204,
+   "span": 13
+  },
+  {
+   "w": "worked",
+   "raw": "worked",
+   "t": 40.655,
+   "f": 1220,
+   "span": 13
+  },
+  {
+   "w": "bolivian",
+   "raw": "Bolivian",
+   "t": 41.007,
+   "f": 1230,
+   "span": 13
+  },
+  {
+   "w": "land",
+   "raw": "land.",
+   "t": 41.537,
+   "f": 1246,
+   "span": 13
+  },
+  {
+   "w": "in",
+   "raw": "In",
+   "t": 41.978,
+   "f": 1259,
+   "span": 14
+  },
+  {
+   "w": "1874",
+   "raw": "1874,",
+   "t": 42.221,
+   "f": 1267,
+   "span": 14
+  },
+  {
+   "w": "bolivia",
+   "raw": "Bolivia",
+   "t": 42.708,
+   "f": 1281,
+   "span": 14
+  },
+  {
+   "w": "promised",
+   "raw": "promised",
+   "t": 43.438,
+   "f": 1303,
+   "span": 14
+  },
+  {
+   "w": "chile",
+   "raw": "Chile",
+   "t": 44.167,
+   "f": 1325,
+   "span": 14
+  },
+  {
+   "w": "no",
+   "raw": "no",
+   "t": 44.411,
+   "f": 1332,
+   "span": 14
+  },
+  {
+   "w": "new",
+   "raw": "new",
+   "t": 44.654,
+   "f": 1340,
+   "span": 14
+  },
+  {
+   "w": "taxes",
+   "raw": "taxes",
+   "t": 44.897,
+   "f": 1347,
+   "span": 14
   },
   {
    "w": "for",
    "raw": "for",
-   "t": 41.42,
-   "f": 1243,
+   "t": 45.384,
+   "f": 1362,
+   "span": 14
+  },
+  {
+   "w": "twentyfive",
+   "raw": "twenty-five",
+   "t": 45.627,
+   "f": 1369,
+   "span": 14
+  },
+  {
+   "w": "years",
+   "raw": "years.",
+   "t": 46.357,
+   "f": 1391,
+   "span": 14
+  },
+  {
+   "w": "four",
+   "raw": "Four",
+   "t": 46.844,
+   "f": 1405,
+   "span": 15
+  },
+  {
+   "w": "years",
+   "raw": "years",
+   "t": 47.056,
+   "f": 1412,
+   "span": 15
+  },
+  {
+   "w": "later",
+   "raw": "later,",
+   "t": 47.269,
+   "f": 1418,
+   "span": 15
+  },
+  {
+   "w": "bolivia",
+   "raw": "Bolivia",
+   "t": 47.694,
+   "f": 1431,
+   "span": 15
+  },
+  {
+   "w": "broke",
+   "raw": "broke",
+   "t": 48.331,
+   "f": 1450,
+   "span": 15
+  },
+  {
+   "w": "that",
+   "raw": "that",
+   "t": 48.544,
+   "f": 1456,
+   "span": 15
+  },
+  {
+   "w": "promise",
+   "raw": "promise.",
+   "t": 48.756,
+   "f": 1463,
+   "span": 15
+  },
+  {
+   "w": "in",
+   "raw": "In",
+   "t": 49.419,
+   "f": 1483,
+   "span": 16
+  },
+  {
+   "w": "1878",
+   "raw": "1878,",
+   "t": 49.645,
+   "f": 1489,
+   "span": 16
+  },
+  {
+   "w": "president",
+   "raw": "President",
+   "t": 50.096,
+   "f": 1503,
+   "span": 16
+  },
+  {
+   "w": "hilarin",
+   "raw": "Hilari\u00f3n",
+   "t": 50.773,
+   "f": 1523,
+   "span": 16
+  },
+  {
+   "w": "daza",
+   "raw": "Daza",
+   "t": 51.45,
+   "f": 1543,
+   "span": 16
+  },
+  {
+   "w": "slapped",
+   "raw": "slapped",
+   "t": 51.901,
+   "f": 1557,
+   "span": 16
+  },
+  {
+   "w": "a",
+   "raw": "a",
+   "t": 52.352,
+   "f": 1571,
+   "span": 16
+  },
+  {
+   "w": "tencentavo",
+   "raw": "ten-centavo",
+   "t": 52.578,
+   "f": 1577,
+   "span": 16
+  },
+  {
+   "w": "tax",
+   "raw": "tax",
+   "t": 53.481,
+   "f": 1604,
+   "span": 16
+  },
+  {
+   "w": "on",
+   "raw": "on",
+   "t": 53.706,
+   "f": 1611,
+   "span": 16
+  },
+  {
+   "w": "chileanbacked",
+   "raw": "Chilean-backed",
+   "t": 53.932,
+   "f": 1618,
+   "span": 16
+  },
+  {
+   "w": "nitrate",
+   "raw": "nitrate",
+   "t": 54.834,
+   "f": 1645,
+   "span": 16
+  },
+  {
+   "w": "exports",
+   "raw": "exports.",
+   "t": 55.286,
+   "f": 1659,
+   "span": 16
+  },
+  {
+   "w": "ten",
+   "raw": "Ten",
+   "t": 55.992,
+   "f": 1680,
+   "span": 17
+  },
+  {
+   "w": "centavos",
+   "raw": "centavos.",
+   "t": 56.284,
+   "f": 1689,
+   "span": 17
+  },
+  {
+   "w": "the",
+   "raw": "The",
+   "t": 57.415,
+   "f": 1722,
+   "span": 18
+  },
+  {
+   "w": "company",
+   "raw": "company",
+   "t": 57.551,
+   "f": 1727,
+   "span": 18
+  },
+  {
+   "w": "refused",
+   "raw": "refused",
+   "t": 57.961,
+   "f": 1739,
+   "span": 18
+  },
+  {
+   "w": "to",
+   "raw": "to",
+   "t": 58.37,
+   "f": 1751,
+   "span": 18
+  },
+  {
+   "w": "pay",
+   "raw": "pay.",
+   "t": 58.507,
+   "f": 1755,
+   "span": 18
+  },
+  {
+   "w": "bolivia",
+   "raw": "Bolivia",
+   "t": 58.866,
+   "f": 1766,
+   "span": 19
+  },
+  {
+   "w": "threatened",
+   "raw": "threatened",
+   "t": 59.489,
+   "f": 1785,
+   "span": 19
+  },
+  {
+   "w": "to",
+   "raw": "to",
+   "t": 60.112,
+   "f": 1803,
+   "span": 19
+  },
+  {
+   "w": "auction",
+   "raw": "auction",
+   "t": 60.32,
+   "f": 1810,
+   "span": 19
+  },
+  {
+   "w": "off",
+   "raw": "off",
+   "t": 60.735,
+   "f": 1822,
+   "span": 19
+  },
+  {
+   "w": "their",
+   "raw": "their",
+   "t": 60.943,
+   "f": 1828,
+   "span": 19
+  },
+  {
+   "w": "factories",
+   "raw": "factories",
+   "t": 61.15,
+   "f": 1835,
+   "span": 19
+  },
+  {
+   "w": "on",
+   "raw": "on",
+   "t": 61.773,
+   "f": 1853,
+   "span": 19
+  },
+  {
+   "w": "february",
+   "raw": "February",
+   "t": 61.981,
+   "f": 1859,
+   "span": 19
+  },
+  {
+   "w": "14",
+   "raw": "14,",
+   "t": 62.604,
+   "f": 1878,
+   "span": 19
+  },
+  {
+   "w": "1879",
+   "raw": "1879.",
+   "t": 62.812,
+   "f": 1884,
+   "span": 19
+  },
+  {
+   "w": "nothing",
+   "raw": "Nothing",
+   "t": 63.463,
+   "f": 1904,
+   "span": 20
+  },
+  {
+   "w": "says",
+   "raw": "says",
+   "t": 63.803,
+   "f": 1914,
+   "span": 20
+  },
+  {
+   "w": "valentines",
+   "raw": "Valentine's",
+   "t": 63.973,
+   "f": 1919,
+   "span": 20
+  },
+  {
+   "w": "day",
+   "raw": "Day",
+   "t": 64.653,
+   "f": 1940,
+   "span": 20
+  },
+  {
+   "w": "like",
+   "raw": "like",
+   "t": 64.823,
+   "f": 1945,
+   "span": 20
+  },
+  {
+   "w": "confiscating",
+   "raw": "confiscating",
+   "t": 64.993,
+   "f": 1950,
+   "span": 20
+  },
+  {
+   "w": "somebodys",
+   "raw": "somebody's",
+   "t": 65.673,
+   "f": 1970,
+   "span": 20
+  },
+  {
+   "w": "mine",
+   "raw": "mine.",
+   "t": 66.353,
+   "f": 1991,
+   "span": 20
+  },
+  {
+   "w": "chile",
+   "raw": "Chile",
+   "t": 66.75,
+   "f": 2002,
+   "span": 21
+  },
+  {
+   "w": "replied",
+   "raw": "replied",
+   "t": 66.947,
+   "f": 2008,
+   "span": 21
+  },
+  {
+   "w": "by",
+   "raw": "by",
+   "t": 67.342,
+   "f": 2020,
+   "span": 21
+  },
+  {
+   "w": "landing",
+   "raw": "landing",
+   "t": 67.54,
+   "f": 2026,
+   "span": 21
+  },
+  {
+   "w": "troops",
+   "raw": "troops",
+   "t": 67.935,
+   "f": 2038,
+   "span": 21
+  },
+  {
+   "w": "in",
+   "raw": "in",
+   "t": 68.132,
+   "f": 2044,
+   "span": 21
+  },
+  {
+   "w": "antofagasta",
+   "raw": "Antofagasta",
+   "t": 68.33,
+   "f": 2050,
+   "span": 21
+  },
+  {
+   "w": "that",
+   "raw": "that",
+   "t": 69.317,
+   "f": 2080,
+   "span": 21
+  },
+  {
+   "w": "very",
+   "raw": "very",
+   "t": 69.514,
+   "f": 2085,
+   "span": 21
+  },
+  {
+   "w": "morning",
+   "raw": "morning.",
+   "t": 69.909,
+   "f": 2097,
+   "span": 21
+  },
+  {
+   "w": "they",
+   "raw": "They",
+   "t": 70.501,
+   "f": 2115,
    "span": 22
+  },
+  {
+   "w": "walked",
+   "raw": "walked",
+   "t": 70.689,
+   "f": 2121,
+   "span": 22
+  },
+  {
+   "w": "right",
+   "raw": "right",
+   "t": 71.064,
+   "f": 2132,
+   "span": 22
+  },
+  {
+   "w": "in",
+   "raw": "in",
+   "t": 71.252,
+   "f": 2138,
+   "span": 22
+  },
+  {
+   "w": "without",
+   "raw": "without",
+   "t": 71.439,
+   "f": 2143,
+   "span": 22
+  },
+  {
+   "w": "a",
+   "raw": "a",
+   "t": 71.815,
+   "f": 2154,
+   "span": 22
+  },
+  {
+   "w": "fight",
+   "raw": "fight.",
+   "t": 72.002,
+   "f": 2160,
+   "span": 22
+  },
+  {
+   "w": "now",
+   "raw": "Now",
+   "t": 72.424,
+   "f": 2173,
+   "span": 23
+  },
+  {
+   "w": "pick",
+   "raw": "pick",
+   "t": 72.669,
+   "f": 2180,
+   "span": 23
+  },
+  {
+   "w": "your",
+   "raw": "your",
+   "t": 72.914,
+   "f": 2187,
+   "span": 23
+  },
+  {
+   "w": "villain",
+   "raw": "villain.",
+   "t": 73.16,
+   "f": 2195,
+   "span": 23
+  },
+  {
+   "w": "chile",
+   "raw": "Chile",
+   "t": 73.895,
+   "f": 2217,
+   "span": 24
+  },
+  {
+   "w": "says",
+   "raw": "says",
+   "t": 74.083,
+   "f": 2222,
+   "span": 24
+  },
+  {
+   "w": "bolivia",
+   "raw": "Bolivia",
+   "t": 74.271,
+   "f": 2228,
+   "span": 24
+  },
+  {
+   "w": "ripped",
+   "raw": "ripped",
+   "t": 74.835,
+   "f": 2245,
+   "span": 24
+  },
+  {
+   "w": "up",
+   "raw": "up",
+   "t": 75.212,
+   "f": 2256,
+   "span": 24
+  },
+  {
+   "w": "a",
+   "raw": "a",
+   "t": 75.4,
+   "f": 2262,
+   "span": 24
+  },
+  {
+   "w": "signed",
+   "raw": "signed",
+   "t": 75.588,
+   "f": 2268,
+   "span": 24
+  },
+  {
+   "w": "treaty",
+   "raw": "treaty",
+   "t": 75.964,
+   "f": 2279,
+   "span": 24
+  },
+  {
+   "w": "first",
+   "raw": "first.",
+   "t": 76.34,
+   "f": 2290,
+   "span": 24
+  },
+  {
+   "w": "bolivia",
+   "raw": "Bolivia",
+   "t": 76.776,
+   "f": 2303,
+   "span": 25
+  },
+  {
+   "w": "says",
+   "raw": "says",
+   "t": 77.301,
+   "f": 2319,
+   "span": 25
+  },
+  {
+   "w": "chile",
+   "raw": "Chile",
+   "t": 77.477,
+   "f": 2324,
+   "span": 25
+  },
+  {
+   "w": "used",
+   "raw": "used",
+   "t": 77.652,
+   "f": 2330,
+   "span": 25
   },
   {
    "w": "pocket",
    "raw": "pocket",
-   "t": 41.665,
-   "f": 1250,
-   "span": 22
+   "t": 78.002,
+   "f": 2340,
+   "span": 25
   },
   {
    "w": "change",
-   "raw": "change.",
-   "t": 42.155,
-   "f": 1265,
-   "span": 22
+   "raw": "change",
+   "t": 78.352,
+   "f": 2351,
+   "span": 25
+  },
+  {
+   "w": "as",
+   "raw": "as",
+   "t": 78.527,
+   "f": 2356,
+   "span": 25
+  },
+  {
+   "w": "an",
+   "raw": "an",
+   "t": 78.703,
+   "f": 2361,
+   "span": 25
+  },
+  {
+   "w": "excuse",
+   "raw": "excuse",
+   "t": 78.878,
+   "f": 2366,
+   "span": 25
+  },
+  {
+   "w": "for",
+   "raw": "for",
+   "t": 79.228,
+   "f": 2377,
+   "span": 25
+  },
+  {
+   "w": "a",
+   "raw": "a",
+   "t": 79.403,
+   "f": 2382,
+   "span": 25
+  },
+  {
+   "w": "britishbacked",
+   "raw": "British-backed",
+   "t": 79.578,
+   "f": 2387,
+   "span": 25
+  },
+  {
+   "w": "land",
+   "raw": "land",
+   "t": 80.279,
+   "f": 2408,
+   "span": 25
+  },
+  {
+   "w": "grab",
+   "raw": "grab.",
+   "t": 80.454,
+   "f": 2414,
+   "span": 25
+  },
+  {
+   "w": "either",
+   "raw": "Either",
+   "t": 80.885,
+   "f": 2427,
+   "span": 26
+  },
+  {
+   "w": "way",
+   "raw": "way,",
+   "t": 81.289,
+   "f": 2439,
+   "span": 26
+  },
+  {
+   "w": "it",
+   "raw": "it",
+   "t": 81.491,
+   "f": 2445,
+   "span": 26
+  },
+  {
+   "w": "gets",
+   "raw": "gets",
+   "t": 81.693,
+   "f": 2451,
+   "span": 26
+  },
+  {
+   "w": "stupider",
+   "raw": "stupider.",
+   "t": 81.895,
+   "f": 2457,
+   "span": 26
+  },
+  {
+   "w": "bolivia",
+   "raw": "Bolivia",
+   "t": 82.745,
+   "f": 2482,
+   "span": 27
+  },
+  {
+   "w": "dragged",
+   "raw": "dragged",
+   "t": 83.376,
+   "f": 2501,
+   "span": 27
+  },
+  {
+   "w": "peru",
+   "raw": "Peru",
+   "t": 83.797,
+   "f": 2514,
+   "span": 27
+  },
+  {
+   "w": "into",
+   "raw": "into",
+   "t": 84.217,
+   "f": 2527,
+   "span": 27
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 84.638,
+   "f": 2539,
+   "span": 27
+  },
+  {
+   "w": "mess",
+   "raw": "mess",
+   "t": 84.848,
+   "f": 2545,
+   "span": 27
+  },
+  {
+   "w": "using",
+   "raw": "using",
+   "t": 85.059,
+   "f": 2552,
+   "span": 27
+  },
+  {
+   "w": "a",
+   "raw": "a",
+   "t": 85.479,
+   "f": 2564,
+   "span": 27
+  },
+  {
+   "w": "secret",
+   "raw": "secret",
+   "t": 85.69,
+   "f": 2571,
+   "span": 27
+  },
+  {
+   "w": "1873",
+   "raw": "1873",
+   "t": 86.11,
+   "f": 2583,
+   "span": 27
+  },
+  {
+   "w": "defense",
+   "raw": "defense",
+   "t": 86.531,
+   "f": 2596,
+   "span": 27
+  },
+  {
+   "w": "pact",
+   "raw": "pact.",
+   "t": 86.952,
+   "f": 2609,
+   "span": 27
+  },
+  {
+   "w": "except",
+   "raw": "Except",
+   "t": 87.422,
+   "f": 2623,
+   "span": 28
+  },
+  {
+   "w": "chile",
+   "raw": "Chile",
+   "t": 87.811,
+   "f": 2634,
+   "span": 28
+  },
+  {
+   "w": "had",
+   "raw": "had",
+   "t": 88.006,
+   "f": 2640,
+   "span": 28
+  },
+  {
+   "w": "suspected",
+   "raw": "suspected",
+   "t": 88.2,
+   "f": 2646,
+   "span": 28
+  },
+  {
+   "w": "it",
+   "raw": "it",
+   "t": 88.784,
+   "f": 2664,
+   "span": 28
+  },
+  {
+   "w": "for",
+   "raw": "for",
+   "t": 88.978,
+   "f": 2669,
+   "span": 28
+  },
+  {
+   "w": "years",
+   "raw": "years,",
+   "t": 89.173,
+   "f": 2675,
+   "span": 28
+  },
+  {
+   "w": "and",
+   "raw": "and",
+   "t": 89.368,
+   "f": 2681,
+   "span": 28
+  },
+  {
+   "w": "peru",
+   "raw": "Peru",
+   "t": 89.562,
+   "f": 2687,
+   "span": 28
+  },
+  {
+   "w": "admitted",
+   "raw": "admitted",
+   "t": 89.951,
+   "f": 2699,
+   "span": 28
+  },
+  {
+   "w": "it",
+   "raw": "it",
+   "t": 90.535,
+   "f": 2716,
+   "span": 28
+  },
+  {
+   "w": "within",
+   "raw": "within",
+   "t": 90.729,
+   "f": 2722,
+   "span": 28
+  },
+  {
+   "w": "weeks",
+   "raw": "weeks.",
+   "t": 91.118,
+   "f": 2734,
+   "span": 28
+  },
+  {
+   "w": "elite",
+   "raw": "Elite",
+   "t": 91.553,
+   "f": 2747,
+   "span": 29
+  },
+  {
+   "w": "diplomacy",
+   "raw": "diplomacy.",
+   "t": 91.924,
+   "f": 2758,
+   "span": 29
+  },
+  {
+   "w": "maybe",
+   "raw": "Maybe",
+   "t": 92.9,
+   "f": 2787,
+   "span": 30
+  },
+  {
+   "w": "you",
+   "raw": "you",
+   "t": 93.071,
+   "f": 2792,
+   "span": 30
+  },
+  {
+   "w": "heard",
+   "raw": "heard",
+   "t": 93.242,
+   "f": 2797,
+   "span": 30
+  },
+  {
+   "w": "bolivia",
+   "raw": "Bolivia",
+   "t": 93.413,
+   "f": 2802,
+   "span": 30
+  },
+  {
+   "w": "lost",
+   "raw": "lost",
+   "t": 93.926,
+   "f": 2818,
+   "span": 30
+  },
+  {
+   "w": "because",
+   "raw": "because",
+   "t": 94.096,
+   "f": 2823,
+   "span": 30
+  },
+  {
+   "w": "daza",
+   "raw": "Daza",
+   "t": 94.438,
+   "f": 2833,
+   "span": 30
+  },
+  {
+   "w": "hid",
+   "raw": "hid",
+   "t": 94.78,
+   "f": 2843,
+   "span": 30
+  },
+  {
+   "w": "a",
+   "raw": "a",
+   "t": 94.951,
+   "f": 2849,
+   "span": 30
+  },
+  {
+   "w": "telegram",
+   "raw": "telegram",
+   "t": 95.122,
+   "f": 2854,
+   "span": 30
+  },
+  {
+   "w": "to",
+   "raw": "to",
+   "t": 95.635,
+   "f": 2869,
+   "span": 30
+  },
+  {
+   "w": "keep",
+   "raw": "keep",
+   "t": 95.806,
+   "f": 2874,
+   "span": 30
+  },
+  {
+   "w": "partying",
+   "raw": "partying",
+   "t": 95.977,
+   "f": 2879,
+   "span": 30
+  },
+  {
+   "w": "at",
+   "raw": "at",
+   "t": 96.318,
+   "f": 2890,
+   "span": 30
+  },
+  {
+   "w": "carnival",
+   "raw": "Carnival.",
+   "t": 96.489,
+   "f": 2895,
+   "span": 30
+  },
+  {
+   "w": "great",
+   "raw": "Great",
+   "t": 97.254,
+   "f": 2918,
+   "span": 31
+  },
+  {
+   "w": "story",
+   "raw": "story.",
+   "t": 97.458,
+   "f": 2924,
+   "span": 31
+  },
+  {
+   "w": "mostly",
+   "raw": "Mostly",
+   "t": 97.866,
+   "f": 2936,
+   "span": 31
+  },
+  {
+   "w": "political",
+   "raw": "political",
+   "t": 98.274,
+   "f": 2948,
+   "span": 31
+  },
+  {
+   "w": "spin",
+   "raw": "spin.",
+   "t": 99.091,
+   "f": 2973,
+   "span": 31
+  },
+  {
+   "w": "la",
+   "raw": "La",
+   "t": 99.557,
+   "f": 2987,
+   "span": 32
+  },
+  {
+   "w": "paz",
+   "raw": "Paz",
+   "t": 99.792,
+   "f": 2994,
+   "span": 32
+  },
+  {
+   "w": "had",
+   "raw": "had",
+   "t": 100.026,
+   "f": 3001,
+   "span": 32
+  },
+  {
+   "w": "no",
+   "raw": "no",
+   "t": 100.261,
+   "f": 3008,
+   "span": 32
+  },
+  {
+   "w": "direct",
+   "raw": "direct",
+   "t": 100.495,
+   "f": 3015,
+   "span": 32
+  },
+  {
+   "w": "telegraph",
+   "raw": "telegraph",
+   "t": 100.965,
+   "f": 3029,
+   "span": 32
+  },
+  {
+   "w": "line",
+   "raw": "line",
+   "t": 101.669,
+   "f": 3050,
+   "span": 32
+  },
+  {
+   "w": "to",
+   "raw": "to",
+   "t": 101.903,
+   "f": 3057,
+   "span": 32
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 102.138,
+   "f": 3064,
+   "span": 32
+  },
+  {
+   "w": "coast",
+   "raw": "coast",
+   "t": 102.372,
+   "f": 3071,
+   "span": 32
+  },
+  {
+   "w": "in",
+   "raw": "in",
+   "t": 102.607,
+   "f": 3078,
+   "span": 32
+  },
+  {
+   "w": "1879",
+   "raw": "1879.",
+   "t": 102.842,
+   "f": 3085,
+   "span": 32
+  },
+  {
+   "w": "news",
+   "raw": "News",
+   "t": 103.505,
+   "f": 3105,
+   "span": 33
+  },
+  {
+   "w": "had",
+   "raw": "had",
+   "t": 103.74,
+   "f": 3112,
+   "span": 33
+  },
+  {
+   "w": "to",
+   "raw": "to",
+   "t": 103.976,
+   "f": 3119,
+   "span": 33
+  },
+  {
+   "w": "crawl",
+   "raw": "crawl",
+   "t": 104.211,
+   "f": 3126,
+   "span": 33
+  },
+  {
+   "w": "over",
+   "raw": "over",
+   "t": 104.446,
+   "f": 3133,
+   "span": 33
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 104.917,
+   "f": 3148,
+   "span": 33
+  },
+  {
+   "w": "andes",
+   "raw": "Andes,",
+   "t": 105.152,
+   "f": 3155,
+   "span": 33
+  },
+  {
+   "w": "arriving",
+   "raw": "arriving",
+   "t": 105.623,
+   "f": 3169,
+   "span": 33
+  },
+  {
+   "w": "around",
+   "raw": "around",
+   "t": 106.328,
+   "f": 3190,
+   "span": 33
+  },
+  {
+   "w": "february",
+   "raw": "February",
+   "t": 106.799,
+   "f": 3204,
+   "span": 33
+  },
+  {
+   "w": "25",
+   "raw": "25.",
+   "t": 107.505,
+   "f": 3225,
+   "span": 33
+  },
+  {
+   "w": "turns",
+   "raw": "Turns",
+   "t": 107.866,
+   "f": 3236,
+   "span": 34
+  },
+  {
+   "w": "out",
+   "raw": "out",
+   "t": 108.032,
+   "f": 3241,
+   "span": 34
+  },
+  {
+   "w": "losing",
+   "raw": "losing",
+   "t": 108.198,
+   "f": 3246,
+   "span": 34
+  },
+  {
+   "w": "a",
+   "raw": "a",
+   "t": 108.53,
+   "f": 3256,
+   "span": 34
+  },
+  {
+   "w": "sea",
+   "raw": "sea",
+   "t": 108.696,
+   "f": 3261,
+   "span": 34
+  },
+  {
+   "w": "war",
+   "raw": "war",
+   "t": 108.862,
+   "f": 3266,
+   "span": 34
+  },
+  {
+   "w": "is",
+   "raw": "is",
+   "t": 109.028,
+   "f": 3271,
+   "span": 34
+  },
+  {
+   "w": "easy",
+   "raw": "easy",
+   "t": 109.194,
+   "f": 3276,
+   "span": 34
+  },
+  {
+   "w": "when",
+   "raw": "when",
+   "t": 109.526,
+   "f": 3286,
+   "span": 34
+  },
+  {
+   "w": "your",
+   "raw": "your",
+   "t": 109.692,
+   "f": 3291,
+   "span": 34
+  },
+  {
+   "w": "rival",
+   "raw": "rival",
+   "t": 109.858,
+   "f": 3296,
+   "span": 34
+  },
+  {
+   "w": "owns",
+   "raw": "owns",
+   "t": 110.19,
+   "f": 3306,
+   "span": 34
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 110.356,
+   "f": 3311,
+   "span": 34
+  },
+  {
+   "w": "navy",
+   "raw": "navy.",
+   "t": 110.522,
+   "f": 3316,
+   "span": 34
+  },
+  {
+   "w": "chile",
+   "raw": "Chile",
+   "t": 111.092,
+   "f": 3333,
+   "span": 35
+  },
+  {
+   "w": "beat",
+   "raw": "beat",
+   "t": 111.355,
+   "f": 3341,
+   "span": 35
+  },
+  {
+   "w": "both",
+   "raw": "both",
+   "t": 111.618,
+   "f": 3349,
+   "span": 35
+  },
+  {
+   "w": "allies",
+   "raw": "allies.",
+   "t": 111.881,
+   "f": 3356,
+   "span": 35
+  },
+  {
+   "w": "in",
+   "raw": "In",
+   "t": 112.647,
+   "f": 3379,
+   "span": 36
+  },
+  {
+   "w": "1904",
+   "raw": "1904,",
+   "t": 112.833,
+   "f": 3385,
+   "span": 36
+  },
+  {
+   "w": "bolivia",
+   "raw": "Bolivia",
+   "t": 113.204,
+   "f": 3396,
+   "span": 36
+  },
+  {
+   "w": "signed",
+   "raw": "signed",
+   "t": 113.762,
+   "f": 3413,
+   "span": 36
+  },
+  {
+   "w": "away",
+   "raw": "away",
+   "t": 114.134,
+   "f": 3424,
+   "span": 36
+  },
+  {
+   "w": "roughly",
+   "raw": "roughly",
+   "t": 114.505,
+   "f": 3435,
+   "span": 36
+  },
+  {
+   "w": "one",
+   "raw": "one",
+   "t": 114.877,
+   "f": 3446,
+   "span": 36
+  },
+  {
+   "w": "hundred",
+   "raw": "hundred",
+   "t": 115.249,
+   "f": 3457,
+   "span": 36
+  },
+  {
+   "w": "twenty",
+   "raw": "twenty",
+   "t": 115.62,
+   "f": 3469,
+   "span": 36
+  },
+  {
+   "w": "thousand",
+   "raw": "thousand",
+   "t": 115.992,
+   "f": 3480,
+   "span": 36
+  },
+  {
+   "w": "square",
+   "raw": "square",
+   "t": 116.363,
+   "f": 3491,
+   "span": 36
+  },
+  {
+   "w": "kilometers",
+   "raw": "kilometers",
+   "t": 116.549,
+   "f": 3496,
+   "span": 36
+  },
+  {
+   "w": "of",
+   "raw": "of",
+   "t": 117.293,
+   "f": 3519,
+   "span": 36
+  },
+  {
+   "w": "desert",
+   "raw": "desert.",
+   "t": 117.478,
+   "f": 3524,
+   "span": 36
+  },
+  {
+   "w": "four",
+   "raw": "Four",
+   "t": 118.093,
+   "f": 3543,
+   "span": 37
+  },
+  {
+   "w": "hundred",
+   "raw": "hundred",
+   "t": 118.323,
+   "f": 3550,
+   "span": 37
+  },
+  {
+   "w": "kilometers",
+   "raw": "kilometers",
+   "t": 118.784,
+   "f": 3564,
+   "span": 37
+  },
+  {
+   "w": "of",
+   "raw": "of",
+   "t": 119.705,
+   "f": 3591,
+   "span": 37
+  },
+  {
+   "w": "coast",
+   "raw": "coast.",
+   "t": 119.935,
+   "f": 3598,
+   "span": 37
+  },
+  {
+   "w": "gone",
+   "raw": "Gone.",
+   "t": 120.166,
+   "f": 3605,
+   "span": 37
+  },
+  {
+   "w": "what",
+   "raw": "What",
+   "t": 120.657,
+   "f": 3620,
+   "span": 38
+  },
+  {
+   "w": "did",
+   "raw": "did",
+   "t": 120.811,
+   "f": 3624,
+   "span": 38
+  },
+  {
+   "w": "bolivia",
+   "raw": "Bolivia",
+   "t": 120.965,
+   "f": 3629,
+   "span": 38
+  },
+  {
+   "w": "get",
+   "raw": "get",
+   "t": 121.427,
+   "f": 3643,
+   "span": 38
+  },
+  {
+   "w": "for",
+   "raw": "for",
+   "t": 121.581,
+   "f": 3647,
+   "span": 38
+  },
+  {
+   "w": "it",
+   "raw": "it?",
+   "t": 121.735,
+   "f": 3652,
+   "span": 38
+  },
+  {
+   "w": "three",
+   "raw": "Three",
+   "t": 122.15,
+   "f": 3664,
+   "span": 39
+  },
+  {
+   "w": "hundred",
+   "raw": "hundred",
+   "t": 122.388,
+   "f": 3672,
+   "span": 39
+  },
+  {
+   "w": "thousand",
+   "raw": "thousand",
+   "t": 122.863,
+   "f": 3686,
+   "span": 39
+  },
+  {
+   "w": "british",
+   "raw": "British",
+   "t": 123.338,
+   "f": 3700,
+   "span": 39
+  },
+  {
+   "w": "pounds",
+   "raw": "pounds",
+   "t": 123.814,
+   "f": 3714,
+   "span": 39
+  },
+  {
+   "w": "in",
+   "raw": "in",
+   "t": 124.052,
+   "f": 3722,
+   "span": 39
+  },
+  {
+   "w": "cash",
+   "raw": "cash.",
+   "t": 124.289,
+   "f": 3729,
+   "span": 39
+  },
+  {
+   "w": "a",
+   "raw": "A",
+   "t": 124.778,
+   "f": 3743,
+   "span": 40
+  },
+  {
+   "w": "railway",
+   "raw": "railway",
+   "t": 125.018,
+   "f": 3751,
+   "span": 40
+  },
+  {
+   "w": "from",
+   "raw": "from",
+   "t": 125.497,
+   "f": 3765,
+   "span": 40
+  },
+  {
+   "w": "arica",
+   "raw": "Arica",
+   "t": 125.736,
+   "f": 3772,
+   "span": 40
+  },
+  {
+   "w": "to",
+   "raw": "to",
+   "t": 126.455,
+   "f": 3794,
+   "span": 40
+  },
+  {
+   "w": "la",
+   "raw": "La",
+   "t": 126.695,
+   "f": 3801,
+   "span": 40
+  },
+  {
+   "w": "paz",
+   "raw": "Paz.",
+   "t": 126.934,
+   "f": 3808,
+   "span": 40
+  },
+  {
+   "w": "and",
+   "raw": "And",
+   "t": 127.293,
+   "f": 3819,
+   "span": 41
+  },
+  {
+   "w": "dutyfree",
+   "raw": "duty-free",
+   "t": 127.484,
+   "f": 3825,
+   "span": 41
+  },
+  {
+   "w": "access",
+   "raw": "access",
+   "t": 127.867,
+   "f": 3836,
+   "span": 41
+  },
+  {
+   "w": "through",
+   "raw": "through",
+   "t": 128.249,
+   "f": 3847,
+   "span": 41
+  },
+  {
+   "w": "chilean",
+   "raw": "Chilean",
+   "t": 128.44,
+   "f": 3853,
+   "span": 41
+  },
+  {
+   "w": "ports",
+   "raw": "ports",
+   "t": 128.823,
+   "f": 3865,
+   "span": 41
+  },
+  {
+   "w": "forever",
+   "raw": "forever.",
+   "t": 129.014,
+   "f": 3870,
+   "span": 41
+  },
+  {
+   "w": "oh",
+   "raw": "Oh,",
+   "t": 129.854,
+   "f": 3896,
+   "span": 42
+  },
+  {
+   "w": "and",
+   "raw": "and",
+   "t": 130.081,
+   "f": 3902,
+   "span": 42
+  },
+  {
+   "w": "that",
+   "raw": "that",
+   "t": 130.309,
+   "f": 3909,
+   "span": 42
+  },
+  {
+   "w": "empty",
+   "raw": "empty",
+   "t": 130.536,
+   "f": 3916,
+   "span": 42
+  },
+  {
+   "w": "desert",
+   "raw": "desert",
+   "t": 130.991,
+   "f": 3930,
+   "span": 42
+  },
+  {
+   "w": "chile",
+   "raw": "Chile",
+   "t": 131.445,
+   "f": 3943,
+   "span": 42
+  },
+  {
+   "w": "kept",
+   "raw": "kept?",
+   "t": 131.673,
+   "f": 3950,
+   "span": 42
+  },
+  {
+   "w": "it",
+   "raw": "It",
+   "t": 132.159,
+   "f": 3965,
+   "span": 43
+  },
+  {
+   "w": "turned",
+   "raw": "turned",
+   "t": 132.338,
+   "f": 3970,
+   "span": 43
+  },
+  {
+   "w": "out",
+   "raw": "out",
+   "t": 132.695,
+   "f": 3981,
+   "span": 43
+  },
+  {
+   "w": "to",
+   "raw": "to",
+   "t": 132.874,
+   "f": 3986,
+   "span": 43
+  },
+  {
+   "w": "hold",
+   "raw": "hold",
+   "t": 133.053,
+   "f": 3992,
+   "span": 43
+  },
+  {
+   "w": "massive",
+   "raw": "massive",
+   "t": 133.232,
+   "f": 3997,
+   "span": 43
+  },
+  {
+   "w": "copper",
+   "raw": "copper",
+   "t": 133.589,
+   "f": 4008,
+   "span": 43
+  },
+  {
+   "w": "mines",
+   "raw": "mines",
+   "t": 133.947,
+   "f": 4018,
+   "span": 43
+  },
+  {
+   "w": "and",
+   "raw": "and",
+   "t": 134.304,
+   "f": 4029,
+   "span": 43
+  },
+  {
+   "w": "huge",
+   "raw": "huge",
+   "t": 134.483,
+   "f": 4034,
+   "span": 43
+  },
+  {
+   "w": "lithium",
+   "raw": "lithium",
+   "t": 134.662,
+   "f": 4040,
+   "span": 43
+  },
+  {
+   "w": "reserves",
+   "raw": "reserves.",
+   "t": 135.02,
+   "f": 4051,
+   "span": 43
+  },
+  {
+   "w": "incredible",
+   "raw": "Incredible",
+   "t": 135.807,
+   "f": 4074,
+   "span": 44
+  },
+  {
+   "w": "timing",
+   "raw": "timing.",
+   "t": 136.468,
+   "f": 4094,
+   "span": 44
+  },
+  {
+   "w": "in",
+   "raw": "In",
+   "t": 137.125,
+   "f": 4114,
+   "span": 45
+  },
+  {
+   "w": "1963",
+   "raw": "1963,",
+   "t": 137.358,
+   "f": 4121,
+   "span": 45
+  },
+  {
+   "w": "bolivia",
+   "raw": "Bolivia",
+   "t": 137.826,
+   "f": 4135,
+   "span": 45
+  },
+  {
+   "w": "formed",
+   "raw": "formed",
+   "t": 138.526,
+   "f": 4156,
+   "span": 45
+  },
+  {
+   "w": "a",
+   "raw": "a",
+   "t": 138.993,
+   "f": 4170,
+   "span": 45
+  },
+  {
+   "w": "river",
+   "raw": "river",
+   "t": 139.227,
+   "f": 4177,
+   "span": 45
+  },
+  {
+   "w": "and",
+   "raw": "and",
+   "t": 139.694,
+   "f": 4191,
+   "span": 45
+  },
+  {
+   "w": "lake",
+   "raw": "lake",
+   "t": 139.927,
+   "f": 4198,
+   "span": 45
+  },
+  {
+   "w": "force",
+   "raw": "force.",
+   "t": 140.161,
+   "f": 4205,
+   "span": 45
+  },
+  {
+   "w": "by",
+   "raw": "By",
+   "t": 140.628,
+   "f": 4219,
+   "span": 46
+  },
+  {
+   "w": "1966",
+   "raw": "1966,",
+   "t": 140.901,
+   "f": 4227,
+   "span": 46
+  },
+  {
+   "w": "it",
+   "raw": "it",
+   "t": 141.447,
+   "f": 4243,
+   "span": 46
+  },
+  {
+   "w": "was",
+   "raw": "was",
+   "t": 141.72,
+   "f": 4252,
+   "span": 46
+  },
+  {
+   "w": "a",
+   "raw": "a",
+   "t": 141.993,
+   "f": 4260,
+   "span": 46
+  },
+  {
+   "w": "fullblown",
+   "raw": "full-blown",
+   "t": 142.266,
+   "f": 4268,
+   "span": 46
+  },
+  {
+   "w": "navy",
+   "raw": "navy.",
+   "t": 142.812,
+   "f": 4284,
+   "span": 46
+  },
+  {
+   "w": "roughly",
+   "raw": "Roughly",
+   "t": 143.571,
+   "f": 4307,
+   "span": 47
+  },
+  {
+   "w": "five",
+   "raw": "five",
+   "t": 143.934,
+   "f": 4318,
+   "span": 47
+  },
+  {
+   "w": "thousand",
+   "raw": "thousand",
+   "t": 144.115,
+   "f": 4323,
+   "span": 47
+  },
+  {
+   "w": "sailors",
+   "raw": "sailors",
+   "t": 144.477,
+   "f": 4334,
+   "span": 47
+  },
+  {
+   "w": "today",
+   "raw": "today,",
+   "t": 144.84,
+   "f": 4345,
+   "span": 47
+  },
+  {
+   "w": "patrolling",
+   "raw": "patrolling",
+   "t": 145.202,
+   "f": 4356,
+   "span": 47
+  },
+  {
+   "w": "highaltitude",
+   "raw": "high-altitude",
+   "t": 145.746,
+   "f": 4372,
+   "span": 47
+  },
+  {
+   "w": "lakes",
+   "raw": "lakes",
+   "t": 146.471,
+   "f": 4394,
+   "span": 47
+  },
+  {
+   "w": "and",
+   "raw": "and",
+   "t": 146.834,
+   "f": 4405,
+   "span": 47
+  },
+  {
+   "w": "amazon",
+   "raw": "Amazon",
+   "t": 147.015,
+   "f": 4410,
+   "span": 47
+  },
+  {
+   "w": "rivers",
+   "raw": "rivers.",
+   "t": 147.559,
+   "f": 4427,
+   "span": 47
+  },
+  {
+   "w": "they",
+   "raw": "They",
+   "t": 148.172,
+   "f": 4445,
+   "span": 48
+  },
+  {
+   "w": "mostly",
+   "raw": "mostly",
+   "t": 148.373,
+   "f": 4451,
+   "span": 48
+  },
+  {
+   "w": "fight",
+   "raw": "fight",
+   "t": 148.776,
+   "f": 4463,
+   "span": 48
+  },
+  {
+   "w": "smuggling",
+   "raw": "smuggling",
+   "t": 148.978,
+   "f": 4469,
+   "span": 48
+  },
+  {
+   "w": "and",
+   "raw": "and",
+   "t": 149.38,
+   "f": 4481,
+   "span": 48
+  },
+  {
+   "w": "keep",
+   "raw": "keep",
+   "t": 149.582,
+   "f": 4487,
+   "span": 48
+  },
+  {
+   "w": "a",
+   "raw": "a",
+   "t": 149.783,
+   "f": 4493,
+   "span": 48
+  },
+  {
+   "w": "centuryold",
+   "raw": "century-old",
+   "t": 149.984,
+   "f": 4500,
+   "span": 48
+  },
+  {
+   "w": "grudge",
+   "raw": "grudge",
+   "t": 150.79,
+   "f": 4524,
+   "span": 48
+  },
+  {
+   "w": "on",
+   "raw": "on",
+   "t": 150.991,
+   "f": 4530,
+   "span": 48
+  },
+  {
+   "w": "life",
+   "raw": "life",
+   "t": 151.193,
+   "f": 4536,
+   "span": 48
+  },
+  {
+   "w": "support",
+   "raw": "support.",
+   "t": 151.394,
+   "f": 4542,
+   "span": 48
+  },
+  {
+   "w": "every",
+   "raw": "Every",
+   "t": 152.04,
+   "f": 4561,
+   "span": 49
+  },
+  {
+   "w": "march",
+   "raw": "March",
+   "t": 152.668,
+   "f": 4580,
+   "span": 49
+  },
+  {
+   "w": "23",
+   "raw": "23,",
+   "t": 152.877,
+   "f": 4586,
+   "span": 49
+  },
+  {
+   "w": "bolivia",
+   "raw": "Bolivia",
+   "t": 153.087,
+   "f": 4593,
+   "span": 49
+  },
+  {
+   "w": "marches",
+   "raw": "marches",
+   "t": 153.715,
+   "f": 4611,
+   "span": 49
+  },
+  {
+   "w": "for",
+   "raw": "for",
+   "t": 154.133,
+   "f": 4624,
+   "span": 49
+  },
+  {
+   "w": "da",
+   "raw": "D\u00eda",
+   "t": 154.343,
+   "f": 4630,
+   "span": 49
+  },
+  {
+   "w": "del",
+   "raw": "del",
+   "t": 154.552,
+   "f": 4637,
+   "span": 49
+  },
+  {
+   "w": "mar",
+   "raw": "Mar,",
+   "t": 154.762,
+   "f": 4643,
+   "span": 49
+  },
+  {
+   "w": "honoring",
+   "raw": "honoring",
+   "t": 154.971,
+   "f": 4649,
+   "span": 49
+  },
+  {
+   "w": "war",
+   "raw": "war",
+   "t": 155.599,
+   "f": 4668,
+   "span": 49
+  },
+  {
+   "w": "hero",
+   "raw": "hero",
+   "t": 155.808,
+   "f": 4674,
+   "span": 49
+  },
+  {
+   "w": "eduardo",
+   "raw": "Eduardo",
+   "t": 156.227,
+   "f": 4687,
+   "span": 49
+  },
+  {
+   "w": "abaroa",
+   "raw": "Abaroa.",
+   "t": 156.855,
+   "f": 4706,
+   "span": 49
+  },
+  {
+   "w": "wait",
+   "raw": "Wait.",
+   "t": 157.714,
+   "f": 4731,
+   "span": 50
+  },
+  {
+   "w": "did",
+   "raw": "Did",
+   "t": 157.894,
+   "f": 4737,
+   "span": 50
+  },
+  {
+   "w": "nobody",
+   "raw": "nobody",
+   "t": 158.074,
+   "f": 4742,
+   "span": 50
+  },
+  {
+   "w": "ever",
+   "raw": "ever",
+   "t": 158.613,
+   "f": 4758,
+   "span": 50
+  },
+  {
+   "w": "offer",
+   "raw": "offer",
+   "t": 158.972,
+   "f": 4769,
+   "span": 50
+  },
+  {
+   "w": "them",
+   "raw": "them",
+   "t": 159.332,
+   "f": 4780,
+   "span": 50
+  },
+  {
+   "w": "a",
+   "raw": "a",
+   "t": 159.512,
+   "f": 4785,
+   "span": 50
+  },
+  {
+   "w": "beach",
+   "raw": "beach",
+   "t": 159.691,
+   "f": 4791,
+   "span": 50
+  },
+  {
+   "w": "back",
+   "raw": "back?",
+   "t": 159.871,
+   "f": 4796,
+   "span": 50
+  },
+  {
+   "w": "actually",
+   "raw": "Actually,",
+   "t": 160.289,
+   "f": 4809,
+   "span": 51
+  },
+  {
+   "w": "someone",
+   "raw": "someone",
+   "t": 161.032,
+   "f": 4831,
+   "span": 51
+  },
+  {
+   "w": "did",
+   "raw": "did.",
+   "t": 161.528,
+   "f": 4846,
+   "span": 51
+  },
+  {
+   "w": "in",
+   "raw": "In",
+   "t": 162.003,
+   "f": 4860,
+   "span": 52
+  },
+  {
+   "w": "1975",
+   "raw": "1975,",
+   "t": 162.202,
+   "f": 4866,
+   "span": 52
+  },
+  {
+   "w": "chiles",
+   "raw": "Chile's",
+   "t": 162.601,
+   "f": 4878,
+   "span": 52
+  },
+  {
+   "w": "dictator",
+   "raw": "dictator",
+   "t": 162.999,
+   "f": 4890,
+   "span": 52
+  },
+  {
+   "w": "pinochet",
+   "raw": "Pinochet",
+   "t": 163.597,
+   "f": 4908,
+   "span": 52
+  },
+  {
+   "w": "offered",
+   "raw": "offered",
+   "t": 164.194,
+   "f": 4926,
+   "span": 52
+  },
+  {
+   "w": "bolivias",
+   "raw": "Bolivia's",
+   "t": 164.792,
+   "f": 4944,
+   "span": 52
+  },
+  {
+   "w": "dictator",
+   "raw": "dictator",
+   "t": 165.39,
+   "f": 4962,
+   "span": 52
+  },
+  {
+   "w": "banzer",
+   "raw": "Banzer",
+   "t": 165.988,
+   "f": 4980,
+   "span": 52
+  },
+  {
+   "w": "a",
+   "raw": "a",
+   "t": 166.386,
+   "f": 4992,
+   "span": 52
+  },
+  {
+   "w": "corridor",
+   "raw": "corridor",
+   "t": 166.585,
+   "f": 4998,
+   "span": 52
+  },
+  {
+   "w": "north",
+   "raw": "north",
+   "t": 167.183,
+   "f": 5015,
+   "span": 52
+  },
+  {
+   "w": "of",
+   "raw": "of",
+   "t": 167.382,
+   "f": 5021,
+   "span": 52
+  },
+  {
+   "w": "arica",
+   "raw": "Arica.",
+   "t": 167.581,
+   "f": 5027,
+   "span": 52
+  },
+  {
+   "w": "the",
+   "raw": "The",
+   "t": 168.435,
+   "f": 5053,
+   "span": 53
+  },
+  {
+   "w": "catch",
+   "raw": "catch?",
+   "t": 168.663,
+   "f": 5060,
+   "span": 53
+  },
+  {
+   "w": "bolivia",
+   "raw": "Bolivia",
+   "t": 169.143,
+   "f": 5074,
+   "span": 54
+  },
+  {
+   "w": "had",
+   "raw": "had",
+   "t": 169.641,
+   "f": 5089,
+   "span": 54
+  },
+  {
+   "w": "to",
+   "raw": "to",
+   "t": 169.807,
+   "f": 5094,
+   "span": 54
+  },
+  {
+   "w": "trade",
+   "raw": "trade",
+   "t": 169.972,
+   "f": 5099,
+   "span": 54
+  },
+  {
+   "w": "away",
+   "raw": "away",
+   "t": 170.138,
+   "f": 5104,
+   "span": 54
+  },
+  {
+   "w": "an",
+   "raw": "an",
+   "t": 170.47,
+   "f": 5114,
+   "span": 54
+  },
+  {
+   "w": "equal",
+   "raw": "equal",
+   "t": 170.636,
+   "f": 5119,
+   "span": 54
+  },
+  {
+   "w": "slice",
+   "raw": "slice",
+   "t": 170.968,
+   "f": 5129,
+   "span": 54
+  },
+  {
+   "w": "of",
+   "raw": "of",
+   "t": 171.134,
+   "f": 5134,
+   "span": 54
+  },
+  {
+   "w": "land",
+   "raw": "land",
+   "t": 171.3,
+   "f": 5139,
+   "span": 54
+  },
+  {
+   "w": "somewhere",
+   "raw": "somewhere",
+   "t": 171.465,
+   "f": 5144,
+   "span": 54
+  },
+  {
+   "w": "else",
+   "raw": "else.",
+   "t": 171.963,
+   "f": 5159,
+   "span": 54
+  },
+  {
+   "w": "then",
+   "raw": "Then",
+   "t": 172.387,
+   "f": 5172,
+   "span": 55
+  },
+  {
+   "w": "peru",
+   "raw": "Peru",
+   "t": 172.603,
+   "f": 5178,
+   "span": 55
+  },
+  {
+   "w": "pulled",
+   "raw": "pulled",
+   "t": 173.035,
+   "f": 5191,
+   "span": 55
+  },
+  {
+   "w": "out",
+   "raw": "out",
+   "t": 173.466,
+   "f": 5204,
+   "span": 55
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 173.682,
+   "f": 5210,
+   "span": 55
+  },
+  {
+   "w": "1929",
+   "raw": "1929",
+   "t": 173.898,
+   "f": 5217,
+   "span": 55
+  },
+  {
+   "w": "treaty",
+   "raw": "Treaty",
+   "t": 174.33,
+   "f": 5230,
+   "span": 55
+  },
+  {
+   "w": "of",
+   "raw": "of",
+   "t": 174.761,
+   "f": 5243,
+   "span": 55
+  },
+  {
+   "w": "lima",
+   "raw": "Lima,",
+   "t": 174.977,
+   "f": 5249,
+   "span": 55
+  },
+  {
+   "w": "flashed",
+   "raw": "flashed",
+   "t": 175.409,
+   "f": 5262,
+   "span": 55
+  },
+  {
+   "w": "its",
+   "raw": "its",
+   "t": 175.84,
+   "f": 5275,
+   "span": 55
+  },
+  {
+   "w": "veto",
+   "raw": "veto,",
+   "t": 176.056,
+   "f": 5282,
+   "span": 55
+  },
+  {
+   "w": "and",
+   "raw": "and",
+   "t": 176.488,
+   "f": 5295,
+   "span": 55
+  },
+  {
+   "w": "killed",
+   "raw": "killed",
+   "t": 176.704,
+   "f": 5301,
+   "span": 55
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 177.135,
+   "f": 5314,
+   "span": 55
+  },
+  {
+   "w": "deal",
+   "raw": "deal.",
+   "t": 177.351,
+   "f": 5321,
+   "span": 55
+  },
+  {
+   "w": "in",
+   "raw": "In",
+   "t": 177.782,
+   "f": 5333,
+   "span": 56
+  },
+  {
+   "w": "1992",
+   "raw": "1992,",
+   "t": 178.104,
+   "f": 5343,
+   "span": 56
+  },
+  {
+   "w": "peru",
+   "raw": "Peru",
+   "t": 178.747,
+   "f": 5362,
+   "span": 56
+  },
+  {
+   "w": "tried",
+   "raw": "tried",
+   "t": 179.39,
+   "f": 5382,
+   "span": 56
+  },
+  {
+   "w": "plan",
+   "raw": "Plan",
+   "t": 179.712,
+   "f": 5391,
+   "span": 56
+  },
+  {
+   "w": "b",
+   "raw": "B.",
+   "t": 180.033,
+   "f": 5401,
+   "span": 56
+  },
+  {
+   "w": "it",
+   "raw": "It",
+   "t": 180.598,
+   "f": 5418,
+   "span": 57
+  },
+  {
+   "w": "leased",
+   "raw": "leased",
+   "t": 180.78,
+   "f": 5423,
+   "span": 57
+  },
+  {
+   "w": "bolivia",
+   "raw": "Bolivia",
+   "t": 181.144,
+   "f": 5434,
+   "span": 57
+  },
+  {
+   "w": "five",
+   "raw": "five",
+   "t": 181.69,
+   "f": 5451,
+   "span": 57
+  },
+  {
+   "w": "kilometers",
+   "raw": "kilometers",
+   "t": 181.872,
+   "f": 5456,
+   "span": 57
+  },
+  {
+   "w": "of",
+   "raw": "of",
+   "t": 182.6,
+   "f": 5478,
+   "span": 57
+  },
+  {
+   "w": "rocky",
+   "raw": "rocky",
+   "t": 182.782,
+   "f": 5483,
+   "span": 57
+  },
+  {
+   "w": "coast",
+   "raw": "coast",
+   "t": 183.147,
+   "f": 5494,
+   "span": 57
+  },
+  {
+   "w": "near",
+   "raw": "near",
+   "t": 183.329,
+   "f": 5500,
+   "span": 57
+  },
+  {
+   "w": "ilo",
+   "raw": "Ilo",
+   "t": 183.511,
+   "f": 5505,
+   "span": 57
+  },
+  {
+   "w": "for",
+   "raw": "for",
+   "t": 183.875,
+   "f": 5516,
+   "span": 57
+  },
+  {
+   "w": "ninetynine",
+   "raw": "ninety-nine",
+   "t": 184.057,
+   "f": 5522,
+   "span": 57
+  },
+  {
+   "w": "years",
+   "raw": "years.",
+   "t": 184.785,
+   "f": 5544,
+   "span": 57
+  },
+  {
+   "w": "they",
+   "raw": "They",
+   "t": 185.204,
+   "f": 5556,
+   "span": 58
+  },
+  {
+   "w": "called",
+   "raw": "called",
+   "t": 185.374,
+   "f": 5561,
+   "span": 58
+  },
+  {
+   "w": "it",
+   "raw": "it",
+   "t": 185.714,
+   "f": 5571,
+   "span": 58
+  },
+  {
+   "w": "boliviamar",
+   "raw": "BoliviaMar.",
+   "t": 185.884,
+   "f": 5577,
+   "span": 58
+  },
+  {
+   "w": "zero",
+   "raw": "Zero",
+   "t": 186.815,
+   "f": 5604,
+   "span": 59
+  },
+  {
+   "w": "sovereignty",
+   "raw": "sovereignty,",
+   "t": 187.24,
+   "f": 5617,
+   "span": 59
+  },
+  {
+   "w": "rough",
+   "raw": "rough",
+   "t": 188.089,
+   "f": 5643,
+   "span": 59
+  },
+  {
+   "w": "waves",
+   "raw": "waves,",
+   "t": 188.301,
+   "f": 5649,
+   "span": 59
+  },
+  {
+   "w": "no",
+   "raw": "no",
+   "t": 188.726,
+   "f": 5662,
+   "span": 59
+  },
+  {
+   "w": "military",
+   "raw": "military",
+   "t": 188.938,
+   "f": 5668,
+   "span": 59
+  },
+  {
+   "w": "port",
+   "raw": "port,",
+   "t": 189.787,
+   "f": 5694,
+   "span": 59
+  },
+  {
+   "w": "and",
+   "raw": "and",
+   "t": 190.0,
+   "f": 5700,
+   "span": 59
+  },
+  {
+   "w": "an",
+   "raw": "an",
+   "t": 190.212,
+   "f": 5706,
+   "span": 59
+  },
+  {
+   "w": "eighthour",
+   "raw": "eight-hour",
+   "t": 190.424,
+   "f": 5713,
+   "span": 59
+  },
+  {
+   "w": "drive",
+   "raw": "drive",
+   "t": 190.849,
+   "f": 5725,
+   "span": 59
+  },
+  {
+   "w": "from",
+   "raw": "from",
+   "t": 191.061,
+   "f": 5732,
+   "span": 59
+  },
+  {
+   "w": "la",
+   "raw": "La",
+   "t": 191.273,
+   "f": 5738,
+   "span": 59
+  },
+  {
+   "w": "paz",
+   "raw": "Paz.",
+   "t": 191.486,
+   "f": 5745,
+   "span": 59
+  },
+  {
+   "w": "today",
+   "raw": "Today",
+   "t": 191.949,
+   "f": 5758,
+   "span": 60
+  },
+  {
+   "w": "it",
+   "raw": "it",
+   "t": 192.333,
+   "f": 5770,
+   "span": 60
+  },
+  {
+   "w": "is",
+   "raw": "is",
+   "t": 192.524,
+   "f": 5776,
+   "span": 60
+  },
+  {
+   "w": "mostly",
+   "raw": "mostly",
+   "t": 192.716,
+   "f": 5781,
+   "span": 60
+  },
+  {
+   "w": "empty",
+   "raw": "empty",
+   "t": 193.1,
+   "f": 5793,
+   "span": 60
+  },
+  {
+   "w": "sand",
+   "raw": "sand",
+   "t": 193.483,
+   "f": 5804,
+   "span": 60
+  },
+  {
+   "w": "and",
+   "raw": "and",
+   "t": 193.675,
+   "f": 5810,
+   "span": 60
+  },
+  {
+   "w": "a",
+   "raw": "a",
+   "t": 193.867,
+   "f": 5816,
+   "span": 60
+  },
+  {
+   "w": "rusting",
+   "raw": "rusting",
+   "t": 194.058,
+   "f": 5822,
+   "span": 60
+  },
+  {
+   "w": "monument",
+   "raw": "monument.",
+   "t": 194.442,
+   "f": 5833,
+   "span": 60
+  },
+  {
+   "w": "so",
+   "raw": "So",
+   "t": 195.263,
+   "f": 5858,
+   "span": 61
+  },
+  {
+   "w": "in",
+   "raw": "in",
+   "t": 195.486,
+   "f": 5865,
+   "span": 61
+  },
+  {
+   "w": "2013",
+   "raw": "2013,",
+   "t": 195.709,
+   "f": 5871,
+   "span": 61
+  },
+  {
+   "w": "president",
+   "raw": "President",
+   "t": 196.156,
+   "f": 5885,
+   "span": 61
+  },
+  {
+   "w": "evo",
+   "raw": "Evo",
+   "t": 196.825,
+   "f": 5905,
+   "span": 61
+  },
+  {
+   "w": "morales",
+   "raw": "Morales",
+   "t": 197.272,
+   "f": 5918,
+   "span": 61
+  },
+  {
+   "w": "sued",
+   "raw": "sued",
+   "t": 197.941,
+   "f": 5938,
+   "span": 61
+  },
+  {
+   "w": "chile",
+   "raw": "Chile",
+   "t": 198.164,
+   "f": 5945,
+   "span": 61
+  },
+  {
+   "w": "ten",
+   "raw": "ten",
+   "t": 198.388,
+   "f": 5952,
+   "span": 61
+  },
+  {
+   "w": "thousand",
+   "raw": "thousand",
+   "t": 198.611,
+   "f": 5958,
+   "span": 61
+  },
+  {
+   "w": "three",
+   "raw": "three",
+   "t": 199.057,
+   "f": 5972,
+   "span": 61
+  },
+  {
+   "w": "hundred",
+   "raw": "hundred",
+   "t": 199.28,
+   "f": 5978,
+   "span": 61
+  },
+  {
+   "w": "kilometers",
+   "raw": "kilometers",
+   "t": 199.727,
+   "f": 5992,
+   "span": 61
+  },
+  {
+   "w": "away",
+   "raw": "away.",
+   "t": 200.62,
+   "f": 6019,
+   "span": 61
+  },
+  {
+   "w": "at",
+   "raw": "At",
+   "t": 201.316,
+   "f": 6039,
+   "span": 62
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 201.459,
+   "f": 6044,
+   "span": 62
+  },
+  {
+   "w": "international",
+   "raw": "International",
+   "t": 201.603,
+   "f": 6048,
+   "span": 62
+  },
+  {
+   "w": "court",
+   "raw": "Court",
+   "t": 202.32,
+   "f": 6070,
+   "span": 62
+  },
+  {
+   "w": "of",
+   "raw": "of",
+   "t": 202.463,
+   "f": 6074,
+   "span": 62
+  },
+  {
+   "w": "justice",
+   "raw": "Justice",
+   "t": 202.607,
+   "f": 6078,
+   "span": 62
+  },
+  {
+   "w": "in",
+   "raw": "in",
+   "t": 202.894,
+   "f": 6087,
+   "span": 62
+  },
+  {
+   "w": "the",
+   "raw": "The",
+   "t": 203.037,
+   "f": 6091,
+   "span": 62
+  },
+  {
+   "w": "hague",
+   "raw": "Hague.",
+   "t": 203.181,
+   "f": 6095,
+   "span": 62
+  },
+  {
+   "w": "to",
+   "raw": "To",
+   "t": 203.56,
+   "f": 6107,
+   "span": 63
+  },
+  {
+   "w": "build",
+   "raw": "build",
+   "t": 203.742,
+   "f": 6112,
+   "span": 63
+  },
+  {
+   "w": "hype",
+   "raw": "hype",
+   "t": 203.924,
+   "f": 6118,
+   "span": 63
+  },
+  {
+   "w": "in",
+   "raw": "in",
+   "t": 204.106,
+   "f": 6123,
+   "span": 63
+  },
+  {
+   "w": "march",
+   "raw": "March",
+   "t": 204.288,
+   "f": 6129,
+   "span": 63
+  },
+  {
+   "w": "2018",
+   "raw": "2018,",
+   "t": 204.471,
+   "f": 6134,
+   "span": 63
+  },
+  {
+   "w": "bolivia",
+   "raw": "Bolivia",
+   "t": 204.835,
+   "f": 6145,
+   "span": 63
+  },
+  {
+   "w": "stretched",
+   "raw": "stretched",
+   "t": 205.381,
+   "f": 6161,
+   "span": 63
+  },
+  {
+   "w": "a",
+   "raw": "a",
+   "t": 205.745,
+   "f": 6172,
+   "span": 63
+  },
+  {
+   "w": "onehundredninetysixpointfivekilometer",
+   "raw": "one-hundred-ninety-six-point-five-kilometer",
+   "t": 205.927,
+   "f": 6178,
+   "span": 63
+  },
+  {
+   "w": "blue",
+   "raw": "blue",
+   "t": 208.659,
+   "f": 6260,
+   "span": 63
+  },
+  {
+   "w": "flag",
+   "raw": "flag",
+   "t": 208.841,
+   "f": 6265,
+   "span": 63
+  },
+  {
+   "w": "across",
+   "raw": "across",
+   "t": 209.023,
+   "f": 6271,
+   "span": 63
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 209.388,
+   "f": 6282,
+   "span": 63
+  },
+  {
+   "w": "highway",
+   "raw": "highway.",
+   "t": 209.57,
+   "f": 6287,
+   "span": 63
+  },
+  {
+   "w": "if",
+   "raw": "If",
+   "t": 210.164,
+   "f": 6305,
+   "span": 64
+  },
+  {
+   "w": "giant",
+   "raw": "giant",
+   "t": 210.402,
+   "f": 6312,
+   "span": 64
+  },
+  {
+   "w": "flags",
+   "raw": "flags",
+   "t": 210.641,
+   "f": 6319,
+   "span": 64
+  },
+  {
+   "w": "won",
+   "raw": "won",
+   "t": 210.879,
+   "f": 6326,
+   "span": 64
+  },
+  {
+   "w": "lawsuits",
+   "raw": "lawsuits,",
+   "t": 211.118,
+   "f": 6334,
+   "span": 64
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 211.595,
+   "f": 6348,
+   "span": 64
+  },
+  {
+   "w": "ocean",
+   "raw": "ocean",
+   "t": 211.833,
+   "f": 6355,
+   "span": 64
+  },
+  {
+   "w": "would",
+   "raw": "would",
+   "t": 212.31,
+   "f": 6369,
+   "span": 64
+  },
+  {
+   "w": "be",
+   "raw": "be",
+   "t": 212.549,
+   "f": 6376,
+   "span": 64
+  },
+  {
+   "w": "theirs",
+   "raw": "theirs.",
+   "t": 212.787,
+   "f": 6384,
+   "span": 64
+  },
+  {
+   "w": "on",
+   "raw": "On",
+   "t": 213.261,
+   "f": 6398,
+   "span": 65
+  },
+  {
+   "w": "october",
+   "raw": "October",
+   "t": 213.487,
+   "f": 6405,
+   "span": 65
+  },
+  {
+   "w": "1",
+   "raw": "1,",
+   "t": 214.165,
+   "f": 6425,
+   "span": 65
+  },
+  {
+   "w": "2018",
+   "raw": "2018,",
+   "t": 214.391,
+   "f": 6432,
+   "span": 65
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 214.844,
+   "f": 6445,
+   "span": 65
+  },
+  {
+   "w": "judges",
+   "raw": "judges",
+   "t": 215.07,
+   "f": 6452,
+   "span": 65
+  },
+  {
+   "w": "ruled",
+   "raw": "ruled.",
+   "t": 215.522,
+   "f": 6466,
+   "span": 65
+  },
+  {
+   "w": "twelve",
+   "raw": "Twelve",
+   "t": 216.226,
+   "f": 6487,
+   "span": 66
+  },
+  {
+   "w": "to",
+   "raw": "to",
+   "t": 216.48,
+   "f": 6494,
+   "span": 66
+  },
+  {
+   "w": "three",
+   "raw": "three.",
+   "t": 216.733,
+   "f": 6502,
+   "span": 66
+  },
+  {
+   "w": "chile",
+   "raw": "Chile",
+   "t": 217.186,
+   "f": 6516,
+   "span": 67
+  },
+  {
+   "w": "has",
+   "raw": "has",
+   "t": 217.341,
+   "f": 6520,
+   "span": 67
+  },
+  {
+   "w": "zero",
+   "raw": "zero",
+   "t": 217.496,
+   "f": 6525,
+   "span": 67
+  },
+  {
+   "w": "legal",
+   "raw": "legal",
+   "t": 217.805,
+   "f": 6534,
+   "span": 67
+  },
+  {
+   "w": "obligation",
+   "raw": "obligation",
+   "t": 218.115,
+   "f": 6543,
+   "span": 67
+  },
+  {
+   "w": "to",
+   "raw": "to",
+   "t": 218.734,
+   "f": 6562,
+   "span": 67
+  },
+  {
+   "w": "negotiate",
+   "raw": "negotiate",
+   "t": 218.889,
+   "f": 6567,
+   "span": 67
+  },
+  {
+   "w": "a",
+   "raw": "a",
+   "t": 219.354,
+   "f": 6581,
+   "span": 67
+  },
+  {
+   "w": "sovereign",
+   "raw": "sovereign",
+   "t": 219.509,
+   "f": 6585,
+   "span": 67
+  },
+  {
+   "w": "coast",
+   "raw": "coast.",
+   "t": 219.973,
+   "f": 6599,
+   "span": 67
+  },
+  {
+   "w": "none",
+   "raw": "None.",
+   "t": 220.367,
+   "f": 6611,
+   "span": 68
+  },
+  {
+   "w": "bolivia",
+   "raw": "Bolivia",
+   "t": 220.869,
+   "f": 6626,
+   "span": 69
+  },
+  {
+   "w": "still",
+   "raw": "still",
+   "t": 221.495,
+   "f": 6645,
+   "span": 69
+  },
+  {
+   "w": "calls",
+   "raw": "calls",
+   "t": 221.703,
+   "f": 6651,
+   "span": 69
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 221.912,
+   "f": 6657,
+   "span": 69
+  },
+  {
+   "w": "1904",
+   "raw": "1904",
+   "t": 222.12,
+   "f": 6664,
+   "span": 69
+  },
+  {
+   "w": "treaty",
+   "raw": "treaty",
+   "t": 222.537,
+   "f": 6676,
+   "span": 69
+  },
+  {
+   "w": "unfair",
+   "raw": "unfair",
+   "t": 222.954,
+   "f": 6689,
+   "span": 69
+  },
+  {
+   "w": "and",
+   "raw": "and",
+   "t": 223.371,
+   "f": 6701,
+   "span": 69
+  },
+  {
+   "w": "forced",
+   "raw": "forced.",
+   "t": 223.58,
+   "f": 6707,
+   "span": 69
+  },
+  {
+   "w": "chile",
+   "raw": "Chile",
+   "t": 224.231,
+   "f": 6727,
+   "span": 70
+  },
+  {
+   "w": "points",
+   "raw": "points",
+   "t": 224.477,
+   "f": 6734,
+   "span": 70
+  },
+  {
+   "w": "to",
+   "raw": "to",
+   "t": 224.723,
+   "f": 6742,
+   "span": 70
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 224.97,
+   "f": 6749,
+   "span": 70
+  },
+  {
+   "w": "ink",
+   "raw": "ink,",
+   "t": 225.216,
+   "f": 6756,
+   "span": 70
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 225.462,
+   "f": 6764,
+   "span": 70
+  },
+  {
+   "w": "railway",
+   "raw": "railway,",
+   "t": 225.708,
+   "f": 6771,
+   "span": 70
+  },
+  {
+   "w": "and",
+   "raw": "and",
+   "t": 226.201,
+   "f": 6786,
+   "span": 70
+  },
+  {
+   "w": "free",
+   "raw": "free",
+   "t": 226.447,
+   "f": 6793,
+   "span": 70
+  },
+  {
+   "w": "port",
+   "raw": "port",
+   "t": 226.693,
+   "f": 6801,
+   "span": 70
+  },
+  {
+   "w": "transit",
+   "raw": "transit.",
+   "t": 226.94,
+   "f": 6808,
+   "span": 70
+  },
+  {
+   "w": "peru",
+   "raw": "Peru",
+   "t": 227.687,
+   "f": 6831,
+   "span": 71
+  },
+  {
+   "w": "still",
+   "raw": "still",
+   "t": 228.027,
+   "f": 6841,
+   "span": 71
+  },
+  {
+   "w": "holds",
+   "raw": "holds",
+   "t": 228.197,
+   "f": 6846,
+   "span": 71
+  },
+  {
+   "w": "a",
+   "raw": "a",
+   "t": 228.367,
+   "f": 6851,
+   "span": 71
+  },
+  {
+   "w": "centuryold",
+   "raw": "century-old",
+   "t": 228.537,
+   "f": 6856,
+   "span": 71
+  },
+  {
+   "w": "veto",
+   "raw": "veto.",
+   "t": 229.218,
+   "f": 6877,
+   "span": 71
+  },
+  {
+   "w": "so",
+   "raw": "So",
+   "t": 229.81,
+   "f": 6894,
+   "span": 72
+  },
+  {
+   "w": "bolivia",
+   "raw": "Bolivia",
+   "t": 229.986,
+   "f": 6900,
+   "span": 72
+  },
+  {
+   "w": "keeps",
+   "raw": "keeps",
+   "t": 230.515,
+   "f": 6915,
+   "span": 72
+  },
+  {
+   "w": "sailing",
+   "raw": "sailing",
+   "t": 230.691,
+   "f": 6921,
+   "span": 72
+  },
+  {
+   "w": "in",
+   "raw": "in",
+   "t": 231.043,
+   "f": 6931,
+   "span": 72
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 231.219,
+   "f": 6937,
+   "span": 72
+  },
+  {
+   "w": "clouds",
+   "raw": "clouds,",
+   "t": 231.395,
+   "f": 6942,
+   "span": 72
+  },
+  {
+   "w": "staring",
+   "raw": "staring",
+   "t": 231.571,
+   "f": 6947,
+   "span": 72
+  },
+  {
+   "w": "at",
+   "raw": "at",
+   "t": 231.924,
+   "f": 6958,
+   "span": 72
+  },
+  {
+   "w": "a",
+   "raw": "a",
+   "t": 232.1,
+   "f": 6963,
+   "span": 72
+  },
+  {
+   "w": "shoreline",
+   "raw": "shoreline",
+   "t": 232.276,
+   "f": 6968,
+   "span": 72
+  },
+  {
+   "w": "that",
+   "raw": "that",
+   "t": 232.804,
+   "f": 6984,
+   "span": 72
+  },
+  {
+   "w": "refuses",
+   "raw": "refuses",
+   "t": 232.98,
+   "f": 6989,
+   "span": 72
+  },
+  {
+   "w": "to",
+   "raw": "to",
+   "t": 233.509,
+   "f": 7005,
+   "span": 72
+  },
+  {
+   "w": "move",
+   "raw": "move.",
+   "t": 233.685,
+   "f": 7011,
+   "span": 72
+  },
+  {
+   "w": "should",
+   "raw": "Should",
+   "t": 234.014,
+   "f": 7020,
+   "span": 73
+  },
+  {
+   "w": "a",
+   "raw": "a",
+   "t": 234.194,
+   "f": 7026,
+   "span": 73
+  },
+  {
+   "w": "1904",
+   "raw": "1904",
+   "t": 234.375,
+   "f": 7031,
+   "span": 73
+  },
+  {
+   "w": "treaty",
+   "raw": "treaty",
+   "t": 234.736,
+   "f": 7042,
+   "span": 73
+  },
+  {
+   "w": "lock",
+   "raw": "lock",
+   "t": 235.096,
+   "f": 7053,
+   "span": 73
+  },
+  {
+   "w": "a",
+   "raw": "a",
+   "t": 235.277,
+   "f": 7058,
+   "span": 73
+  },
+  {
+   "w": "country",
+   "raw": "country",
+   "t": 235.457,
+   "f": 7064,
+   "span": 73
+  },
+  {
+   "w": "away",
+   "raw": "away",
+   "t": 235.818,
+   "f": 7075,
+   "span": 73
+  },
+  {
+   "w": "from",
+   "raw": "from",
+   "t": 236.179,
+   "f": 7085,
+   "span": 73
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 236.359,
+   "f": 7091,
+   "span": 73
+  },
+  {
+   "w": "ocean",
+   "raw": "ocean",
+   "t": 236.54,
+   "f": 7096,
+   "span": 73
+  },
+  {
+   "w": "forever",
+   "raw": "forever,",
+   "t": 236.9,
+   "f": 7107,
+   "span": 73
+  },
+  {
+   "w": "or",
+   "raw": "or",
+   "t": 237.442,
+   "f": 7123,
+   "span": 73
+  },
+  {
+   "w": "is",
+   "raw": "is",
+   "t": 237.622,
+   "f": 7129,
+   "span": 73
+  },
+  {
+   "w": "a",
+   "raw": "a",
+   "t": 237.802,
+   "f": 7134,
+   "span": 73
+  },
+  {
+   "w": "deal",
+   "raw": "deal",
+   "t": 237.983,
+   "f": 7139,
+   "span": 73
+  },
+  {
+   "w": "a",
+   "raw": "a",
+   "t": 238.163,
+   "f": 7145,
+   "span": 73
+  },
+  {
+   "w": "deal",
+   "raw": "deal?",
+   "t": 238.344,
+   "f": 7150,
+   "span": 73
   }
  ],
  "beats": [
   0,
+  1,
   2,
+  3,
   4,
   5,
   6,
+  7,
   8,
+  9,
   10,
   11,
   12,
+  13,
   14,
+  15,
+  16,
   17,
+  18,
+  19,
   20,
-  21
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  59,
+  60,
+  61,
+  62,
+  63,
+  64,
+  65,
+  66,
+  67,
+  68,
+  69,
+  70,
+  71,
+  72,
+  73
  ],
  "spans": [
   [
-   0.04,
-   1.45,
-   "In 1867,"
+   0.0,
+   3.663,
+   "Why does a country with zero ocean keep a five-thousand-sailor navy?"
   ],
   [
-   1.64,
-   3.27,
-   "America bought Alaska."
+   3.914,
+   4.536,
+   "Meet Bolivia."
   ],
   [
-   3.77,
-   5.01,
-   "The seller was Russia,"
+   4.794,
+   8.263,
+   "It has admirals, patrol boats, and a holiday called Day of the Sea."
   ],
   [
-   5.25,
-   6.35,
-   "half a world away."
+   8.502,
+   9.888,
+   "It just forgot the ocean part."
   ],
   [
-   6.87,
-   9.55,
-   "Russia was broke after losing the Crimean War."
+   10.126,
+   14.649,
+   "Its sailors train on Lake Titicaca, twelve thousand five hundred feet up in the Andes."
   ],
   [
-   9.87,
-   12.37,
-   "And it feared Britain would just take Alaska anyway."
+   14.89,
+   16.516,
+   "Not a single shark in sight."
   ],
   [
-   12.84,
-   15.26,
-   "So in Washington, at four in the morning,"
+   16.765,
+   19.631,
+   "Yet politicians still swear the Pacific is coming back."
   ],
   [
-   15.53,
-   16.19,
-   "they signed."
+   19.882,
+   22.678,
+   "Here is how a ten-cent tax started one of South America's pettiest border fights."
   ],
   [
-   16.68,
-   17.25,
-   "The price:"
+   22.802,
+   23.89,
+   "Rewind to the 1870s."
   ],
   [
-   17.47,
-   19.53,
-   "seven point two million dollars."
+   24.147,
+   30.419,
+   "Bolivia actually owned four hundred kilometers of Pacific coastline in the Atacama Desert."
   ],
   [
-   19.86,
-   21.22,
-   "About two cents an acre."
+   30.655,
+   33.984,
+   "Nobody cared about the sand until Europe wanted its sodium nitrate."
   ],
   [
-   21.75,
-   24.27,
-   "Newspapers mocked it as Seward's Folly."
+   34.229,
+   35.714,
+   "Fertilizer and gunpowder."
   ],
   [
-   24.81,
-   25.48,
-   "In Sitka,"
+   35.962,
+   37.941,
+   "Desert dirt turned into cash overnight."
   ],
   [
-   25.7,
-   27.29,
-   "the Russian flag came down."
+   38.185,
+   41.713,
+   "British capital poured in while Chilean companies worked Bolivian land."
   ],
   [
-   27.89,
-   29.3,
-   "Then came gold."
+   41.978,
+   46.6,
+   "In 1874, Bolivia promised Chile no new taxes for twenty-five years."
   ],
   [
-   29.62,
-   30.99,
-   "Juneau, 1880."
+   46.844,
+   49.181,
+   "Four years later, Bolivia broke that promise."
   ],
   [
-   31.36,
-   33.02,
-   "Nome, 1899."
+   49.419,
+   55.737,
+   "In 1878, President Hilari\u00f3n Daza slapped a ten-centavo tax on Chilean-backed nitrate exports."
   ],
   [
-   33.44,
-   33.8,
-   "Then"
+   55.992,
+   57.162,
+   "Ten centavos."
   ],
   [
-   33.95,
-   34.38,
-   "oil."
+   57.415,
+   58.643,
+   "The company refused to pay."
   ],
   [
-   34.71,
-   36.66,
-   "Prudhoe Bay, 1968."
+   58.866,
+   63.227,
+   "Bolivia threatened to auction off their factories on February 14, 1879."
   ],
   [
-   37.1,
-   39.6,
-   "The folly became the deal of the century."
+   63.463,
+   66.523,
+   "Nothing says Valentine's Day like confiscating somebody's mine."
   ],
   [
-   40.01,
-   40.54,
-   "And Russia?"
+   66.75,
+   70.304,
+   "Chile replied by landing troops in Antofagasta that very morning."
   ],
   [
-   40.93,
-   42.4,
-   "It sold for pocket change."
+   70.501,
+   72.19,
+   "They walked right in without a fight."
+  ],
+  [
+   72.424,
+   73.65,
+   "Now pick your villain."
+  ],
+  [
+   73.895,
+   76.528,
+   "Chile says Bolivia ripped up a signed treaty first."
+  ],
+  [
+   76.776,
+   80.629,
+   "Bolivia says Chile used pocket change as an excuse for a British-backed land grab."
+  ],
+  [
+   80.885,
+   82.501,
+   "Either way, it gets stupider."
+  ],
+  [
+   82.745,
+   87.162,
+   "Bolivia dragged Peru into the mess using a secret 1873 defense pact."
+  ],
+  [
+   87.422,
+   91.313,
+   "Except Chile had suspected it for years, and Peru admitted it within weeks."
+  ],
+  [
+   91.553,
+   92.667,
+   "Elite diplomacy."
+  ],
+  [
+   92.9,
+   97.002,
+   "Maybe you heard Bolivia lost because Daza hid a telegram to keep partying at Carnival."
+  ],
+  [
+   97.254,
+   99.295,
+   "Great story. Mostly political spin."
+  ],
+  [
+   99.557,
+   103.311,
+   "La Paz had no direct telegraph line to the coast in 1879."
+  ],
+  [
+   103.505,
+   107.74,
+   "News had to crawl over the Andes, arriving around February 25."
+  ],
+  [
+   107.866,
+   110.854,
+   "Turns out losing a sea war is easy when your rival owns the navy."
+  ],
+  [
+   111.092,
+   112.407,
+   "Chile beat both allies."
+  ],
+  [
+   112.647,
+   117.85,
+   "In 1904, Bolivia signed away roughly one hundred twenty thousand square kilometers of desert."
+  ],
+  [
+   118.093,
+   120.396,
+   "Four hundred kilometers of coast. Gone."
+  ],
+  [
+   120.657,
+   121.889,
+   "What did Bolivia get for it?"
+  ],
+  [
+   122.15,
+   124.527,
+   "Three hundred thousand British pounds in cash."
+  ],
+  [
+   124.778,
+   127.174,
+   "A railway from Arica to La Paz."
+  ],
+  [
+   127.293,
+   129.588,
+   "And duty-free access through Chilean ports forever."
+  ],
+  [
+   129.854,
+   131.9,
+   "Oh, and that empty desert Chile kept?"
+  ],
+  [
+   132.159,
+   135.556,
+   "It turned out to hold massive copper mines and huge lithium reserves."
+  ],
+  [
+   135.807,
+   136.909,
+   "Incredible timing."
+  ],
+  [
+   137.125,
+   140.394,
+   "In 1963, Bolivia formed a river and lake force."
+  ],
+  [
+   140.628,
+   143.358,
+   "By 1966, it was a full-blown navy."
+  ],
+  [
+   143.571,
+   147.921,
+   "Roughly five thousand sailors today, patrolling high-altitude lakes and Amazon rivers."
+  ],
+  [
+   148.172,
+   151.797,
+   "They mostly fight smuggling and keep a century-old grudge on life support."
+  ],
+  [
+   152.04,
+   157.483,
+   "Every March 23, Bolivia marches for D\u00eda del Mar, honoring war hero Eduardo Abaroa."
+  ],
+  [
+   157.714,
+   160.051,
+   "Wait. Did nobody ever offer them a beach back?"
+  ],
+  [
+   160.289,
+   161.776,
+   "Actually, someone did."
+  ],
+  [
+   162.003,
+   168.179,
+   "In 1975, Chile's dictator Pinochet offered Bolivia's dictator Banzer a corridor north of Arica."
+  ],
+  [
+   168.435,
+   168.891,
+   "The catch?"
+  ],
+  [
+   169.143,
+   172.129,
+   "Bolivia had to trade away an equal slice of land somewhere else."
+  ],
+  [
+   172.387,
+   177.567,
+   "Then Peru pulled out the 1929 Treaty of Lima, flashed its veto, and killed the deal."
+  ],
+  [
+   177.782,
+   180.355,
+   "In 1992, Peru tried Plan B."
+  ],
+  [
+   180.598,
+   184.967,
+   "It leased Bolivia five kilometers of rocky coast near Ilo for ninety-nine years."
+  ],
+  [
+   185.204,
+   186.564,
+   "They called it BoliviaMar."
+  ],
+  [
+   186.815,
+   191.698,
+   "Zero sovereignty, rough waves, no military port, and an eight-hour drive from La Paz."
+  ],
+  [
+   191.949,
+   195.017,
+   "Today it is mostly empty sand and a rusting monument."
+  ],
+  [
+   195.263,
+   201.066,
+   "So in 2013, President Evo Morales sued Chile ten thousand three hundred kilometers away."
+  ],
+  [
+   201.316,
+   203.324,
+   "At the International Court of Justice in The Hague."
+  ],
+  [
+   203.56,
+   209.934,
+   "To build hype in March 2018, Bolivia stretched a one-hundred-ninety-six-point-five-kilometer blue flag across the highway."
+  ],
+  [
+   210.164,
+   213.026,
+   "If giant flags won lawsuits, the ocean would be theirs."
+  ],
+  [
+   213.261,
+   215.974,
+   "On October 1, 2018, the judges ruled."
+  ],
+  [
+   216.226,
+   216.987,
+   "Twelve to three."
+  ],
+  [
+   217.186,
+   220.128,
+   "Chile has zero legal obligation to negotiate a sovereign coast."
+  ],
+  [
+   220.367,
+   220.696,
+   "None."
+  ],
+  [
+   220.869,
+   223.997,
+   "Bolivia still calls the 1904 treaty unfair and forced."
+  ],
+  [
+   224.231,
+   227.432,
+   "Chile points to the ink, the railway, and free port transit."
+  ],
+  [
+   227.687,
+   229.558,
+   "Peru still holds a century-old veto."
+  ],
+  [
+   229.81,
+   233.861,
+   "So Bolivia keeps sailing in the clouds, staring at a shoreline that refuses to move."
+  ],
+  [
+   234.014,
+   238.524,
+   "Should a 1904 treaty lock a country away from the ocean forever, or is a deal a deal?"
   ]
  ],
- "duration": 42.45
+ "duration": 238.524
 }
