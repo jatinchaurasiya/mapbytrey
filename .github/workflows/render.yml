@@ -26,6 +26,13 @@ on:
           - auto
           - committed
         default: auto
+      aspect:
+        description: "16:9 = 1920x1080 long-form | 9:16 = 1080x1920 Shorts/Reels"
+        type: choice
+        options:
+          - "16:9"
+          - "9:16"
+        default: "16:9"
 
 permissions:
   contents: read
@@ -40,6 +47,7 @@ jobs:
     timeout-minutes: 120
     env:
       OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+      MAPBYTREY_ASPECT: ${{ inputs.aspect }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4

@@ -68,6 +68,28 @@ def _australia():
     return [np.stack([(r[:, 0] - LON0) * COS * K, (LAT1 - r[:, 1]) * K], 1) for r in _country_polys("Australia")]
 
 
+def australia_mainland_ll():
+    """Return the main Australian continent outer ring in (lon, lat) for live border tracing."""
+    polys = _country_polys("Australia")
+    main = max(polys, key=lambda a: len(a))
+    # Subsample smoothly to ~180 points for buttery real-time outline tracing
+    step = max(1, len(main) // 180)
+    pts = main[::step]
+    return [(float(p[0]), float(p[1])) for p in pts]
+
+
+def wa_outline_ll():
+    """Return clean Western Australia perimeter (coastline west of 129°E + straight 129°E border)."""
+    main = max(_country_polys("Australia"), key=lambda a: len(a))
+    # Keep western coastal stretch lon <= 129.0
+    wa_pts = [p for p in main if p[0] <= 129.05]
+    if len(wa_pts) < 10:
+        return [(114.0, -22.0), (129.0, -15.0), (129.0, -31.7), (115.0, -34.0)]
+    step = max(1, len(wa_pts) // 110)
+    pts = [(float(p[0]), float(p[1])) for p in wa_pts[::step]]
+    return pts
+
+
 def _paint_layer(mask, w, h, seed):
     cm = cv2.resize(mask.astype(np.uint8) * 255, (w // 2, h // 2), interpolation=cv2.INTER_AREA).astype(np.float32) / 255
     r = np.random.default_rng(seed)

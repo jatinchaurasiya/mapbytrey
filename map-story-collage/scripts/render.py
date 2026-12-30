@@ -14,10 +14,11 @@ SR = 44100
 
 def worker(i, a, b):
     import mapscene as scene
+    from lib import W, H
     scene.setup()
     p = subprocess.Popen(
         ["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24",
-         "-s", "1920x1080", "-r", "30", "-i", "-",
+         "-s", f"{W}x{H}", "-r", "30", "-i", "-",
          "-c:v", "libx264", "-preset", "veryfast", "-crf", "17", "-pix_fmt", "yuv420p",
          f"{OUT}/seg{i}.mp4"],
         stdin=subprocess.PIPE,

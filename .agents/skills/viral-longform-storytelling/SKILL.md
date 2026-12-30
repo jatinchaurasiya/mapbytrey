@@ -65,11 +65,17 @@ Target **70%+ retention at the 30-second mark**.
    - Drive interactive captions, talking-host mouth lip-sync, camera cuts, photo slams, and SFX from those exact word timestamps.
 2. **Visual Reset Every 1.5–3.0 Seconds:**
    - Never let the screen sit still for >2.5 seconds. Rotate intentionally between:
-     - **Verified Map Sequences:** Exact target country/region (ALWAYS verify the rendered map matches the script — never rely on stale caches!), dynamic pans, punch-zooms (+20–30%), Dutch tilts (±4–8°), dashed route arcs, and X-marks.
-     - **Expressive Talking Host Cutaways:** Multi-expression animated host (idle, talking, shocked, skeptical/pointing) appearing in full-frame studio moments AND picture-in-picture reaction pops — never static or frozen.
+     - **Interactive Engraved Map Sequences (Production Standard):**
+       - ALWAYS verify the rendered map matches the script (`meta.json` story fingerprint — never rely on stale caches!).
+       - **Animated Region Outlines:** Trace bold charcoal-ink + bright yellow highlight borders live around the target country/state/corridor as it is named.
+       - **Interactive Map Lines & Telemetry:** Animated dashed curved route/attack lines with a traveling arrowhead tip, pulsing concentric **radar ping rings** on key cities, hand-drawn ink circle loops (`ellipse_pts`) spotlighting battle/border zones, live distance callout tags, X-marks on defeats, and subtle outer-map spotlight dimming so the active region pops.
+       - Dynamic camera choreography: pans, punch-zooms (+20–30%), Dutch tilts (±4–8°), and impact shakes.
+     - **Production-Grade Lip-Synced Animated Host Cutaways:**
+       - Multi-viseme mouth animation (**5 phoneme mouth shapes**: `closed` M/B/P, `slight` E/I/S/T, `open_a` A/E, `wide` AA/AH, `round_o` O/U/W) driven by exact `faster-whisper` spoken-word phonemes + real-time 30fps RMS energy — NEVER crude 2-frame flapping!
+       - Natural periodic **eye blinks** every 3–5s, expressive mood switching (`idle`, `talk`, `shock`, `laugh`), spring-damped head nod/tilt, and both full-studio & corner PiP reaction appearances.
      - **Real Archival Event Photos:** Public-domain photographs framed as vintage halftone collage prints with smooth Ken Burns zoom/pan motion and taped captions.
      - **Amethyst-Inspired Motion Posters:** Dashed-grid cards with blur-wiping giant serif display words, rising focal cutouts, and soft white-bloom chapter cuts.
-     - **Graphite-Inspired Data/Stat Cards:** 4×4 graph-paper cards with word-by-word titles, ONE clean focal prop/number, and handwritten sarcastic notes.
+     - **Graphite-Inspired Data/Stat Cards:** 4×4 graph-paper cards with word-by-word titles, live count-up numbers, split-screen VS clashes, and handwritten sarcastic notes.
 3. **Interactive Captions (Face-Safe & Scannable):**
    - 2–4 words max per burst (NEVER a subtitle wall).
    - Pop in word-by-word on exact Whisper onset, highlighting the actively spoken word + ONE bold accent keyword per phrase.

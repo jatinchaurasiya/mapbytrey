@@ -5,7 +5,9 @@ import math, functools
 import numpy as np, cv2
 from PIL import Image, ImageDraw, ImageFont
 
-W, H, FPS = 1920, 1080, 30
+ASPECT = os.environ.get("MAPBYTREY_ASPECT", "16:9").strip()
+W, H, FPS = (1080, 1920, 30) if ASPECT == "9:16" else (1920, 1080, 30)
+IS_VERTICAL = (H > W)
 BOARD = np.array([239, 235, 227], np.float32)
 INK = np.array([29, 28, 32], np.float32)
 YEL = np.array([237, 189, 46], np.float32)
