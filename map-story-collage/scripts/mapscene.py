@@ -245,24 +245,24 @@ def frame(f):
         imap.radar_ping(cv, 118.42, -31.02, cam, atlas.M, f, label="CAMPION, WA", sub="20,000 EMUS", offset=(40, -110))
         _short_header(cv, "OUTBACK DEPLOYMENT", "20,000 Emus Invade WA", f, S[4])
         hfx.draw_pip_host(cv, f, S[4] + 8, vo_start=VO_START, side="left", mood="auto", note="REAL ARMY!")
-    # L05 (14.4s): "wrecking wheat farms near Campion, politicians in Canberra sent gunners + newsreel cameraman"
+    # L05: "wrecking wheat farms near Campion, politicians in Canberra sent gunners + newsreel cameraman"
     elif f < S[6]:
-        if f < S[5] + 62:
+        if f < S[5] + 108:
             # Interactive cross-Australia tactical arrow Campion <-> Canberra (2,886 km) + hand circle!
             cam = _cam_at(f)
             _draw_map(cv, f, cam, aus_paint=0.85, wa_paint=1.0)
             imap.spotlight_focus(cv, 134.0, -30.5, cam, atlas.M, rx=460, ry=380, strength=0.28)
             imap.tactical_arrow(cv, (149.13, -35.28), (118.42, -31.02), cam, atlas.M,
-                                (f - S[5]) / 36.0, label="2,886 KM · CANBERRA ORDERS", bend=-135)
+                                (f - S[5]) / 44.0, label="2,886 KM · CANBERRA ORDERS", bend=-135)
             imap.radar_ping(cv, 149.13, -35.28, cam, atlas.M, f, label="CANBERRA", offset=(-70, 58))
-            imap.hand_circle(cv, 118.42, -31.02, cam, atlas.M, 75, 75, (f - S[5] - 12) / 22.0, f, label="CAMPION")
+            imap.hand_circle(cv, 118.42, -31.02, cam, atlas.M, 75, 75, (f - S[5] - 14) / 24.0, f, label="CAMPION")
             _short_header(cv, "CANBERRA POLITICS", "Sending Guns & Cameras", f, S[5])
         else:
-            # Real 1932 soldiers resting photo + laughing host PiP!
-            hfx.draw_ken_burns_photo(cv, f, S[5] + 62, S[6] - (S[5] + 62), "soldiers_resting.jpg",
+            # Real 1932 soldiers resting photo + laughing host PiP right on "newsreel cameraman"!
+            hfx.draw_ken_burns_photo(cv, f, S[5] + 108, S[6] - (S[5] + 108), "soldiers_resting.jpg",
                                      badge="NEWSREEL CAMERAMAN INCLUDED", headline="FREE PR STUNT",
                                      marker_note="bold move.", zoom_dir=1, seed=5)
-            hfx.draw_pip_host(cv, f, S[5] + 66, vo_start=VO_START, side="left", mood="laugh", note="FILM CREW?!")
+            hfx.draw_pip_host(cv, f, S[5] + 112, vo_start=VO_START, side="right", mood="laugh", note="FILM CREW?!")
     # L06-L07: "Near a local dam, 1,000 emus walked straight into point-blank range. Pulled the trigger."
     elif f < S[8]:
         hfx.draw_ken_burns_photo(cv, f, S[6], S[8] - S[6], "emus_drinking.jpg",
@@ -276,17 +276,17 @@ def frame(f):
     elif f < S[10]:
         hfx.host_scene(cv, f, S[9], vo_start=VO_START, label_tag="BODY COUNT?", bg_word="HOW MANY?",
                        mood="auto", seed=9)
-    # L10: "Twelve." -> MASSIVE 12 + Shocked Host!
+    # L10: "Twelve." -> MASSIVE 12 + Shocked Host (right side clear of subtitle!)
     elif f < S[11]:
         hfx.draw_graphite_card(cv, f, S[10], _tw("OUT OF 1,000 BIRDS", S[10], 2),
-                               big_stat="12", subtitle="yes, literally twelve", seed=10)
-        hfx.draw_pip_host(cv, f, S[10], vo_start=VO_START, side="left", mood="shock", note="TWELVE?!")
+                               big_stat="12", subtitle="literally twelve", seed=10)
+        hfx.draw_pip_host(cv, f, S[10], vo_start=VO_START, side="right", mood="shock", note="TWELVE?!")
     # L11: "Next, they bolted a machine gun to a bumpy truck and crashed straight into a fence." -> Real 1932 truck photo!
     elif f < S[12]:
         hfx.draw_ken_burns_photo(cv, f, S[11], S[12] - S[11], "ray_owen_emu.jpg",
                                  badge="THE GUN-TRUCK CHASE", headline="CRASHED INTO A FENCE",
                                  marker_note="zero suspension", zoom_dir=-1, seed=11)
-        hfx.draw_pip_host(cv, f, S[11] + 10, vo_start=VO_START, side="left", mood="laugh", note="INTO A FENCE?!")
+        hfx.draw_pip_host(cv, f, S[11] + 10, vo_start=VO_START, side="right", mood="laugh", note="INTO A FENCE?!")
     # L12: "Across two rounds, the army fired 9,860 bullets for 986 birds." -> Count-up 9,860!
     elif f < S[13]:
         hfx.draw_graphite_card(cv, f, S[12], _tw("TWO ROUNDS · ROUNDS FIRED", S[12], 3),
@@ -301,7 +301,7 @@ def frame(f):
                         subline="the receipt nobody mentions", prop_img=PROPS["bounty"], seed=15)
     # L16: "Two years later, local farmers ditched the army for a simple bounty — cleared 57,034 birds in 6 months."
     elif f < S[17]:
-        if f < S[16] + 45:
+        if f < S[16] + 92:
             cam = _cam_at(f)
             _draw_map(cv, f, cam, aus_paint=0.88, wa_paint=1.0)
             imap.spotlight_focus(cv, 121.0, -27.0, cam, atlas.M, rx=410, ry=420, strength=0.30)
@@ -310,7 +310,7 @@ def frame(f):
             _short_header(cv, "1934 · PLOT TWIST", "Locals Take Over", f, S[16])
             place(cv, PROPS["bounty"], 540, 1080, -6.0, 1.15)
         else:
-            hfx.draw_graphite_card(cv, f, S[16] + 45, _tw("6 MONTHS · LOCAL BOUNTIES", S[16] + 45, 3),
+            hfx.draw_graphite_card(cv, f, S[16] + 92, _tw("6 MONTHS · LOCAL BOUNTIES", S[16] + 92, 3),
                                    count_to=57034, subtitle="60x the army's score!", seed=16)
     # L17-L18: "Zero machine guns. Zero cameramen." -> Stacked 9:16 VS Split Showdown!
     elif f < S[19]:

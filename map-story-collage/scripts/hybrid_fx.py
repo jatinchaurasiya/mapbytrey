@@ -97,16 +97,17 @@ def draw_host(cv, f, vo_start=4, cx=None, bottom_y=None, scale=1.0, mood="auto",
 
 
 def draw_pip_host(cv, f, t0, vo_start=4, side="right", mood="auto", note=""):
-    """Reaction PiP host pop-in — mobile-safe positioned on 9:16 so never under Shorts UI or captions!"""
-    t = max(0, f - t0)
+    """Reaction PiP host pop-in — mobile-safe positioned on 9:16 with zero text/helmet overlap!"""
+    if f < t0:
+        return
+    t = f - t0
     ent = ease_out(min(1.0, t / 7.0))
     if IS_VERTICAL:
-        # Place cleanly in upper-left or lower-left ABOVE caption band & AWAY from right Shorts icon rail!
-        cx = 235 if side == "left" else 760
-        by = int(1165 + (1.0 - ent) * 140)
-        sc = 0.50
-        r_rad = int(146 * ent)
-        bottom_y = by + 150
+        cx = 195 if side == "left" else 775
+        by = int(1195 + (1.0 - ent) * 140)
+        sc = 0.44
+        r_rad = int(124 * ent)
+        bottom_y = by + 132
     else:
         cx = 1660 if side == "right" else 260
         by = int(H - 195 + (1.0 - ent) * 180)
@@ -119,15 +120,21 @@ def draw_pip_host(cv, f, t0, vo_start=4, side="right", mood="auto", note=""):
     d = ImageDraw.Draw(pil)
     if r_rad > 10:
         d.ellipse([cx - r_rad, by - r_rad, cx + r_rad, by + r_rad], fill=(237, 189, 46), outline=(29, 28, 32), width=5)
-    if note and t >= 4:
-        fn = font("marker", 30 if IS_VERTICAL else 32)
-        tw = int(fn.getlength(note))
-        nx = max(32, min(W - tw - (140 if IS_VERTICAL else 40), cx - tw // 2))
-        ny = by - r_rad - 54
-        d.rectangle([nx - 12, ny - 6, nx + tw + 12, ny + 40], fill=(247, 244, 237), outline=(29, 28, 32), width=3)
-        d.text((nx, ny), note, font=fn, fill=(29, 28, 32))
     cv[:] = np.array(pil, np.float32)
+
+    # Draw host first so note badge sits crisply ABOVE helmet with zero collision!
     draw_host(cv, f, vo_start=vo_start, cx=cx, bottom_y=bottom_y, scale=sc, mood=mood, flip=flip, key=f"pip_{side}", enter_t=t)
+
+    if note and t >= 4:
+        pil2 = Image.fromarray(np.clip(cv, 0, 255).astype(np.uint8), "RGB")
+        d2 = ImageDraw.Draw(pil2)
+        fn = font("marker", 28 if IS_VERTICAL else 32)
+        tw = int(fn.getlength(note))
+        nx = max(28, min(W - tw - (140 if IS_VERTICAL else 40), cx - tw // 2))
+        ny = by - r_rad - (84 if IS_VERTICAL else 76)
+        d2.rectangle([nx - 12, ny - 6, nx + tw + 12, ny + 38], fill=(247, 244, 237), outline=(29, 28, 32), width=3)
+        d2.text((nx, ny), note, font=fn, fill=(29, 28, 32))
+        cv[:] = np.array(pil2, np.float32)
 
 
 @functools.lru_cache(8)
