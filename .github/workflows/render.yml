@@ -62,9 +62,7 @@ jobs:
         uses: actions/cache@v4
         with:
           path: map-story-collage/scripts/atlas_cache
-          key: atlas-${{ hashFiles('map-story-collage/scripts/atlas.py', 'map-story-collage/scripts/geo/*.geojson', 'map-story-collage/scripts/fonts/*') }}
-          restore-keys: |
-            atlas-
+          key: atlas-v2-${{ hashFiles('map-story-collage/scripts/atlas.py', 'map-story-collage/scripts/geo/*.geojson', 'map-story-collage/scripts/fonts/*') }}
 
       - name: TTS voiceover (auto timing mode)
         if: ${{ inputs.timing_source == 'auto' }}
@@ -83,7 +81,7 @@ jobs:
       - name: QC contact sheet
         working-directory: production-root/engine
         run: |
-          FRAMES=$(python3 -c "import json; d=json.load(open('timing.json'))['duration']; n=max(30,int(d*30)); print(','.join(str(int(x)) for x in [4]+[n*i//10 for i in range(1,10)]+[n-5]))")
+          FRAMES=$(python3 -c "import json; d=json.load(open('timing.json'))['duration']; n=max(45,int(d*30)); print(','.join(str(int(x)) for x in [12]+[n*i//17 for i in range(1,17)]+[n-10]))")
           python3 sheet.py "$FRAMES" sheet.png
 
       - name: Upload QC sheet

@@ -8,11 +8,13 @@ import numpy as np, cv2
 from PIL import Image, ImageDraw
 from lib import font
 
+STORY_ID = "emu-war-australia-v2"
 LON0, LON1, LAT0, LAT1 = 92.0, 174.0, -52.0, 2.0
 COS = math.cos(math.radians(27))
 K = 60.0                                              # MW=4384, MH=3240 ~ 14.2 MP (fast + tilt margin!)
 MW = int(round((LON1 - LON0) * COS * K))
 MH = int(round((LAT1 - LAT0) * K))
+CACHE_META = {"story": STORY_ID, "lon": [LON0, LON1], "lat": [LAT0, LAT1], "mw": MW, "mh": MH}
 
 
 def M(lon, lat):
@@ -82,8 +84,15 @@ def build(cache=None):
     cache = cache or os.path.join(HERE, "atlas_cache")
     os.makedirs(cache, exist_ok=True)
     f0 = f"{cache}/map0.png"
-    if os.path.exists(f0) and os.path.exists(f"{cache}/lit_a.npy"):
-        return load(cache)
+    meta_p = f"{cache}/meta.json"
+    if os.path.exists(f0) and os.path.exists(f"{cache}/lit_a.npy") and os.path.exists(meta_p):
+        try:
+            if json.load(open(meta_p)) == CACHE_META:
+                return load(cache)
+        except Exception:
+            pass
+    # Cache missing or belongs to another story/map (e.g. USA/Bolivia) — rebuild fresh!
+    print(f"[atlas] Rebuilding fresh engraved map for {STORY_ID} ({MW}x{MH})...", flush=True)
     w, h = MW, MH
     rings = _rings()
     land = Image.new("L", (w, h), 0)
@@ -213,6 +222,7 @@ def build(cache=None):
     np.save(f"{cache}/yel_s.npy", ys)
     np.save(f"{cache}/lit_a.npy", la)
     np.save(f"{cache}/lit_s.npy", ls)
+    json.dump(CACHE_META, open(meta_p, "w"))
     return load(cache)
 
 
