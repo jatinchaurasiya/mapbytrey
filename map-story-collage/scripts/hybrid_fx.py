@@ -269,7 +269,10 @@ def host_scene(cv, f, t0, vo_start=4, label_tag="MAPBYTREY", bg_word="", side_no
 # ------------------------------------------------------------------ 2. Archival 1932 Photos
 @functools.lru_cache(24)
 def _load_halftone_photo(filename, target_w=1200):
-    path = os.path.join(HERE, "photos", filename)
+    if "/" in filename:
+        path = os.path.join(HERE, filename)
+    else:
+        path = os.path.join(HERE, "photos", filename)
     img = cv2.imread(path, cv2.IMREAD_GRAYSCALE)
     if img is None:
         raise FileNotFoundError(f"Missing photo: {path}")

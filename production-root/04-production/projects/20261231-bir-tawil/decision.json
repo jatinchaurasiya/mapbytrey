@@ -1,0 +1,39 @@
+TITLE: Why Do Two Countries Refuse to Own This Land... Nobody Wants It?
+MODE: local-rubric (decision model removed — no API judging)
+LOCAL RUBRIC: 8/10 {'curiosity_gap': 3, 'true_number_stake': 2, 'absurdity_contradiction': 2, 'movement_promise': 1, 'payoff_shareability': 0}
+  · question hook (+2 curiosity gap)
+  · ellipsis withholding (+1 curiosity gap)
+  · true reveal number supplied (+2)
+  · contradiction language ['nobody wants', 'nobody'] (+2)
+  · movement promised (6 places, journey verb) (+1)
+VERDICT: VIRAL-READY — script it
+--- JSON ---
+{
+  "input": {
+    "title": "Why Do Two Countries Refuse to Own This Land... Nobody Wants It?",
+    "first_line": "2,060 km\u00b2 sits between Egypt and Sudan \u2014 and neither country wants it.",
+    "type": "no-owner",
+    "number": "2,060 km\u00b2 Bir Tawil vs 20,580 km\u00b2 Hala'ib Triangle (10x bigger)",
+    "places": "Bir Tawil,Hala'ib,Cairo,Khartoum,Aswan,London"
+  },
+  "local_rubric": {
+    "parts": {
+      "curiosity_gap": 3,
+      "true_number_stake": 2,
+      "absurdity_contradiction": 2,
+      "movement_promise": 1,
+      "payoff_shareability": 0
+    },
+    "total": 8,
+    "notes": [
+      "question hook (+2 curiosity gap)",
+      "ellipsis withholding (+1 curiosity gap)",
+      "true reveal number supplied (+2)",
+      "contradiction language ['nobody wants', 'nobody'] (+2)",
+      "movement promised (6 places, journey verb) (+1)"
+    ]
+  },
+  "mode": "local-rubric",
+  "total": 8,
+  "verdict": "VIRAL-READY \u2014 script it"
+}
