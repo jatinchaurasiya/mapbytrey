@@ -464,7 +464,8 @@ def draw_poster(cv, f, t0, kicker, display_word, subline="", photo_file=None, ph
     hero = photo_card(photo_file, target_w=540, caption=photo_cap, seed=seed * 5) if photo_file else prop_img
     if hero is not None:
         fy = y_hero + int((1.0 - rise) * 240) + int(math.sin(f / 16.0) * 6.0)
-        place(cv, hero, W // 2, fy, math.sin(f / 27.0) * 1.3 - 1.0, (1.02 if IS_VERTICAL else 0.94) + 0.06 * rise)
+        base_sc = (1.36 if photo_file is None else 1.02) if IS_VERTICAL else (1.42 if photo_file is None else 0.94)
+        place(cv, hero, W // 2, fy, math.sin(f / 27.0) * 1.3 - 1.0, base_sc + 0.06 * rise)
 
     if subline and t >= 5:
         pil = Image.fromarray(np.clip(cv, 0, 255).astype(np.uint8), "RGB")

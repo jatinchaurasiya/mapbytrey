@@ -62,7 +62,7 @@ BORDER_TILT = C(34.5, 22.3, 1.42, -3.0)
 BT_CLOSE = C(33.7, 21.9, 2.40, -3.5)
 HAL_CLOSE = C(35.8, 22.5, 1.95, 2.5)
 EG_SD_WIDE = C(32.5, 22.8, 0.56, 0.0)
-LON_TO_EG = C(16.0, 36.0, 0.255, 0.0)
+LON_TO_EG = C(17.5, 34.0, 0.345, 0.0)
 ASWAN_BT = C(33.4, 23.0, 1.45, 0.0)
 TRAP_VIEW = C(34.8, 22.3, 1.48, 0.0)
 
@@ -257,8 +257,8 @@ def frame(f):
         cam = _cam_at(f)
         _draw_map(cv, f, cam, bt_paint=1.0, hal_paint=min(1.0, max(0.0, (f - S[9]) / 20.0)))
         imap.trace_outline(cv, BT_POLY, cam, atlas.M, 1.0, close=True, width=6, glow_w=14, f=f)
-        imap.tactical_arrow(cv, BT, HAL, cam, atlas.M, (f - S[7]) / 36.0, label="254 KM EAST → REAL PRIZE", bend=-120)
-        imap.radar_ping(cv, HAL[0], HAL[1], cam, atlas.M, f, label="HALA'IB TRIANGLE", offset=(0, -96))
+        imap.tactical_arrow(cv, BT, HAL, cam, atlas.M, (f - S[7]) / 36.0, label="254 KM EAST", bend=-160)
+        imap.radar_ping(cv, HAL[0], HAL[1], cam, atlas.M, f, label="HALA'IB TRIANGLE", offset=(110, -140))
         _title_card(cv, "THE REAL PRIZE", "254 km to the Red Sea", f, S[7])
     elif f < S[12]:
         hfx.draw_ken_burns_photo(cv, f, S[10], S[12] - S[10], "photos_birtawil/halaib_coast.jpg",
@@ -303,9 +303,9 @@ def frame(f):
         cam = _cam_at(f)
         _draw_map(cv, f, cam, bt_paint=1.0, hal_paint=0.95)
         imap.trace_outline(cv, L1902, cam, atlas.M, (f - S[26]) / 34.0, close=False, width=8, glow_w=18, f=f)
-        imap.radar_ping(cv, ASWAN[0], ASWAN[1], cam, atlas.M, f, label="ASWAN", sub="ABABDA TRIBE", offset=(-100, -56))
+        imap.radar_ping(cv, ASWAN[0], ASWAN[1], cam, atlas.M, f, label="ASWAN", sub="ABABDA TRIBE", offset=(-135, -92))
         if f >= S[28]:
-            imap.tactical_arrow(cv, ASWAN, BT, cam, atlas.M, (f - S[28]) / 24.0, label="261 KM", bend=-70)
+            imap.tactical_arrow(cv, ASWAN, BT, cam, atlas.M, (f - S[28]) / 24.0, label="261 KM", bend=-105)
         _title_card(cv, "FIG. 02 · 1902 MAP", "Tribal Admin Line Flips It", f, S[26])
     elif f < S[33]:
         hfx.draw_vs_split(cv, f, S[30], "1899 MAP", "22° N", "straight ruler · Egypt gets Hala'ib",
