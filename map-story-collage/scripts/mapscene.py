@@ -1,19 +1,19 @@
-"""Bir Tawil — Why Two Countries Refuse to Own This Land (4:33, 1920x1080@30fps).
-Production hybrid MapByTrey x Amethyst x Graphite engine:
-- Verified Egypt/Sudan/Red Sea/London atlas (meta.json cache-safe — ZERO stale map risk!)
-- Live traced glowing outlines (Bir Tawil trapezoid, Hala'ib Triangle, 1899 straight line vs 1902 zig-zag line)
-- Pulsing radar city pings, curved dashed tactical arrows, hand-drawn circling loops, spotlight dimming
-- Production 5-viseme phoneme lip-sync + natural eye-blink MapByTrey host (studio + PiP)
-- 7 real public-domain / CC archival & satellite photos (Ken Burns + halftone collage prints)
-- Exact faster-whisper word alignment (75 beats, kinetic yellow-highlight captions)
-- High-note debate outro + mandatory natural end Subscribe CTA."""
+"""The Pig War (1859) — 9:16 YouTube Short / Reel (50.4s, 1080x1920@30fps).
+Production hybrid MapByTrey x Amethyst x Graphite vertical engine:
+- Verified Pacific Northwest / San Juan Island atlas (meta.json cache-safe — ZERO stale map risk!)
+- Live traced glowing outlines (San Juan Island, Haro Strait vs Rosario Strait disputed borders)
+- Pulsing radar pings (San Juan, Washington, Canada, English Camp, American Camp), tactical arrows, hand circle, spotlight
+- Production 5-viseme phoneme lip-sync + natural eye-blink MapByTrey host (studio + mobile-safe PiP)
+- 4 authentic public-domain / CC archival & park photos (taped card for panoramic sheep_farm.jpg, Ken Burns for crisp 800/1280px photos)
+- Exact faster-whisper word alignment (14 beats, 154 words, Shorts-safe kinetic captions at y=1385)
+- High-note scoreboard twist (0 human deaths / 1 pig death) + mandatory natural end Subscribe CTA."""
 import os, math
 import numpy as np, cv2
 from PIL import Image, ImageDraw
 from lib import *
 import atlas
 import scene as base
-import birtawil_props as bp
+import pigwar_props as pp
 import hybrid_fx as hfx
 import interactive_map as imap
 
@@ -40,54 +40,43 @@ PROPS = {}
 WHITE_BLOOMS = []
 SHAKES = []
 CAM_KEYS = []
-BT_POLY = HAL_POLY = L1899 = L1902 = []
+SJ_POLY = HARO_LL = ROSARIO_LL = []
 
-# Key lon/lat anchors
-CAIRO = (31.24, 30.04)
-ASWAN = (32.90, 24.09)
-KHARTOUM = (32.56, 15.50)
-BT = (33.74, 21.87)
-HAL = (36.12, 22.47)
-LONDON = (-0.13, 51.51)
+# Exact Pacific NW / San Juan Island coordinates
+SJ_CENTER = (-123.09, 48.54)
+ENG_CAMP = (-123.15, 48.59)
+USA_CAMP = (-123.02, 48.47)
+VICTORIA = (-123.36, 48.43)
+BELLINGHAM = (-122.48, 48.75)
+CANADA_PT = (-123.45, 48.75)
+WASH_PT = (-122.72, 48.33)
 
 
-# ------------------------------------------------------------------ Camera (16:9 tight & crisp!)
+# ------------------------------------------------------------------ Camera (9:16 tight & punchy!)
 def C(lon, lat, z, ang=0.0):
     x, y = atlas.M(lon, lat)
     return (x, y, z, ang)
 
 
-BORDER_WIDE = C(34.5, 22.4, 1.30, 0.0)
-BORDER_TILT = C(34.5, 22.3, 1.42, -3.0)
-BT_CLOSE = C(33.7, 21.9, 2.40, -3.5)
-HAL_CLOSE = C(35.8, 22.5, 1.95, 2.5)
-EG_SD_WIDE = C(32.5, 22.8, 0.56, 0.0)
-LON_TO_EG = C(17.5, 34.0, 0.345, 0.0)
-ASWAN_BT = C(33.4, 23.0, 1.45, 0.0)
-TRAP_VIEW = C(34.8, 22.3, 1.48, 0.0)
+PNW_WIDE = C(-123.08, 48.55, 0.72, 0.0)
+CHANNEL_VIEW = C(-123.06, 48.56, 1.38, -1.5)
+ISLAND_CLOSE = C(-123.085, 48.54, 3.05, 2.0)
+ISLAND_TILT = C(-123.085, 48.54, 3.35, -2.5)
+FINAL_VIEW = C(-123.07, 48.55, 1.65, 0.0)
 
 
 def _build_camera():
     S = STARTS
     return [
-        (0, BT_CLOSE),
-        (S[2], BORDER_WIDE),
-        (S[4], BT_CLOSE),
-        (S[9], BORDER_WIDE),
-        (S[10], HAL_CLOSE),
-        (S[15], EG_SD_WIDE),
-        (S[19], LON_TO_EG),
-        (S[21], BORDER_WIDE),
-        (S[24], BORDER_TILT),
-        (S[26], HAL_CLOSE),
-        (S[28], ASWAN_BT),
-        (S[30], TRAP_VIEW),
-        (S[36], EG_SD_WIDE),
-        (S[40], TRAP_VIEW),
-        (S[46], HAL_CLOSE),
-        (S[63], BT_CLOSE),
-        (S[70], EG_SD_WIDE),
-        (DUR, C(33.2, 22.6, 0.62, 0.0)),
+        (0, PNW_WIDE),
+        (S[2], PNW_WIDE),
+        (S[2] + 45, CHANNEL_VIEW),
+        (S[4], CHANNEL_VIEW),
+        (S[4] + 35, C(-123.04, 48.56, 1.25, 1.5)),
+        (S[9], ISLAND_CLOSE),
+        (S[9] + 50, ISLAND_TILT),
+        (1260, FINAL_VIEW),
+        (DUR, C(-123.08, 48.55, 1.48, 0.0)),
     ]
 
 
@@ -118,9 +107,9 @@ def _cam_at(f):
     return cx + sx / max(0.25, z), cy + sy / max(0.25, z), z, ang
 
 
-def _draw_map(cv, f, cam, bt_paint=1.0, hal_paint=0.0):
+def _draw_map(cv, f, cam, sj_paint=1.0, nb_paint=0.45):
     cx, cy, z, ang = cam
-    mip_i = 0 if z >= 0.90 else (1 if z >= 0.45 else 2)
+    mip_i = 0 if z >= 0.85 else (1 if z >= 0.42 else 2)
     sc = 1.0 / (2 ** mip_i)
     src = MIPS[mip_i]
     M = cv2.getRotationMatrix2D((cx * sc, cy * sc), ang, z / sc)
@@ -129,7 +118,7 @@ def _draw_map(cv, f, cam, bt_paint=1.0, hal_paint=0.0):
     gray = cv2.warpAffine(src, M, (W, H), flags=cv2.INTER_LINEAR, borderValue=255).astype(np.float32) / 255.0
     cv[:] = (INK[None, None, :] * (1.0 - gray[..., None]) + BOARD[None, None, :] * gray[..., None]) * PAPER[..., None]
 
-    def apply_paint(alpha_arr, shade_arr, strength):
+    def apply_paint(alpha_arr, shade_arr, strength, tint_col):
         if strength <= 0.01:
             return
         pm = cv2.getRotationMatrix2D((cx * 0.5, cy * 0.5), ang, z / 0.5)
@@ -138,18 +127,19 @@ def _draw_map(cv, f, cam, bt_paint=1.0, hal_paint=0.0):
         pa = cv2.warpAffine(alpha_arr, pm, (W, H), flags=cv2.INTER_LINEAR, borderValue=0.0)
         ps = cv2.warpAffine(shade_arr, pm, (W, H), flags=cv2.INTER_LINEAR, borderValue=1.0)
         a = np.clip(pa * strength * 0.90, 0.0, 0.94)[..., None]
-        yel_col = np.clip(YEL[None, None, :] * ps[..., None], 0, 255)
-        cv[:] = cv * (1.0 - a) + (cv * (yel_col / 255.0)) * a
+        c_col = np.clip(tint_col[None, None, :] * ps[..., None], 0, 255)
+        cv[:] = cv * (1.0 - a) + (cv * (c_col / 255.0)) * a
 
-    apply_paint(YA, YS, bt_paint)
-    apply_paint(LA, LS, hal_paint)
+    apply_paint(LA, LS, nb_paint, np.array([218, 210, 194], np.float32))
+    apply_paint(YA, YS, sj_paint, YEL)
 
 
-def _title_card(cv, fig_tag, headline, f, t0):
+def _title_card_v(cv, fig_tag, headline, f, t0):
+    """Shorts-safe top card inside y: 260..410, clear of top bar and right rail."""
     t = max(0, f - t0)
     pil = Image.fromarray(np.clip(cv, 0, 255).astype(np.uint8), "RGB")
     d = ImageDraw.Draw(pil)
-    x0, y0, cw, ch = 56, 48, 590, 118
+    x0, y0, cw, ch = 58, 268, W - 208, 114
     d.rectangle([x0 + 6, y0 + 7, x0 + cw + 6, y0 + ch + 7], fill=(168, 160, 146))
     d.rectangle([x0, y0, x0 + cw, y0 + ch], fill=(241, 237, 228), outline=(29, 28, 32), width=4)
     ft = font("elite", 22)
@@ -157,8 +147,30 @@ def _title_card(cv, fig_tag, headline, f, t0):
     d.rectangle([x0 + 18, y0 - 16, x0 + 18 + tw + 24, y0 + 16], fill=(237, 189, 46), outline=(29, 28, 32), width=3)
     d.text((x0 + 30, y0 - 11), fig_tag, font=ft, fill=(29, 28, 32))
     fh = font("serif", 42)
-    n = max(1, int(t * 1.6))
-    d.text((x0 + 22, y0 + 38), headline[:n], font=fh, fill=(29, 28, 32))
+    n = max(1, int(t * 2.1))
+    d.text((x0 + 22, y0 + 40), headline[:n], font=fh, fill=(29, 28, 32))
+    cv[:] = np.array(pil, np.float32)
+
+
+def _subscribe_pill(cv, f, t0):
+    """Clean animated SUBSCRIBE button card floating inside mobile safe zone."""
+    t = max(0, f - t0)
+    k = ease_out(min(1.0, t / 8.0))
+    pulse = 1.0 + 0.045 * math.sin(f * 0.45)
+    bw, bh = int(520 * pulse), int(96 * pulse)
+    cx, cy = (W - 56) // 2, 1190 + int((1.0 - k) * 90)
+    pil = Image.fromarray(np.clip(cv, 0, 255).astype(np.uint8), "RGB")
+    d = ImageDraw.Draw(pil)
+    x0, y0 = cx - bw // 2, cy - bh // 2
+    d.rectangle([x0 + 8, y0 + 9, x0 + bw + 8, y0 + bh + 9], fill=(29, 28, 32))
+    d.rectangle([x0, y0, x0 + bw, y0 + bh], fill=(237, 189, 46), outline=(29, 28, 32), width=6)
+    fs = font("anton", 50)
+    txt = "SUBSCRIBE  ·  MAPBYTREY"
+    tw = int(fs.getlength(txt))
+    if tw > bw - 36:
+        fs = font("anton", 42)
+        tw = int(fs.getlength(txt))
+    d.text((cx - tw // 2, cy - 28), txt, font=fs, fill=(29, 28, 32))
     cv[:] = np.array(pil, np.float32)
 
 
@@ -168,234 +180,188 @@ def _tw(text, t0, step=3):
 
 def setup():
     global MIPS, YA, YS, LA, LS, PAPER, SPECKS, CAM_KEYS, CAP_CHUNKS, PROPS, WHITE_BLOOMS, SHAKES
-    global BT_POLY, HAL_POLY, L1899, L1902
+    global SJ_POLY, HARO_LL, ROSARIO_LL
     if MIPS is not None:
         return
     MIPS, YA, YS, LA, LS = atlas.build()
-    BT_POLY = atlas.bir_tawil_ll()
-    HAL_POLY = atlas.halaib_ll()
-    L1899 = atlas.line_1899_ll()
-    L1902 = atlas.line_1902_ll()
+    SJ_POLY = atlas.san_juan_ll()
+    HARO_LL = atlas.haro_strait_ll()
+    ROSARIO_LL = atlas.rosario_strait_ll()
     PAPER = make_paper()
     SPECKS = [make_specks(10 + i) for i in range(4)]
     CAM_KEYS = _build_camera()
-    CAP_CHUNKS = hfx.build_caption_chunks(base.WORDS, vo_start=VO_START, max_words=4)
+    CAP_CHUNKS = hfx.build_caption_chunks(base.WORDS, vo_start=VO_START, max_words=3)
 
     PROPS = {
-        "ruler": bp.ruler_icon(0.92),
-        "flag": bp.flag_stake(0.95),
-        "gold": bp.gold_bar(1.02),
-        "crown": bp.crown_icon(0.96),
-        "unclaimed": bp.stamp_badge("UNCLAIMED"),
-        "denied": bp.stamp_badge("NOBODY'S"),
-        "photo_sat": hfx.photo_card("photos_birtawil/bt_satellite.jpg", target_w=540, caption="Satellite View · Bir Tawil", seed=1),
-        "photo_cromer": hfx.photo_card("photos_birtawil/lord_cromer.jpg", target_w=420, caption="Lord Cromer (Sargent, PD)", seed=2),
-        "photo_passport": hfx.photo_card("photos_birtawil/sudan_passport.jpg", target_w=520, caption="1947 Condominium Passport", seed=3),
-        "photo_halaib": hfx.photo_card("photos_birtawil/halaib_coast.jpg", target_w=520, caption="Hala'ib Mountains (CC BY-SA)", seed=4),
-        "photo_shalateen": hfx.photo_card("photos_birtawil/shalateen.jpg", target_w=520, caption="Shalateen Market (CC BY-SA)", seed=5),
+        "pig": pp.pig_icon(1.0),
+        "pig_sm": pp.pig_icon(0.76),
+        "potato": pp.potato_icon(1.0),
+        "cannon": pp.cannon_icon(0.86),
+        "warship": pp.warship_icon(0.88),
+        "refused": pp.stamp_badge("REFUSED"),
+        "settled": pp.stamp_badge("U.S.A. WINS"),
     }
 
     S = STARTS
-    WHITE_BLOOMS = [S[7], S[17], S[24], S[34], S[40], S[49], S[60], S[66], S[70]]
+    WHITE_BLOOMS = [S[2], S[4], S[6], S[8], S[10], S[11], S[13]]
     SHAKES = [
-        (S[0], 8, 12),
-        (S[12], 10, 14),
-        (S[35], 10, 15),
-        (S[45], 12, 16),
-        (S[48], 10, 14),
-        (S[55], 8, 11),
-        (S[67], 12, 15),
+        (0, 9, 14),
+        (299, 8, 12),      # "shot a pig"
+        (S[7], 8, 14),     # "All over a potato patch."
+        (S[11] + 40, 8, 13),  # "Zero."
+        (S[12] + 22, 10, 15), # "One."
+        (S[13], 6, 9),
     ]
 
     SFX.clear()
     MUSIC_STOPS.clear()
-    sfx("stamp", S[0], 0.95)
+    sfx("stamp", 2, 1.0)
     sfx("slap", S[1], 0.85)
     for wb in WHITE_BLOOMS:
         sfx("whoosh", max(0, wb - 3), 0.78)
-    for st_i in (5, 11, 12, 20, 30, 35, 43, 45, 48, 55, 59, 62, 67, 74):
-        sfx("stamp", S[st_i], 0.95)
-    for ty_i in (17, 24, 34, 52, 56, 64):
-        sfx("type", S[ty_i], 0.65)
-    for ti in (6, 15, 33, 40, 49, 57, 60, 70):
-        sfx("tick", S[ti], 0.55)
+    for st_f in (299, S[3], S[5], S[6], S[7], 933, 1260, S[11] + 40, S[12] + 22, S[13]):
+        sfx("stamp", st_f, 0.95)
+    for ty_f in (S[2], S[4], S[9], S[10]):
+        sfx("type", ty_f, 0.65)
+    for ti_f in (S[1], S[5] + 42, 707, 1103):
+        sfx("tick", ti_f, 0.55)
 
     # Dead-air punchline drops!
-    mstop(S[44] + 28, S[45] + 18)   # Nothing.
-    mstop(S[61] + 20, S[62] + 14)   # Completely wrong.
-    mstop(S[66] - 4, S[67] + 16)    # Artisanal gold mining!
+    mstop(S[7] - 2, S[7] + 24)        # All over a potato patch.
+    mstop(S[11] + 24, S[12] + 34)     # Zero. ... Pig deaths? One.
 
 
 def frame(f):
     S = STARTS
     cv = np.empty((H, W, 3), np.float32)
 
-    # ================= COLD OPEN (0..6): 70%@30s HOOK =================
+    # 1. 0:00..0:03.5 — STUN HOOK POSTER ("PIG WAR")
     if f < S[1]:
-        hfx.draw_graphite_card(cv, f, S[0], _tw("SQUARE KILOMETERS", S[0], 3),
-                               count_to=2060, subtitle="right between Egypt and Sudan", seed=1)
+        hfx.draw_poster(cv, f, 0, "1859 · REAL HISTORY", "PIG WAR",
+                        subline="America vs. the British Empire", prop_img=PROPS["pig"], seed=1)
+
+    # 2. 0:03.5..0:05.4 — DATE CARD ("JUNE 15, 1859")
+    elif f < S[2]:
+        hfx.draw_graphite_card(cv, f, S[1], _tw("JUNE FIFTEENTH", S[1], 3),
+                               big_stat="1859", subtitle="San Juan Island · Pacific NW", seed=2)
+
+    # 3. 0:05.4..0:09.2 — INTERACTIVE MAP: SAN JUAN BETWEEN WA & CANADA
+    elif f < 276:
+        cam = _cam_at(f)
+        prog = min(1.0, (f - S[2]) / 26.0)
+        _draw_map(cv, f, cam, sj_paint=prog, nb_paint=0.45)
+        imap.spotlight_focus(cv, SJ_CENTER[0], SJ_CENTER[1], cam, atlas.M, rx=340, ry=380, strength=0.30)
+        imap.trace_outline(cv, SJ_POLY, cam, atlas.M, prog, close=True, width=8, glow_w=20, f=f)
+        imap.radar_ping(cv, SJ_CENTER[0], SJ_CENTER[1], cam, atlas.M, f, label="SAN JUAN", sub="TINY ISLAND", offset=(0, -130))
+        imap.radar_ping(cv, VICTORIA[0], VICTORIA[1], cam, atlas.M, f, label="CANADA", offset=(-125, 42))
+        imap.radar_ping(cv, BELLINGHAM[0], BELLINGHAM[1], cam, atlas.M, f, label="WASHINGTON", offset=(-20, -90))
+        _title_card_v(cv, "PACIFIC NORTHWEST", "Stuck Between Two Empires", f, S[2])
+
+    # 4. 0:09.2..0:11.7 — ARCHIVAL 1859 BELLE VUE SHEEP FARM PHOTO CARD
     elif f < S[3]:
-        cam = _cam_at(f)
-        prog = min(1.0, (f - S[1]) / 28.0)
-        _draw_map(cv, f, cam, bt_paint=prog, hal_paint=0.0)
-        imap.spotlight_focus(cv, BT[0], BT[1], cam, atlas.M, rx=460, ry=340, strength=0.30)
-        imap.trace_outline(cv, BT_POLY, cam, atlas.M, prog, close=True, width=7, glow_w=18, f=f)
-        imap.radar_ping(cv, BT[0], BT[1], cam, atlas.M, f, label="BIR TAWIL", sub="2,060 KM² · NOBODY WANTS IT", offset=(0, -108))
-        _title_card(cv, "EGYPT / SUDAN BORDER", "Zero Countries Claim This", f, S[1])
-        if f >= S[2]:
-            hfx.draw_pip_host(cv, f, S[2], vo_start=VO_START, side="right", mood="shock", note="FREE LAND?!")
+        hfx.draw_poster(cv, f, 276, "BELLE VUE FARM · 1859", "SHOT!",
+                        subline="a pig eating an American's potatoes",
+                        photo_file="photos_pigwar/sheep_farm.jpg", photo_cap="Belle Vue Sheep Farm (PD)", seed=4)
+
+    # 5. 0:11.7..0:12.8 — STUDIO HOST REACTION ("JUST ONE PROBLEM.")
+    elif f < S[4]:
+        hfx.host_scene(cv, f, S[3], vo_start=VO_START, label_tag="UH OH...", bg_word="PROBLEM",
+                       mood="shock", seed=5)
+
+    # 6. 0:12.8..0:16.5 — INTERACTIVE MAP: BOTH EMPIRES CLAIM IT (HARO VS ROSARIO STRAIT)
     elif f < S[5]:
-        hfx.draw_ken_burns_photo(cv, f, S[3], S[5] - S[3], "photos_birtawil/bt_satellite.jpg",
-                                 badge="REAL SATELLITE PHOTO", headline="THE BORDER TYPO",
-                                 marker_note="actual trapezoid!", zoom_dir=1, seed=3)
+        cam = _cam_at(f)
+        _draw_map(cv, f, cam, sj_paint=1.0, nb_paint=0.55)
+        imap.trace_outline(cv, SJ_POLY, cam, atlas.M, 1.0, close=True, width=7, glow_w=16, f=f)
+        imap.trace_outline(cv, HARO_LL, cam, atlas.M, (f - S[4]) / 26.0, close=False, width=6, glow_w=14, f=f)
+        imap.trace_outline(cv, ROSARIO_LL, cam, atlas.M, (f - S[4] - 12) / 26.0, close=False, width=6, glow_w=14, f=f)
+        imap.tactical_arrow(cv, CANADA_PT, SJ_CENTER, cam, atlas.M, (f - S[4]) / 28.0, label="BRITISH", bend=-80)
+        imap.tactical_arrow(cv, WASH_PT, SJ_CENTER, cam, atlas.M, (f - S[4] - 10) / 28.0, label="U.S.A.", bend=80)
+        imap.hand_circle(cv, SJ_CENTER[0], SJ_CENTER[1], cam, atlas.M, 108, 132, (f - S[4] - 16) / 18.0, f)
+        _title_card_v(cv, "DISPUTED BORDER", "Two Straits · One Island", f, S[4])
+        if f >= S[4] + 40:
+            hfx.draw_pip_host(cv, f, S[4] + 40, vo_start=VO_START, side="left", mood="shock", note="BOTH CLAIM!")
+
+    # 7. 0:16.5..0:19.2 — GRAPHITE COUNT-UP: 461 US TROOPS
+    elif f < 576:
+        hfx.draw_graphite_card(cv, f, S[5], _tw("AMERICAN SOLDIERS", S[5], 3),
+                               count_to=461, subtitle="Capt. George Pickett lands", seed=6)
+        place(cv, PROPS["cannon"], (W - 30) // 2, 1015, math.sin(f / 20.0) * 1.8, 0.85)
+
+    # 8. 0:19.2..0:21.8 — SHARP ARCHIVAL PHOTO: AMERICAN CAMP
+    elif f < S[6]:
+        hfx.draw_ken_burns_photo(cv, f, 576, S[6] - 576, "photos_pigwar/american_camp.jpg",
+                                 badge="AMERICAN CAMP · SOUTH END", headline="14 CANNONS AIMED",
+                                 marker_note="straight at the water", zoom_dir=1, seed=7)
+
+    # 9. 0:21.8..0:25.8 — STACKED 9:16 VS SPLIT: US VS ROYAL NAVY
     elif f < S[7]:
-        hfx.host_scene(cv, f, S[5], vo_start=VO_START, label_tag="OPEN LOOP", bg_word="FREE?",
-                       side_note="WAIT FOR\nTHE TRUTH", mood="shock" if f >= S[6] else "auto", host_cx=860, seed=5)
+        hfx.draw_vs_split(cv, f, S[6], "AMERICA", "461", "14 cannons · south end",
+                          "BRITAIN", "2,000+", "5 warships · 70 cannons",
+                          left_img=PROPS["cannon"], right_img=PROPS["warship"], seed=8)
 
-    # ================= CH 1: THE 10X BIGGER PRIZE (7..16) =================
+    # 10. 0:25.8..0:27.0 — PUNCHLINE POSTER: "ALL OVER A POTATO PATCH."
+    elif f < S[8]:
+        hfx.draw_poster(cv, f, S[7], "SERIOUSLY?", "POTATO",
+                        subline="all over a vegetable patch", prop_img=PROPS["potato"], seed=9)
+
+    # 11. 0:27.0..0:31.1 — STUDIO HOST ("ADMIRAL REFUSED TO FIRE")
+    elif f < 933:
+        hfx.host_scene(cv, f, S[8], vo_start=VO_START, label_tag="ADMIRAL BAYNES", bg_word="NOPE!",
+                       mood="laugh", seed=10)
+
+    # 12. 0:31.1..0:33.8 — AMETHYST QUOTE POSTER ("SQUABBLE ABOUT A PIG")
+    elif f < S[9]:
+        hfx.draw_poster(cv, f, 933, "ROYAL NAVY ORDER", "NO WAR",
+                        subline="\"a squabble about a pig\"", prop_img=PROPS["refused"], seed=11)
+
+    # 13. 0:33.8..0:36.8 — INTERACTIVE MAP: OPPOSITE ENDS FOR 12 YEARS
+    elif f < 1103:
+        cam = _cam_at(f)
+        _draw_map(cv, f, cam, sj_paint=1.0, nb_paint=0.35)
+        imap.spotlight_focus(cv, SJ_CENTER[0], SJ_CENTER[1], cam, atlas.M, rx=390, ry=470, strength=0.30)
+        imap.trace_outline(cv, SJ_POLY, cam, atlas.M, 1.0, close=True, width=8, glow_w=18, f=f)
+        imap.radar_ping(cv, ENG_CAMP[0], ENG_CAMP[1], cam, atlas.M, f, label="ENGLISH CAMP", sub="NORTH END", offset=(-8, -126))
+        imap.radar_ping(cv, USA_CAMP[0], USA_CAMP[1], cam, atlas.M, f, label="AMERICAN CAMP", sub="SOUTH END", offset=(-10, 64))
+        imap.tactical_arrow(cv, ENG_CAMP, USA_CAMP, cam, atlas.M, (f - S[9]) / 26.0, label="12 YEARS", bend=-110)
+        _title_card_v(cv, "JOINT OCCUPATION", "Camping on Opposite Ends", f, S[9])
+
+    # 14. 0:36.8..0:37.7 — SHARP ARCHIVAL PHOTO: ENGLISH CAMP
     elif f < S[10]:
-        cam = _cam_at(f)
-        _draw_map(cv, f, cam, bt_paint=1.0, hal_paint=min(1.0, max(0.0, (f - S[9]) / 20.0)))
-        imap.trace_outline(cv, BT_POLY, cam, atlas.M, 1.0, close=True, width=6, glow_w=14, f=f)
-        imap.tactical_arrow(cv, BT, HAL, cam, atlas.M, (f - S[7]) / 36.0, label="254 KM EAST", bend=-160)
-        imap.radar_ping(cv, HAL[0], HAL[1], cam, atlas.M, f, label="HALA'IB TRIANGLE", offset=(110, -140))
-        _title_card(cv, "THE REAL PRIZE", "254 km to the Red Sea", f, S[7])
-    elif f < S[12]:
-        hfx.draw_ken_burns_photo(cv, f, S[10], S[12] - S[10], "photos_birtawil/halaib_coast.jpg",
-                                 badge="HALA'IB TRIANGLE · RED SEA", headline="20,580 KM² OF PRIZE",
-                                 marker_note="10x bigger!", zoom_dir=1, seed=10)
-    elif f < S[14]:
-        hfx.draw_vs_split(cv, f, S[12], "BIR TAWIL", "2,060", "dry landlocked trapezoid",
-                          "HALA'IB", "20,580", "10x bigger · Red Sea coast",
-                          left_img=PROPS["denied"], right_img=PROPS["gold"], seed=12)
-    elif f < S[17]:
-        cam = _cam_at(f)
-        _draw_map(cv, f, cam, bt_paint=1.0, hal_paint=1.0)
-        imap.trace_outline(cv, BT_POLY, cam, atlas.M, 1.0, close=True, width=5, glow_w=12, f=f)
-        imap.trace_outline(cv, HAL_POLY, cam, atlas.M, 1.0, close=True, width=6, glow_w=16, f=f)
-        imap.radar_ping(cv, CAIRO[0], CAIRO[1], cam, atlas.M, f, label="CAIRO", offset=(-100, -52))
-        imap.radar_ping(cv, KHARTOUM[0], KHARTOUM[1], cam, atlas.M, f, label="KHARTOUM", offset=(-110, 44))
-        _title_card(cv, "HOT POTATO", "Two Capitals, One Triangle", f, S[14])
+        hfx.draw_ken_burns_photo(cv, f, 1103, S[10] - 1103, "photos_pigwar/english_camp.jpg",
+                                 badge="ENGLISH CAMP · 1859-1872", headline="12 YEAR STANDOFF",
+                                 marker_note="zero shots fired!", zoom_dir=1, seed=12)
 
-    # ================= CH 2: TWO COLONIAL MAPS — 1899 VS 1902 (17..35) =================
-    elif f < S[19]:
-        hfx.draw_ken_burns_photo(cv, f, S[17], S[19] - S[17], "photos_birtawil/lord_cromer.jpg",
-                                 badge="JAN 19, 1899 · BRITISH RULE", headline="ANGLO-EGYPTIAN CONDOMINIUM",
-                                 marker_note="ruler time!", zoom_dir=1, seed=17)
-    elif f < S[21]:
-        cam = _cam_at(f)
-        _draw_map(cv, f, cam, bt_paint=0.35, hal_paint=0.35)
-        imap.tactical_arrow(cv, LONDON, BT, cam, atlas.M, (f - S[19]) / 38.0, label="4,397 KM FROM LONDON", bend=-100)
-        imap.trace_outline(cv, L1899, cam, atlas.M, (f - S[19] - 10) / 30.0, close=False, width=7, glow_w=18, f=f)
-        _title_card(cv, "1899 RULER LINE", "Dead Straight: 22° North", f, S[19])
-    elif f < S[24]:
-        # Straight 1899 border: Hala'ib -> Egypt, Bir Tawil -> Sudan
-        cam = _cam_at(f)
-        _draw_map(cv, f, cam, bt_paint=0.45, hal_paint=1.0)
-        imap.trace_outline(cv, L1899, cam, atlas.M, 1.0, close=False, width=8, glow_w=18, f=f)
-        imap.radar_ping(cv, HAL[0], HAL[1], cam, atlas.M, f, label="1899: EGYPT", offset=(0, -96))
-        imap.radar_ping(cv, BT[0], BT[1], cam, atlas.M, f, label="1899: SUDAN", offset=(0, 56))
-        _title_card(cv, "FIG. 01 · 1899 MAP", "Straight Political Line", f, S[21])
-    elif f < S[26]:
-        hfx.draw_poster(cv, f, S[24], "NOV 4, 1902", "MAP #2",
-                        subline="British officials redraw the line", prop_img=PROPS["ruler"], seed=24)
-    elif f < S[30]:
-        cam = _cam_at(f)
-        _draw_map(cv, f, cam, bt_paint=1.0, hal_paint=0.95)
-        imap.trace_outline(cv, L1902, cam, atlas.M, (f - S[26]) / 34.0, close=False, width=8, glow_w=18, f=f)
-        imap.radar_ping(cv, ASWAN[0], ASWAN[1], cam, atlas.M, f, label="ASWAN", sub="ABABDA TRIBE", offset=(-135, -92))
-        if f >= S[28]:
-            imap.tactical_arrow(cv, ASWAN, BT, cam, atlas.M, (f - S[28]) / 24.0, label="261 KM", bend=-105)
-        _title_card(cv, "FIG. 02 · 1902 MAP", "Tribal Admin Line Flips It", f, S[26])
-    elif f < S[33]:
-        hfx.draw_vs_split(cv, f, S[30], "1899 MAP", "22° N", "straight ruler · Egypt gets Hala'ib",
-                          "1902 MAP", "ZIG-ZAG", "tribal ties · Sudan gets Hala'ib",
-                          left_img=PROPS["ruler"], right_img=PROPS["photo_passport"], seed=30)
-    elif f < S[36]:
-        hfx.draw_ken_burns_photo(cv, f, S[33], S[36] - S[33], "photos_birtawil/sudan_passport.jpg",
-                                 badge="1956 · SUDAN INDEPENDENCE", headline="THE TIME BOMB GOES OFF",
-                                 marker_note="54 yrs later", zoom_dir=-1, seed=33)
+    # 15. 0:37.7..0:42.0 — SUPER-SHARP 1872 EVACUATION PHOTO: KAISER WILHELM I
+    elif f < 1260:
+        hfx.draw_ken_burns_photo(cv, f, S[10], 1260 - S[10], "photos_pigwar/evacuate_1872.jpg",
+                                 badge="OCT 21, 1872 · GERMANY DECIDES", headline="KAISER WILHELM I",
+                                 marker_note="picks America!", zoom_dir=-1, seed=13)
 
-    # ================= CH 3: THE BORDER TRAP (36..48) =================
-    elif f < S[40]:
+    # 16. 0:42.0..0:43.9 — INTERACTIVE MAP: FINAL HARO STRAIT BORDER -> U.S.A.!
+    elif f < S[11]:
         cam = _cam_at(f)
-        _draw_map(cv, f, cam, bt_paint=0.85, hal_paint=1.0)
-        imap.trace_outline(cv, L1899, cam, atlas.M, 1.0, close=False, width=6, glow_w=14, f=f)
-        if f >= S[38]:
-            imap.trace_outline(cv, L1902, cam, atlas.M, (f - S[38]) / 22.0, close=False, width=6, glow_w=14, f=f)
-        imap.tactical_arrow(cv, CAIRO, HAL, cam, atlas.M, (f - S[36]) / 28.0, label="EGYPT -> 1899", bend=-90)
-        if f >= S[38]:
-            imap.tactical_arrow(cv, KHARTOUM, HAL, cam, atlas.M, (f - S[38]) / 28.0, label="SUDAN -> 1902", bend=90)
-        _title_card(cv, "BOTH PICK HALA'IB", "Dueling Colonial Maps", f, S[36])
-    elif f < S[43]:
-        hfx.host_scene(cv, f, S[40], vo_start=VO_START, label_tag="THE TRAP", bg_word="TRAP!",
-                       side_note="CLAIM SMALL =\nLOSE 10X!", mood="shock" if f >= S[41] else "auto", host_cx=860, seed=40)
-    elif f < S[46]:
-        if f < S[45]:
-            hfx.draw_graphite_card(cv, f, S[43], _tw("CLAIMING BIR TAWIL COSTS", S[43], 3),
-                                   big_stat="-10X", subtitle="handing Hala'ib to your rival", seed=43)
-        else:
-            hfx.draw_graphite_card(cv, f, S[45], _tw("BOTH CAPITALS DO:", S[45], 2),
-                                   big_stat="NOTHING", subtitle="dead silence since 1956", seed=45)
-    elif f < S[49]:
-        cam = _cam_at(f)
-        _draw_map(cv, f, cam, bt_paint=1.0, hal_paint=1.0)
-        imap.trace_outline(cv, HAL_POLY, cam, atlas.M, 1.0, close=True, width=6, glow_w=16, f=f)
-        imap.hand_circle(cv, BT[0], BT[1], cam, atlas.M, 92, 62, (f - S[47]) / 18.0, f, label="0 CLAIMS")
-        _title_card(cv, "STATUS TODAY", "Egypt Holds Hala'ib", f, S[46])
-        if f >= S[48]:
-            hfx.draw_pip_host(cv, f, S[48], vo_start=VO_START, side="right", mood="shock", note="ZERO CLAIMS!")
+        _draw_map(cv, f, cam, sj_paint=1.0, nb_paint=0.35)
+        imap.trace_outline(cv, SJ_POLY, cam, atlas.M, 1.0, close=True, width=8, glow_w=18, f=f)
+        imap.trace_outline(cv, HARO_LL, cam, atlas.M, min(1.0, (f - 1260) / 18.0), close=False, width=8, glow_w=20, f=f)
+        imap.radar_ping(cv, SJ_CENTER[0], SJ_CENTER[1], cam, atlas.M, f, label="U.S.A. WINS", sub="1872 FINAL BORDER", offset=(0, -130))
+        _title_card_v(cv, "BORDER SETTLED", "Haro Strait · San Juan = US", f, 1260)
 
-    # ================= CH 4: 2ND-BEST TWIST — FAKE KINGS (49..59) =================
-    elif f < S[52]:
-        hfx.host_scene(cv, f, S[49], vo_start=VO_START, label_tag="OH, IT GETS WEIRDER", bg_word="KINGS?",
-                       side_note="FAKE ROYALS\nINCOMING...", mood="laugh", host_cx=880, seed=49)
-    elif f < S[56]:
-        hfx.draw_poster(cv, f, S[52], "JUNE 2014 · VIRGINIA DAD", "KINGDOM",
-                        subline="Jeremiah Heaton · homemade flag", prop_img=PROPS["flag"], seed=52)
-        if f >= S[55]:
-            hfx.draw_pip_host(cv, f, S[55], vo_start=VO_START, side="right", mood="laugh", note="0 LEGAL WEIGHT")
-    elif f < S[60]:
-        hfx.draw_vs_split(cv, f, S[56], "2014 · HEATON", "NORTH SUDAN", "wanted a princess daughter",
-                          "2017 · DIXIT", "KINGDOM", "planted seeds in the sand",
-                          left_img=PROPS["flag"], right_img=PROPS["crown"], seed=56)
+    # 17. 0:43.9..0:47.2 — THE SCOREBOARD (0 HUMAN DEATHS VS 1 PIG)
+    elif f < S[13]:
+        hfx.draw_vs_split(cv, f, S[11], "HUMAN DEATHS", "0", "not one soldier hurt",
+                          "PIG DEATHS", "1", "one hungry Berkshire pig",
+                          right_img=PROPS["pig_sm"], seed=14)
 
-    # ================= CH 5: #1 BEST TWIST — ABABDA & REAL GOLD (60..69) =================
-    elif f < S[63]:
-        hfx.host_scene(cv, f, S[60], vo_start=VO_START, label_tag="MYTH CHECK", bg_word="WRONG!",
-                       side_note="NOT EMPTY\nAT ALL!", mood="shock" if f >= S[62] else "auto", host_cx=860, seed=60)
-    elif f < S[65]:
-        hfx.draw_ken_burns_photo(cv, f, S[63], S[65] - S[63], "photos_birtawil/shalateen.jpg",
-                                 badge="ABABDA & BISHARI COMMUNITIES", headline="ANCESTRAL DESERT LAND",
-                                 marker_note="real people live here", zoom_dir=1, seed=63)
-    elif f < S[68]:
-        if f < S[67]:
-            hfx.draw_ken_burns_photo(cv, f, S[65], S[67] - S[65], "photos_birtawil/camel_soldier.jpg",
-                                     badge="BENEATH THE SAND", headline="NOT A BLANK SQUARE",
-                                     marker_note="wait for gold!", zoom_dir=-1, seed=65)
-        else:
-            hfx.draw_poster(cv, f, S[67], "REAL ECONOMY · TODAY", "GOLD",
-                            subline="artisanal mining camps inside Bir Tawil", prop_img=PROPS["gold"], seed=67)
-    elif f < S[70]:
-        hfx.draw_ken_burns_photo(cv, f, S[68], S[70] - S[68], "photos_birtawil/atbara_railway.jpg",
-                                 badge="THE REALITY CHECK", headline="MINING WITH ZERO STATE",
-                                 marker_note="real gold!", zoom_dir=1, seed=68)
-
-    # ================= OUTRO: DEBATE + MANDATORY SUBSCRIBE CTA (70..74) =================
-    elif f < S[74]:
-        hfx.host_scene(cv, f, S[70], vo_start=VO_START, label_tag="PICK A SIDE", bg_word="WHO OWNS?",
-                       side_note="1899 · 1902\nOR LOCALS?", mood="auto", host_cx=860, seed=70)
+    # 18. 0:47.2..DUR — MANDATORY END SUBSCRIBE CTA!
     else:
-        cam = _cam_at(f)
-        _draw_map(cv, f, cam, bt_paint=1.0, hal_paint=1.0)
-        imap.trace_outline(cv, BT_POLY, cam, atlas.M, 1.0, close=True, width=6, glow_w=16, f=f)
-        imap.trace_outline(cv, HAL_POLY, cam, atlas.M, 1.0, close=True, width=6, glow_w=16, f=f)
-        _title_card(cv, "SUBSCRIBE · MAPBYTREY", "Comment Your Verdict Below", f, S[74])
-        hfx.draw_pip_host(cv, f, S[74], vo_start=VO_START, side="right", mood="laugh", note="SUBSCRIBE!")
+        hfx.host_scene(cv, f, S[13], vo_start=VO_START, label_tag="MAPBYTREY", bg_word="MORE?",
+                       mood="laugh", host_scale=0.92, seed=15)
+        _subscribe_pill(cv, f, S[13])
 
     for wb in WHITE_BLOOMS:
         hfx.apply_white_bloom(cv, f, wb, half_dur=4)
 
-    hfx.draw_interactive_caption(cv, f, CAP_CHUNKS, y_base=966)
+    hfx.draw_interactive_caption(cv, f, CAP_CHUNKS, y_base=1385)
     cv *= SPECKS[(f // 6) % len(SPECKS)][..., None]
     return np.clip(cv, 0, 255).astype(np.uint8)

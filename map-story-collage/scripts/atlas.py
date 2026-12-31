@@ -1,6 +1,6 @@
-"""Engraved map of Egypt, Sudan, the Red Sea, and Western Europe (Bir Tawil & Hala'ib).
+"""Engraved map of the Pacific Northwest & San Juan Islands (The Pig War, 1859).
 Coastlines and borders come from Natural Earth 1:50m (public domain), simplified at this scale.
-Two cached yellow-paint layers: Bir Tawil trapezoid (yel_a/yel_s) and Hala'ib Triangle (lit_a/lit_s).
+Two cached yellow-paint layers: San Juan Island (yel_a/yel_s) and neighboring Orcas/Lopez context (lit_a/lit_s).
 Story-fingerprinted meta.json prevents stale atlas cache reuse across stories."""
 import os
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -9,10 +9,10 @@ import numpy as np, cv2
 from PIL import Image, ImageDraw
 from lib import font
 
-STORY_ID = "bir-tawil-egypt-sudan-v1"
-LON0, LON1, LAT0, LAT1 = -12.0, 48.0, 9.0, 56.0
-COS = math.cos(math.radians(28))
-K = 92.0                                              # MW=4874, MH=4324 ~ 21.1 MP (crisp border zooms + tilt margin!)
+STORY_ID = "pig-war-san-juan-v1"
+LON0, LON1, LAT0, LAT1 = -126.5, -120.5, 46.5, 50.8
+COS = math.cos(math.radians(48.5))
+K = 1200.0                                            # MW=4771, MH=5160 ~ 24.6 MP (razor-sharp San Juan zoom!)
 MW = int(round((LON1 - LON0) * COS * K))
 MH = int(round((LAT1 - LAT0) * K))
 CACHE_META = {"story": STORY_ID, "lon": [LON0, LON1], "lat": [LAT0, LAT1], "mw": MW, "mh": MH}
@@ -23,53 +23,49 @@ def M(lon, lat):
 
 
 CITIES = {
-    "cairo": (31.24, 30.04),
-    "aswan": (32.90, 24.09),
-    "khartoum": (32.56, 15.50),
-    "birtawil": (33.74, 21.87),
-    "halaib": (36.12, 22.47),
-    "shalateen": (35.58, 23.13),
-    "london": (-0.13, 51.51),
+    "victoria": (-123.36, 48.43),
+    "seattle": (-122.33, 47.61),
+    "bellingham": (-122.48, 48.75),
+    "english_camp": (-123.15, 48.59),
+    "american_camp": (-123.02, 48.47),
+    "san_juan": (-123.09, 48.54),
 }
 
 
-def bir_tawil_ll():
-    """Exact Bir Tawil trapezoid vertices (clockwise from NW)."""
+def san_juan_ll():
+    """San Juan Island polygon from Natural Earth 1:50m (public domain)."""
     return [
-        (33.167, 22.000),
-        (34.080, 22.000),
-        (34.000, 21.767),
-        (33.553, 21.725),
+        (-123.013, 48.501),
+        (-122.987, 48.468),
+        (-123.094, 48.489),
+        (-123.140, 48.508),
+        (-123.153, 48.526),
+        (-123.170, 48.587),
+        (-123.162, 48.606),
+        (-123.114, 48.613),
+        (-123.024, 48.538),
     ]
 
 
-def halaib_ll():
-    """Approximate Hala'ib Triangle vertices (22nd parallel south, 1902 NW line, Red Sea coast)."""
+def haro_strait_ll():
+    """Haro Strait (US claim & final 1872 boundary west of San Juan Island)."""
     return [
-        (34.080, 22.000),
-        (35.560, 23.150),
-        (35.720, 23.020),
-        (36.020, 22.620),
-        (36.350, 22.340),
-        (36.880, 22.000),
+        (-122.98, 49.00),
+        (-123.18, 48.76),
+        (-123.22, 48.56),
+        (-123.19, 48.40),
+        (-123.38, 48.24),
     ]
 
 
-def line_1899_ll():
-    """Straight political boundary along the 22nd parallel north (Jan 19, 1899)."""
-    return [(25.0, 22.0), (33.167, 22.0), (34.080, 22.0), (36.880, 22.0)]
-
-
-def line_1902_ll():
-    """Administrative tribal boundary (Nov 4, 1902) dipping south around Bir Tawil & north around Hala'ib."""
+def rosario_strait_ll():
+    """Rosario Strait (British claim east of San Juan Islands)."""
     return [
-        (25.0, 22.0),
-        (33.167, 22.0),
-        (33.553, 21.725),
-        (34.000, 21.767),
-        (34.080, 22.0),
-        (35.560, 23.150),
-        (36.880, 22.0),
+        (-122.98, 49.00),
+        (-122.74, 48.76),
+        (-122.71, 48.54),
+        (-122.75, 48.36),
+        (-123.05, 48.24),
     ]
 
 
@@ -82,9 +78,9 @@ def _rings(holes=False):
         for poly in polys:
             for ring in (poly[1:] if holes else poly[:1]):
                 arr = np.array(ring, np.float64)
-                if arr[:, 1].max() < LAT0 - 5 or arr[:, 1].min() > LAT1 + 5:
+                if arr[:, 1].max() < LAT0 - 2 or arr[:, 1].min() > LAT1 + 2:
                     continue
-                if arr[:, 0].max() < LON0 - 5 or arr[:, 0].min() > LON1 + 5:
+                if arr[:, 0].max() < LON0 - 2 or arr[:, 0].min() > LON1 + 2:
                     continue
                 out.append(np.stack([(arr[:, 0] - LON0) * COS * K, (LAT1 - arr[:, 1]) * K], 1))
     return out
@@ -98,35 +94,39 @@ def _borders():
         lines = [g["coordinates"]] if g["type"] == "LineString" else g["coordinates"]
         for ln in lines:
             arr = np.array(ln, np.float64)
-            if arr[:, 1].max() < LAT0 - 2 or arr[:, 1].min() > LAT1 + 2:
+            if arr[:, 1].max() < LAT0 - 1 or arr[:, 1].min() > LAT1 + 1:
                 continue
-            if arr[:, 0].max() < LON0 - 2 or arr[:, 0].min() > LON1 + 2:
+            if arr[:, 0].max() < LON0 - 1 or arr[:, 0].min() > LON1 + 1:
                 continue
             out.append(np.stack([(arr[:, 0] - LON0) * COS * K, (LAT1 - arr[:, 1]) * K], 1))
     return out
 
 
-def _country_polys(admin_name):
-    c = json.load(open(os.path.join(HERE, "geo/ne_50m_admin_0_countries.geojson")))
-    feats = [f for f in c["features"] if f["properties"]["ADMIN"] == admin_name]
+def _neighbor_islands():
+    """Find Orcas & Lopez Island polygons in NE 50m for soft secondary context wash."""
+    land = json.load(open(os.path.join(HERE, "geo/ne_50m_land.geojson")))
     out = []
-    for f in feats:
-        g = f["geometry"]
+    for ft in land["features"]:
+        g = ft["geometry"]
         polys = [g["coordinates"]] if g["type"] == "Polygon" else g["coordinates"]
         for poly in polys:
-            out.append(np.array(poly[0], np.float64))
+            arr = np.array(poly[0], np.float64)
+            lo0, lo1 = arr[:, 0].min(), arr[:, 0].max()
+            la0, la1 = arr[:, 1].min(), arr[:, 1].max()
+            if -123.02 <= lo0 and lo1 <= -122.74 and 48.40 <= la0 and la1 <= 48.74:
+                out.append(arr)
     return out
 
 
 def _paint_layer(mask, w, h, seed):
     cm = cv2.resize(mask.astype(np.uint8) * 255, (w // 2, h // 2), interpolation=cv2.INTER_AREA).astype(np.float32) / 255
     r = np.random.default_rng(seed)
-    st = cv2.blur(r.normal(0, 1, cm.shape).astype(np.float32), (61, 3))
+    st = cv2.blur(r.normal(0, 1, cm.shape).astype(np.float32), (45, 3))
     st /= st.std() + 1e-6
-    rough = cv2.GaussianBlur(r.normal(0, 1, cm.shape).astype(np.float32), (0, 0), 4)
-    am = np.clip(cv2.GaussianBlur(cm, (0, 0), 1.5) * 1.2 + rough * 0.20 - 0.06, 0, 1)
-    am *= 1 - 0.26 * (cv2.GaussianBlur(r.normal(0, 1, cm.shape).astype(np.float32), (0, 0), 1.0) > 0.74)
-    shade = np.clip(1 + 0.05 * st, 0.86, 1.1)
+    rough = cv2.GaussianBlur(r.normal(0, 1, cm.shape).astype(np.float32), (0, 0), 3)
+    am = np.clip(cv2.GaussianBlur(cm, (0, 0), 1.5) * 1.2 + rough * 0.16 - 0.05, 0, 1)
+    am *= 1 - 0.22 * (cv2.GaussianBlur(r.normal(0, 1, cm.shape).astype(np.float32), (0, 0), 1.0) > 0.78)
+    shade = np.clip(1 + 0.05 * st, 0.88, 1.1)
     return am.astype(np.float16), shade.astype(np.float16)
 
 
@@ -155,44 +155,38 @@ def build(cache=None):
             d.polygon([tuple(p) for p in r], fill=0)
     land = np.asarray(land) > 127
 
-    # Highlight masks: Bir Tawil (yel) & Hala'ib Triangle (lit)
-    bt_im = Image.new("L", (w, h), 0)
-    ImageDraw.Draw(bt_im).polygon([M(*p) for p in bir_tawil_ll()], fill=255)
-    bt = (np.asarray(bt_im) > 127) & land
+    # Highlight masks: San Juan Island (yel) & neighboring Orcas/Lopez (lit)
+    sj_im = Image.new("L", (w, h), 0)
+    ImageDraw.Draw(sj_im).polygon([M(*p) for p in san_juan_ll()], fill=255)
+    sj = np.asarray(sj_im) > 127
 
-    hal_im = Image.new("L", (w, h), 0)
-    ImageDraw.Draw(hal_im).polygon([M(*p) for p in halaib_ll()], fill=255)
-    hal = (np.asarray(hal_im) > 127) & land
-    # Also subtle Egypt & Sudan cross-hatch context
-    eg_im = Image.new("L", (w, h), 0)
-    for r in _country_polys("Egypt"):
-        if len(r) >= 3:
-            ImageDraw.Draw(eg_im).polygon([M(*p) for p in r], fill=255)
-    eg = (np.asarray(eg_im) > 127) & land
-    col = bt | hal
+    nb_im = Image.new("L", (w, h), 0)
+    for arr in _neighbor_islands():
+        ImageDraw.Draw(nb_im).polygon([M(p[0], p[1]) for p in arr], fill=255)
+    nb = (np.asarray(nb_im) > 127) & (~sj)
+    col = sj | nb
 
     inkm = np.zeros((h, w), np.float32)
     dist = cv2.distanceTransform((~land).astype(np.uint8), cv2.DIST_L2, 5)
-    for d0, wd in [(8, 2.2), (19, 1.8), (32, 1.5), (48, 1.3)]:
+    for d0, wd in [(9, 2.2), (21, 1.8), (35, 1.5), (52, 1.3)]:
         inkm = np.maximum(inkm, np.clip(1 - np.abs(dist - d0) / wd, 0, 1) * 0.85)
     yy, xx = np.mgrid[0:h, 0:w].astype(np.float32)
-    wav = np.abs(((yy + 4 * np.sin(xx / 46)) % 22) - 11) < 1.1
-    inkm = np.maximum(inkm, wav * (dist > 64) * 0.40)
+    wav = np.abs(((yy + 4 * np.sin(xx / 44)) % 22) - 11) < 1.1
+    inkm = np.maximum(inkm, wav * (dist > 68) * 0.38)
     del wav, dist
-    # Tighter hatch inside disputed Bir Tawil + Hala'ib
-    h1 = np.abs(((xx + yy) % 13) - 6.5) < 1.3
-    inkm = np.maximum(inkm, col * h1 * 0.65)
-    h2 = np.abs(((xx - yy) % 13) - 6.5) < 1.2
-    inkm = np.maximum(inkm, hal * h2 * 0.45)
-    del h1, h2
-    inkm = np.maximum(inkm, (land & ~col) * (np.abs(((xx + yy * 0.3) % 24) - 12) < 1.0) * 0.30)
+    # Diagonal hatch inside San Juan Island & neighboring archipelago
+    h1 = np.abs(((xx + yy) % 12) - 6.0) < 1.3
+    inkm = np.maximum(inkm, sj * h1 * 0.55)
+    inkm = np.maximum(inkm, nb * h1 * 0.25)
+    del h1
+    inkm = np.maximum(inkm, (land & ~col) * (np.abs(((xx + yy * 0.28) % 26) - 13) < 1.0) * 0.26)
     del xx, yy
 
     im = Image.fromarray((inkm * 255).astype(np.uint8))
     del inkm
     d = ImageDraw.Draw(im)
 
-    def dash(q, wd, on_len=18, period=34):
+    def dash(q, wd, on_len=20, period=36):
         res = np.asarray(q, np.float64)
         if len(res) < 2:
             return
@@ -207,34 +201,34 @@ def build(cache=None):
             if on[i] and abs(px[i] - px[i - 1]) < 400:
                 d.line([(px[i - 1], py[i - 1]), (px[i], py[i])], fill=255, width=wd)
 
-    # 10-degree graticule
-    for lon in range(-10, 46, 10):
-        dash([M(lon, LAT0), M(lon, LAT1)], 2, on_len=8, period=26)
-    for lat in range(10, 56, 10):
-        dash([(0, M(0, lat)[1]), (w, M(0, lat)[1])], 2, on_len=8, period=26)
-    # Emphasize the famous 22nd parallel north!
-    dash([M(22.0, 22.0), M(40.0, 22.0)], 3, on_len=16, period=26)
+    # 1-degree graticule
+    for lon in range(-126, -120):
+        dash([M(lon, LAT0), M(lon, LAT1)], 2, on_len=10, period=28)
+    for lat in range(47, 51):
+        dash([(0, M(0, lat)[1]), (w, M(0, lat)[1])], 2, on_len=10, period=28)
+    # Emphasize the 49th parallel US-Canada treaty line!
+    dash([M(-126.5, 49.0), M(-120.5, 49.0)], 5, on_len=24, period=38)
 
-    # Coastlines
+    # Coastlines (extra crisp around islands)
     for r in rings + _rings(True):
         if len(r) < 4:
             continue
         q = np.vstack([r, r[:1]])
-        wd = 6 if np.ptp(r[:, 0]) > 50 else 4
+        wd = 6 if np.ptp(r[:, 0]) > 250 else 5
         d.line([tuple(p) for p in q], fill=255, width=wd, joint="curve")
 
-    # Dashed land borders
+    # Dashed land borders from NE 50m
     for br in _borders():
-        dash(br, 4, on_len=18, period=32)
+        dash(br, 5, on_len=22, period=36)
 
-    # City dots
-    for c in CITIES.values():
-        x, y = M(*c)
-        d.ellipse([x - 8, y - 8, x + 8, y + 8], fill=255)
+    # City dots (Seattle, Victoria, Bellingham)
+    for key in ("victoria", "seattle", "bellingham"):
+        x, y = M(*CITIES[key])
+        d.ellipse([x - 11, y - 11, x + 11, y + 11], fill=255)
 
-    # Compass rose in the eastern Mediterranean / Arabian Sea
-    cx, cy = M(41.5, 16.5)
-    R = 135
+    # Compass rose out in the Pacific west of Olympic Peninsula
+    cx, cy = M(-125.1, 47.4)
+    R = 145
     d.ellipse([cx - R, cy - R, cx + R, cy + R], outline=255, width=4)
     d.ellipse([cx - R * 0.8, cy - R * 0.8, cx + R * 0.8, cy + R * 0.8], outline=255, width=2)
     for k in range(8):
@@ -252,28 +246,24 @@ def build(cache=None):
         tw = sum(f.getlength(c) for c in text) + sp * (len(text) - 1)
         x -= tw / 2
         for c in text:
-            d.text((x, y), c, font=f, fill=235)
+            d.text((x, y), c, font=f, fill=238)
             x += f.getlength(c) + sp
 
-    label("RED  SEA", 38.3, 21.8, "italic", 46, 12)
-    label("MEDITERRANEAN  SEA", 22.0, 34.5, "italic", 56, 12)
-    label("EGYPT", 29.5, 26.8, "serif", 92, 22)
-    label("SUDAN", 29.8, 17.5, "serif", 92, 22)
-    label("LIBYA", 18.0, 26.5, "serif", 66, 16)
-    label("SAUDI  ARABIA", 43.0, 24.5, "serif", 58, 12)
-    label("BRITAIN", -1.5, 53.5, "serif", 42, 8)
-    label("FRANCE", 2.5, 46.8, "serif", 46, 10)
-    label("ITALY", 12.5, 42.5, "serif", 40, 8)
-    label("CAIRO", 31.2, 30.8, "serif", 28, 4)
-    label("ASWAN", 31.5, 24.2, "serif", 24, 3)
-    label("KHARTOUM", 32.5, 14.3, "serif", 28, 4)
+    label("CANADA", -122.4, 49.65, "serif", 96, 22)
+    label("WASHINGTON", -122.0, 47.30, "serif", 74, 14)
+    label("VANCOUVER  ISLAND", -124.25, 49.12, "serif", 48, 8)
+    label("STRAIT OF JUAN DE FUCA", -123.75, 48.27, "italic", 36, 5)
+    label("49°N  BORDER", -121.85, 49.06, "italic", 32, 5)
+    label("VICTORIA", -123.48, 48.36, "serif", 30, 4)
+    label("SEATTLE", -122.33, 47.66, "serif", 30, 4)
+    label("BELLINGHAM", -122.44, 48.80, "serif", 28, 4)
 
     a = np.asarray(im, np.float32) / 255
     gray = (255 - a * 230).astype(np.uint8)
     cv2.imwrite(f0, gray)
 
-    ya, ys = _paint_layer(bt, w, h, seed=11)
-    la, ls = _paint_layer(hal, w, h, seed=29)
+    ya, ys = _paint_layer(sj, w, h, seed=17)
+    la, ls = _paint_layer(nb, w, h, seed=31)
     np.save(f"{cache}/yel_a.npy", ya)
     np.save(f"{cache}/yel_s.npy", ys)
     np.save(f"{cache}/lit_a.npy", la)
