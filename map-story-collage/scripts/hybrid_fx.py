@@ -553,28 +553,28 @@ def draw_vs_split(cv, f, t0, left_tag, left_big, left_sub, right_tag, right_big,
 
     if IS_VERTICAL:
         dy = int(200 * (1.0 - ent))
-        # Top card (beige) & Bottom card (yellow winner!) inside mobile safe zone (y: 260..1240)
-        d.rectangle([74, 275 - dy, W - 124, 725 - dy], fill=(241, 237, 228), outline=(29, 28, 32), width=6)
-        d.rectangle([74, 795 + dy, W - 124, 1245 + dy], fill=(237, 189, 46), outline=(29, 28, 32), width=6)
+        # Top card (beige) & Bottom card (yellow winner!) inside mobile safe zone (y: 260..1265)
+        d.rectangle([74, 265 - dy, W - 124, 712 - dy], fill=(241, 237, 228), outline=(29, 28, 32), width=6)
+        d.rectangle([74, 808 + dy, W - 124, 1255 + dy], fill=(237, 189, 46), outline=(29, 28, 32), width=6)
         ft, fb, fs = font("elite", 28), font("anton", 112), font("marker", 34)
         cx = (74 + W - 124) // 2
-        for (y_top, tag, big, sub) in [(275 - dy, left_tag, left_big, left_sub), (795 + dy, right_tag, right_big, right_sub)]:
+        for (y_top, tag_off, tag, big, sub) in [(265 - dy, 18, left_tag, left_big, left_sub), (808 + dy, 46, right_tag, right_big, right_sub)]:
             tw = int(ft.getlength(tag))
-            d.rectangle([cx - tw // 2 - 14, y_top + 24, cx + tw // 2 + 14, y_top + 68], fill=(29, 28, 32))
-            d.text((cx - tw // 2, y_top + 31), tag, font=ft, fill=(247, 244, 237))
+            d.rectangle([cx - tw // 2 - 14, y_top + tag_off, cx + tw // 2 + 14, y_top + tag_off + 42], fill=(29, 28, 32))
+            d.text((cx - tw // 2, y_top + tag_off + 7), tag, font=ft, fill=(247, 244, 237))
             bw = int(fb.getlength(big))
-            d.text((cx - bw // 2, y_top + 100), big, font=fb, fill=(29, 28, 32))
+            d.text((cx - bw // 2, y_top + 106), big, font=fb, fill=(29, 28, 32))
             sw = int(fs.getlength(sub))
-            d.text((cx - sw // 2, y_top + 370), sub, font=fs, fill=(29, 28, 32))
+            d.text((cx - sw // 2, y_top + 378), sub, font=fs, fill=(29, 28, 32))
         d.ellipse([cx - 56, 704, cx + 56, 816], fill=(29, 28, 32), outline=(247, 244, 237), width=6)
         fv = font("anton", 50)
         vw = int(fv.getlength("VS"))
         d.text((cx - vw // 2, 728), "VS", font=fv, fill=(237, 189, 46))
         cv[:] = np.array(pil, np.float32)
         if left_img is not None:
-            place(cv, left_img, cx, 555 - dy, -2.0, 0.52)
+            place(cv, left_img, cx, 558 - dy, -2.0, 0.68)
         if right_img is not None:
-            place(cv, right_img, cx, 1075 + dy, 2.0, 0.52)
+            place(cv, right_img, cx, 1086 + dy, 2.0, 0.68)
     else:
         lx, rx = int(-260 * (1.0 - ent)), int(260 * (1.0 - ent))
         d.rectangle([70 + lx, 110, 910 + lx, 840], fill=(241, 237, 228), outline=(29, 28, 32), width=6)

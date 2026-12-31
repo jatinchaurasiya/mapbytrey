@@ -60,9 +60,9 @@ def C(lon, lat, z, ang=0.0):
 
 PNW_WIDE = C(-123.08, 48.55, 0.72, 0.0)
 CHANNEL_VIEW = C(-123.06, 48.56, 1.38, -1.5)
-ISLAND_CLOSE = C(-123.085, 48.54, 3.05, 2.0)
-ISLAND_TILT = C(-123.085, 48.54, 3.35, -2.5)
-FINAL_VIEW = C(-123.07, 48.55, 1.65, 0.0)
+ISLAND_CLOSE = C(-123.08, 48.51, 2.40, 2.0)
+ISLAND_TILT = C(-123.08, 48.51, 2.60, -2.0)
+FINAL_VIEW = C(-123.07, 48.54, 1.55, 0.0)
 
 
 def _build_camera():
@@ -75,8 +75,8 @@ def _build_camera():
         (S[4] + 35, C(-123.04, 48.56, 1.25, 1.5)),
         (S[9], ISLAND_CLOSE),
         (S[9] + 50, ISLAND_TILT),
-        (1260, FINAL_VIEW),
-        (DUR, C(-123.08, 48.55, 1.48, 0.0)),
+        (1195, FINAL_VIEW),
+        (DUR, C(-123.08, 48.54, 1.42, 0.0)),
     ]
 
 
@@ -158,7 +158,7 @@ def _subscribe_pill(cv, f, t0):
     k = ease_out(min(1.0, t / 8.0))
     pulse = 1.0 + 0.045 * math.sin(f * 0.45)
     bw, bh = int(520 * pulse), int(96 * pulse)
-    cx, cy = (W - 56) // 2, 1190 + int((1.0 - k) * 90)
+    cx, cy = (W - 56) // 2, 1218 + int((1.0 - k) * 90)
     pil = Image.fromarray(np.clip(cv, 0, 255).astype(np.uint8), "RGB")
     d = ImageDraw.Draw(pil)
     x0, y0 = cx - bw // 2, cy - bh // 2
@@ -219,7 +219,7 @@ def setup():
     sfx("slap", S[1], 0.85)
     for wb in WHITE_BLOOMS:
         sfx("whoosh", max(0, wb - 3), 0.78)
-    for st_f in (299, S[3], S[5], S[6], S[7], 933, 1260, S[11] + 40, S[12] + 22, S[13]):
+    for st_f in (299, S[3], S[5], S[6], S[7], 933, 1195, S[11] + 40, S[12] + 22, S[13]):
         sfx("stamp", st_f, 0.95)
     for ty_f in (S[2], S[4], S[9], S[10]):
         sfx("type", ty_f, 0.65)
@@ -252,9 +252,9 @@ def frame(f):
         _draw_map(cv, f, cam, sj_paint=prog, nb_paint=0.45)
         imap.spotlight_focus(cv, SJ_CENTER[0], SJ_CENTER[1], cam, atlas.M, rx=340, ry=380, strength=0.30)
         imap.trace_outline(cv, SJ_POLY, cam, atlas.M, prog, close=True, width=8, glow_w=20, f=f)
-        imap.radar_ping(cv, SJ_CENTER[0], SJ_CENTER[1], cam, atlas.M, f, label="SAN JUAN", sub="TINY ISLAND", offset=(0, -130))
-        imap.radar_ping(cv, VICTORIA[0], VICTORIA[1], cam, atlas.M, f, label="CANADA", offset=(-125, 42))
-        imap.radar_ping(cv, BELLINGHAM[0], BELLINGHAM[1], cam, atlas.M, f, label="WASHINGTON", offset=(-20, -90))
+        imap.radar_ping(cv, SJ_CENTER[0], SJ_CENTER[1], cam, atlas.M, f, label="SAN JUAN", sub="TINY ISLAND", offset=(0, -134))
+        imap.radar_ping(cv, VICTORIA[0], VICTORIA[1], cam, atlas.M, f, label="CANADA", offset=(-105, -108))
+        imap.radar_ping(cv, -122.42, 48.58, cam, atlas.M, f, label="WASHINGTON", offset=(-10, -76))
         _title_card_v(cv, "PACIFIC NORTHWEST", "Stuck Between Two Empires", f, S[2])
 
     # 4. 0:09.2..0:11.7 — ARCHIVAL 1859 BELLE VUE SHEEP FARM PHOTO CARD
@@ -308,7 +308,7 @@ def frame(f):
     # 11. 0:27.0..0:31.1 — STUDIO HOST ("ADMIRAL REFUSED TO FIRE")
     elif f < 933:
         hfx.host_scene(cv, f, S[8], vo_start=VO_START, label_tag="ADMIRAL BAYNES", bg_word="NOPE!",
-                       mood="laugh", seed=10)
+                       mood="laugh", host_scale=0.88, seed=10)
 
     # 12. 0:31.1..0:33.8 — AMETHYST QUOTE POSTER ("SQUABBLE ABOUT A PIG")
     elif f < S[9]:
@@ -321,9 +321,9 @@ def frame(f):
         _draw_map(cv, f, cam, sj_paint=1.0, nb_paint=0.35)
         imap.spotlight_focus(cv, SJ_CENTER[0], SJ_CENTER[1], cam, atlas.M, rx=390, ry=470, strength=0.30)
         imap.trace_outline(cv, SJ_POLY, cam, atlas.M, 1.0, close=True, width=8, glow_w=18, f=f)
-        imap.radar_ping(cv, ENG_CAMP[0], ENG_CAMP[1], cam, atlas.M, f, label="ENGLISH CAMP", sub="NORTH END", offset=(-8, -126))
-        imap.radar_ping(cv, USA_CAMP[0], USA_CAMP[1], cam, atlas.M, f, label="AMERICAN CAMP", sub="SOUTH END", offset=(-10, 64))
-        imap.tactical_arrow(cv, ENG_CAMP, USA_CAMP, cam, atlas.M, (f - S[9]) / 26.0, label="12 YEARS", bend=-110)
+        imap.radar_ping(cv, ENG_CAMP[0], ENG_CAMP[1], cam, atlas.M, f, label="ENGLISH CAMP", sub="NORTH END", offset=(-8, -134))
+        imap.radar_ping(cv, USA_CAMP[0], USA_CAMP[1], cam, atlas.M, f, label="AMERICAN CAMP", sub="SOUTH END", offset=(135, -36))
+        imap.tactical_arrow(cv, ENG_CAMP, USA_CAMP, cam, atlas.M, (f - S[9]) / 26.0, label="12 YEARS", bend=-170)
         _title_card_v(cv, "JOINT OCCUPATION", "Camping on Opposite Ends", f, S[9])
 
     # 14. 0:36.8..0:37.7 — SHARP ARCHIVAL PHOTO: ENGLISH CAMP
@@ -332,20 +332,20 @@ def frame(f):
                                  badge="ENGLISH CAMP · 1859-1872", headline="12 YEAR STANDOFF",
                                  marker_note="zero shots fired!", zoom_dir=1, seed=12)
 
-    # 15. 0:37.7..0:42.0 — SUPER-SHARP 1872 EVACUATION PHOTO: KAISER WILHELM I
-    elif f < 1260:
-        hfx.draw_ken_burns_photo(cv, f, S[10], 1260 - S[10], "photos_pigwar/evacuate_1872.jpg",
+    # 15. 0:37.7..0:39.8 — SUPER-SHARP 1872 EVACUATION PHOTO: KAISER WILHELM I
+    elif f < 1195:
+        hfx.draw_ken_burns_photo(cv, f, S[10], 1195 - S[10], "photos_pigwar/evacuate_1872.jpg",
                                  badge="OCT 21, 1872 · GERMANY DECIDES", headline="KAISER WILHELM I",
                                  marker_note="picks America!", zoom_dir=-1, seed=13)
 
-    # 16. 0:42.0..0:43.9 — INTERACTIVE MAP: FINAL HARO STRAIT BORDER -> U.S.A.!
+    # 16. 0:39.8..0:43.9 — INTERACTIVE MAP: FINAL HARO STRAIT BORDER -> U.S.A.!
     elif f < S[11]:
         cam = _cam_at(f)
         _draw_map(cv, f, cam, sj_paint=1.0, nb_paint=0.35)
         imap.trace_outline(cv, SJ_POLY, cam, atlas.M, 1.0, close=True, width=8, glow_w=18, f=f)
-        imap.trace_outline(cv, HARO_LL, cam, atlas.M, min(1.0, (f - 1260) / 18.0), close=False, width=8, glow_w=20, f=f)
+        imap.trace_outline(cv, HARO_LL, cam, atlas.M, min(1.0, (f - 1195) / 22.0), close=False, width=8, glow_w=20, f=f)
         imap.radar_ping(cv, SJ_CENTER[0], SJ_CENTER[1], cam, atlas.M, f, label="U.S.A. WINS", sub="1872 FINAL BORDER", offset=(0, -130))
-        _title_card_v(cv, "BORDER SETTLED", "Haro Strait · San Juan = US", f, 1260)
+        _title_card_v(cv, "BORDER SETTLED", "Haro Strait · San Juan = US", f, 1195)
 
     # 17. 0:43.9..0:47.2 — THE SCOREBOARD (0 HUMAN DEATHS VS 1 PIG)
     elif f < S[13]:
